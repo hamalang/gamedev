@@ -1,0 +1,1356 @@
+{
+  "platform": "Steam",
+  "market": "Global",
+  "as_of": "2026-12-17T09:03:42Z",
+  "ranking_basis": "按 Steam 全局实时游戏内并发玩家数（concurrent_in_game）排序；读取 Valve 的 ISteamChartsService/GetGamesByConcurrentPlayers。此处按可玩游戏筛出前 20 名；Steam 原始榜第 10 名 Wallpaper Engine 因商店类别包含 Utilities/Design 等桌面软件用途而排除。Steam 商店 API 虽将其 type 标为 game，因此排除规则按产品用途人工判断。",
+  "ranking_scope": "全球 Steam 同时在线游戏玩家，不是销量、收入、下载量或美国区榜单；并发值仅是一次快照，日内波动明显。",
+  "review_method": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。",
+  "sources": [
+    {
+      "label": "Steam Most Played 官方榜页",
+      "url": "https://store.steampowered.com/charts/mostplayed"
+    },
+    {
+      "label": "Steam 当前并发榜 API（Valve）",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店详情 API（Valve）",
+      "url": "https://store.steampowered.com/api/appdetails?appids={appid}&cc=us&l=en"
+    },
+    {
+      "label": "Steam 玩家评价 API 文档（Valve）",
+      "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService?l=english"
+    },
+    {
+      "label": "Steam 玩家评价 API（Valve）",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/"
+    },
+    {
+      "label": "Steam 玩家评价页面",
+      "url": "https://store.steampowered.com/app/{appid}/reviews/"
+    },
+    {
+      "label": "Deadlock 官方论坛：匹配与新玩家体验",
+      "url": "https://forums.playdeadlock.com/threads/deadlock-has-something-special-but-i-think-matchmaking-drafting-hero-balance-the-new-player-experience-etc-need-more-attention.181256/"
+    },
+    {
+      "label": "Deadlock 玩家讨论：新玩家体验",
+      "url": "https://www.reddit.com/r/DeadlockTheGame/comments/1xabbjf/the_new_player_experience_in_this_game_is/"
+    }
+  ],
+  "exclusions": [
+    {
+      "steam_chart_rank": 10,
+      "appid": 431960,
+      "title": "Wallpaper Engine",
+      "reason": "Steam API type 为 game，但商店分类包括桌面动画、设计、照片编辑和 Utilities；按“游戏”范围排除，原始榜位置保留为第 10 位。"
+    }
+  ],
+  "games": [
+    {
+      "rank": 1,
+      "steam_chart_rank": 1,
+      "appid": 730,
+      "title": "Counter-Strike 2",
+      "developer": "Valve",
+      "publisher": "Valve",
+      "genre": [
+        "Action",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/730/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "两队在回合制爆破/拆弹与其他竞技模式中争夺目标；玩家通过枪械经济、购买、投掷物、站位和团队报点赢下每一回合。长线循环是排位、地图与武器熟练度、饰品收藏和赛事观看。",
+      "core_hook": "信息、枪法与经济管理把短回合压缩成高压的团队决策：失误立即显现，胜利归因清楚，练习成果可见。",
+      "monetization": "基础游戏免费；Prime 状态、武器饰品、贴纸和箱子等构成付费与交易生态。外观市场增加收藏与社交展示，同时带来抽取和价格波动风险。",
+      "success_factors": [
+        "极易理解的回合目标与极高的瞄准、地图、投掷物和经济决策上限，形成长期精进空间。",
+        "固定地图轮换与清晰竞技规则降低观赛和组队门槛，职业赛事持续补充话题与学习素材。",
+        "饰品与市场让纯竞技之外也形成收藏、交易和身份表达循环。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家肯定战术枪战、枪械手感、地图辨识度和多年积累的朋友/赛事记忆。",
+          "老玩家即使对版本有意见，仍认可 Counter-Strike 的竞技基础和可重复性。"
+        ],
+        "negative": [
+          "评价集中批评作弊和反作弊效果、匹配/排名质量，以及输赢连败带来的挫败感。",
+          "也有玩家反映社区中的辱骂、歧视和不友善沟通。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/730/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 8594327,
+          "total_negative": 1431391,
+          "total_reviews": 10025718,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/730/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=730&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/730/reviews/"
+        }
+      ],
+      "players_at_snapshot": 619404,
+      "peak_in_snapshot": 1216964,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Aug 21, 2012",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 2,
+      "steam_chart_rank": 2,
+      "appid": 570,
+      "title": "Dota 2",
+      "developer": "Valve",
+      "publisher": "Valve",
+      "genre": [
+        "Action",
+        "Strategy",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/570/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/ss_ad8eee787704745ccdecdfde3a5cd2733704898d.1920x1080.jpg?t=1796860592",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "两队各选五名英雄，在三路推进、补刀积累经济、购买装备并争夺地图目标；交战和团战不断改变兵线与资源控制，最终摧毁敌方基地。每局之后可学习英雄对位、阵容协同和物品时机。",
+      "core_hook": "英雄池、装备组合、地图资源与队友协作相互作用；局势能够反转，让大量时间投入都能继续转化成新知识。",
+      "monetization": "免费游玩，主要通过英雄饰品、信使、语音包、活动内容和比赛相关商品变现；核心英雄玩法不依赖付费解锁。",
+      "success_factors": [
+        "庞大的英雄与物品组合让相同地图产生不同战术问题，提升重玩价值。",
+        "长比赛和高信息密度让团队配合、个人操作及逆转都能形成强烈情绪回报。",
+        "免费且不以付费解锁英雄作为主要门槛，降低新玩家进入和朋友拉新的成本。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家称赞战略深度、英雄多样性、团队协作和比赛局势瞬息变化带来的高回报。",
+          "许多评价以幽默方式表达其强烈的习惯性和长期投入。"
+        ],
+        "negative": [
+          "最有帮助的负面评价反复提到匹配质量、队友水平跨度、smurf/挫败感和新手学习成本。",
+          "玩家也会抱怨客户端体积、更新负担和队友沟通氛围。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/570/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 2288074,
+          "total_negative": 561639,
+          "total_reviews": 2849713,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/570/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=570&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/570/reviews/"
+        }
+      ],
+      "players_at_snapshot": 423505,
+      "peak_in_snapshot": 788044,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Jul 9, 2013",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 3,
+      "steam_chart_rank": 3,
+      "appid": 578080,
+      "title": "PUBG: BATTLEGROUNDS",
+      "developer": "PUBG Corporation",
+      "publisher": "KRAFTON, Inc.",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/578080/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/c16e2f2d122cae77a1cbaca19263df0f2d2214fa/ss_c16e2f2d122cae77a1cbaca19263df0f2d2214fa.1920x1080.jpg?t=1796284799",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "玩家空降大型地图，搜索武器和装备，在安全区收缩时轮换位置并与其他小队交战；缩圈持续压缩空间，最后存活的玩家或队伍获胜。模式、地图、载具和队友协作改变每局路线。",
+      "core_hook": "拟真弹道、压枪与路线判断让一次胜利需要同时解决搜刮、信息、地形和临场枪战，胜利因而显得稀有且有分量。",
+      "monetization": "免费游玩；通过外观、箱子/掉落、通行证和限时商品变现。竞争结果不应只按付费外观判断，评价争议主要在作弊治理和公平性。",
+      "success_factors": [
+        "随机落点、战利品和缩圈让同一张地图也会生成不同的高风险故事。",
+        "更强调枪械后坐力、弹道和地形利用，形成与轻量化大逃杀不同的技术辨识度。",
+        "组队求生和高张力残局适合语音社交与直播传播。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家肯定枪械手感、弹道/后坐力、战术空间，以及与朋友组队时每局不同的紧张感。",
+          "长期玩家认可相较早期版本的稳定性与内容改善。"
+        ],
+        "negative": [
+          "负面评价突出作弊者、无后坐力/透视疑虑和免费化后公平性担忧。",
+          "新玩家认为老玩家经验差距大；性能、Bug和突然被淘汰也会削弱体验。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/578080/reviews/",
+        "rating_summary": {
+          "score_label": "Mixed",
+          "total_positive": 1658162,
+          "total_negative": 1080846,
+          "total_reviews": 2739008,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/578080/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=578080&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/578080/reviews/"
+        }
+      ],
+      "players_at_snapshot": 356943,
+      "peak_in_snapshot": 828370,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Dec 21, 2017",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 4,
+      "steam_chart_rank": 4,
+      "appid": 2694490,
+      "title": "Path of Exile 2",
+      "developer": "Grinding Gear Games",
+      "publisher": "Grinding Gear Games",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/2694490/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/29a8f70e50291aa9fab22a51ec8334f3eedeb267/ss_29a8f70e50291aa9fab22a51ec8334f3eedeb267.1920x1080.jpg?t=1797031047",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "玩家推进黑暗奇幻战役，躲避和应对敌人招式，拾取装备并组合技能宝石；升级后构筑天赋与装备，之后反复挑战更高难度区域和终局内容。多人合作最多六人。",
+      "core_hook": "动作战斗强调读招与位置，物品、技能和天赋树则提供长期构筑实验；战役也能作为进入庞大终局系统的入口。",
+      "monetization": "截至 2026-12-17 商店标为免费游玩；常见长期收入来自外观、仓库页等便利性内容。不要将早期抢先体验价格与当前上线状态混为一谈。",
+      "success_factors": [
+        "即时操作与深层构筑并行，既吸引动作玩家，也给理论构筑玩家长期目标。",
+        "装备掉落、制作和交易让单次战斗奖励能连接到角色成长与市场决策。",
+        "持续内容更新与开发者公开回应平衡意见，有机会把社区讨论转成回流。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家称赞战斗手感、画面、装备制作/交易，以及免费产品的内容质量。",
+          "评论中也肯定开发团队愿意根据社区意见调整设计。"
+        ],
+        "negative": [
+          "玩家批评任务和区域过多、路线不清、地图过大及推进节奏拖沓。",
+          "也有评价认为难度/怪物数值、构筑限制和版本平衡会压缩多样玩法。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/2694490/reviews/",
+        "rating_summary": {
+          "score_label": "Mostly Positive",
+          "total_positive": 188302,
+          "total_negative": 57978,
+          "total_reviews": 246280,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/2694490/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=2694490&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/2694490/reviews/"
+        }
+      ],
+      "players_at_snapshot": 263219,
+      "peak_in_snapshot": 544095,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Dec 11, 2026",
+      "early_access": false,
+      "steam_app_type": "game",
+      "release_date_note": "Steam 商店详情 API 在快照时显示 2026-12-11；免费状态来自同一快照的 appdetails。"
+    },
+    {
+      "rank": 5,
+      "steam_chart_rank": 5,
+      "appid": 3419430,
+      "title": "Bongo Cat",
+      "developer": "Irox Games",
+      "publisher": "Irox Games",
+      "genre": [
+        "Casual",
+        "Indie",
+        "Massively Multiplayer",
+        "Simulation",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/3419430/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/7b3bfd0137fad5c361b2d8d786208684ee202ee6/ss_7b3bfd0137fad5c361b2d8d786208684ee202ee6.1920x1080.jpg?t=1796896761",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "小猫作为桌面/任务栏伙伴跟随玩家的键盘敲击和鼠标操作；使用累积点数收集帽子与外观、完成成就，并可与朋友及其他玩家展示或互动。循环可以伴随工作和其他游戏运行。",
+      "core_hook": "把原本不计入游戏进度的日常按键，变成宠物互动和轻量收集；几乎不要求玩家中断正在做的事。",
+      "monetization": "免费游玩；围绕外观、收集、活动与可能的附加内容建立长期参与。用户评价也把其视作桌面宠物而非传统游戏。",
+      "success_factors": [
+        "利用桌面常驻和输入行为建立低摩擦的被动参与，降低每日启动门槛。",
+        "可爱形象、帽子收集和朋友可见性让极简玩法具备社交展示价值。",
+        "赛季活动和持续添加外观为简单核心循环提供小而频繁的回访理由。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "评价喜欢猫咪随输入动作互动、可在学习/工作时陪伴，以及和朋友一起展示外观。",
+          "玩家也肯定其轻松、低注意力占用和持续增加帽子/活动内容。"
+        ],
+        "negative": [
+          "玩家反馈关注后台运行时的内存/性能消耗，以及长时间收集和成就需要大量点击。",
+          "部分玩家认为它更像桌面工具或宠物，而非完整游戏；不同设备上的运行影响也不一致。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/3419430/reviews/",
+        "rating_summary": {
+          "score_label": "Overwhelmingly Positive",
+          "total_positive": 115361,
+          "total_negative": 4038,
+          "total_reviews": 119399,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/3419430/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=3419430&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/3419430/reviews/"
+        }
+      ],
+      "players_at_snapshot": 198628,
+      "peak_in_snapshot": 212238,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Mar 5, 2025",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 6,
+      "steam_chart_rank": 6,
+      "appid": 4262460,
+      "title": "ROB RUN",
+      "developer": "Kefir",
+      "publisher": "Kefir",
+      "genre": [
+        "Action",
+        "Massively Multiplayer",
+        "RPG",
+        "Simulation",
+        "Free To Play",
+        "Early Access"
+      ],
+      "store_url": "https://store.steampowered.com/app/4262460/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/258546065bdba3f2dc14b476a6c0ba8caaf5b367/ss_258546065bdba3f2dc14b476a6c0ba8caaf5b367.1920x1080.jpg?t=1795595062",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "免费抢先体验的多人犯罪生存沙盒：玩家从低资源状态出发，探索、搜刮、交易/出售物资、武装自己并建设据点；与其他玩家及团队争夺资源和生存空间。",
+      "core_hook": "把犯罪题材、开放世界生存和玩家之间的掠夺/交易放在同一条成长线上，形成高风险的长期积累与突发冲突。",
+      "monetization": "Steam 当前标为免费游玩并处于抢先体验；官方经济和付费设计还应持续跟踪，不从评论单独推断具体付费优势。",
+      "success_factors": [
+        "免费进入与多人共享世界容易迅速形成高密度对抗，社区内容能够放大新作热度。",
+        "资源运输、出售和据点成长让战斗之外也有可见的阶段目标。",
+        "犯罪沙盒题材在生存射击品类中具备明显的新鲜感。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "部分玩家称赞早期阶段的紧张感、掠夺循环和与其他玩家遭遇时的肾上腺素体验。",
+          "支持者认为题材和世界有潜力，愿意等待开发团队完善系统。"
+        ],
+        "negative": [
+          "近期 Steam 评价中作弊、透视和快速失衡装备是最突出的阻断点。",
+          "单人玩家反映经常遭遇组队围攻；多人团队强度差距和出售点蹲守也带来不公平感。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/4262460/reviews/",
+        "rating_summary": {
+          "score_label": "Mixed",
+          "total_positive": 92872,
+          "total_negative": 94362,
+          "total_reviews": 187234,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/4262460/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=4262460&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/4262460/reviews/"
+        }
+      ],
+      "players_at_snapshot": 129962,
+      "peak_in_snapshot": 380925,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Nov 4, 2026",
+      "early_access": true,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 7,
+      "steam_chart_rank": 7,
+      "appid": 1422450,
+      "title": "Deadlock",
+      "developer": "Valve",
+      "publisher": "Valve",
+      "genre": [
+        "Action"
+      ],
+      "store_url": "https://store.steampowered.com/app/1422450/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.1920x1080.jpg?t=1790716179",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "处于开发阶段的第三人称英雄射击/MOBA：队伍在多条线路推进，击杀小兵和英雄获取资源，购买装备强化角色，再协同摧毁防御与核心目标。英雄技能、枪械瞄准和地图移动共同决定战斗。",
+      "core_hook": "把射击的即时瞄准和机动性接到 MOBA 的兵线、经济、装备成长与团队目标上，保留两类游戏的决策深度。",
+      "monetization": "Steam 商店页显示尚未公布发售日期，且没有公开价格或付费模型；当前可见活跃量来自测试玩家，不代表正式上市需求。",
+      "success_factors": [
+        "熟悉的射击控制与 MOBA 长线决策叠加，提供显著的玩法差异化。",
+        "英雄能力、线路经济和装备搭配使团队策略有更多组合，而非只比枪法。",
+        "Valve 既有竞技游戏社群与玩家邀请传播为测试期维持了高关注度。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "社区玩家称赞角色设计、移动/射击手感、地图交互和一局局势的紧张逆转。",
+          "喜爱者认为其独特的射击-MOBA混合玩法具有高上限和长期探索价值。"
+        ],
+        "negative": [
+          "Steam 当前没有开放用户评价，因此没有可报告的 Steam 正负评分。",
+          "官方论坛与玩家讨论集中提出新手学习曲线陡、匹配水平跨度大，以及组队带新手时体验受损。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/1422450/reviews/",
+        "rating_summary": {
+          "score_label": "No user reviews",
+          "total_positive": 0,
+          "total_negative": 0,
+          "total_reviews": 0,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。",
+        "evidence_source_urls": [
+          "https://forums.playdeadlock.com/threads/deadlock-has-something-special-but-i-think-matchmaking-drafting-hero-balance-the-new-player-experience-etc-need-more-attention.181256/",
+          "https://www.reddit.com/r/DeadlockTheGame/comments/1xabbjf/the_new_player_experience_in_this_game_is/"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/1422450/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=1422450&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/1422450/reviews/"
+        },
+        {
+          "label": "Deadlock 官方论坛玩家反馈",
+          "url": "https://forums.playdeadlock.com/threads/deadlock-has-something-special-but-i-think-matchmaking-drafting-hero-balance-the-new-player-experience-etc-need-more-attention.181256/"
+        },
+        {
+          "label": "Deadlock 玩家讨论",
+          "url": "https://www.reddit.com/r/DeadlockTheGame/comments/1xabbjf/the_new_player_experience_in_this_game_is/"
+        }
+      ],
+      "players_at_snapshot": 91238,
+      "peak_in_snapshot": 184444,
+      "is_free": false,
+      "listed_price_usd": null,
+      "release_date": "To be announced",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 8,
+      "steam_chart_rank": 8,
+      "appid": 440,
+      "title": "Team Fortress 2",
+      "developer": "Valve",
+      "publisher": "Valve",
+      "genre": [
+        "Action",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/440/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_ea21f7bbf4f79bada4554df5108d04b6889d3453.1920x1080.jpg?t=1757348372",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "两队在推车、夺点、攻防等目标模式中对抗；玩家从九种职业中选角，利用职业技能、武器和地图路线改变队伍优势。长期循环来自职业专精、物品收集、社区服务器和朋友组队。",
+      "core_hook": "职业差异与夸张的角色表演让战场既有战术协作，也有高度可读的喜剧混乱；每局都允许玩家用不同职业表达风格。",
+      "monetization": "免费游玩；帽子、武器外观、箱子和玩家交易/市场构成道具经济。大量核心地图和职业玩法不需付费。",
+      "success_factors": [
+        "九职业带来的团队功能和操作差异，让入门与精通都能找到不同目标。",
+        "鲜明的语音、动画、人物设定和混乱时刻降低社交传播门槛。",
+        "社区地图、服务器与交易物品为多年后的玩家留存补充了官方更新之外的内容。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家怀念角色个性、语音、动画、职业策略和随时能加入的轻松混乱。",
+          "新手认为免费、职业多样且容许试错，让朋友组队容易上手。"
+        ],
+        "negative": [
+          "长期玩家批评大型内容更新不足、机器人/作弊问题和官方匹配服务质量。",
+          "社区氛围和服务器内容管理也会让部分玩家感到不友好。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/440/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 1154037,
+          "total_negative": 112380,
+          "total_reviews": 1266417,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/440/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=440&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/440/reviews/"
+        }
+      ],
+      "players_at_snapshot": 84982,
+      "peak_in_snapshot": 111919,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Oct 10, 2007",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 9,
+      "steam_chart_rank": 9,
+      "appid": 1172470,
+      "title": "Apex Legends™",
+      "developer": "Respawn",
+      "publisher": "Electronic Arts",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/1172470/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/61bab081f3fdc1373da42fa962497ed2ea760890/ss_61bab081f3fdc1373da42fa962497ed2ea760890.1920x1080.jpg?t=1794958367",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "小队选择不同传奇角色，在大逃杀地图收集装备、读圈和移动；交火中使用移动能力、武器与角色技能协作，缩圈后争夺最后存活。赛季带来角色、地图/模式与排名变化。",
+      "core_hook": "高速移动和枪战与互补的传奇技能结合，团队配合与信息标记成为竞技的一部分，而不是纯个人射击。",
+      "monetization": "免费游玩；通过战斗通行证、角色外观、武器皮肤和限时礼包变现。新角色的获取方式与外观付费应在当期商店核验。",
+      "success_factors": [
+        "角色技能与枪战互补，让战斗结果更依赖队伍配置、协作和临场组合。",
+        "移动系统和标记工具赋予玩家鲜明的操作表达，也让团队沟通更低摩擦。",
+        "赛季轮替为回流玩家提供新目标，同时延长竞技段位与外观收藏生命周期。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家称赞移动、枪械手感、标记系统和传奇技能组合的深度。",
+          "与熟人组队时，协作完成团灭或逆转是最常见的情绪回报。"
+        ],
+        "negative": [
+          "近期高帮助度评价集中批评作弊/脚本、匹配体验和更新后故障。",
+          "也有玩家认为外观定价过高、手柄辅助瞄准不平衡，并担心新玩家被老玩家压制。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/1172470/reviews/",
+        "rating_summary": {
+          "score_label": "Mixed",
+          "total_positive": 736461,
+          "total_negative": 348259,
+          "total_reviews": 1084720,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/1172470/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=1172470&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/1172470/reviews/"
+        }
+      ],
+      "players_at_snapshot": 77748,
+      "peak_in_snapshot": 190507,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Nov 4, 2020",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 10,
+      "steam_chart_rank": 11,
+      "appid": 1973530,
+      "title": "Limbus Company",
+      "developer": "ProjectMoon",
+      "publisher": "ProjectMoon",
+      "genre": [
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/1973530/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/2a692ea70cc4226c1b8015c6d29baca30a3fb6b0/ss_2a692ea70cc4226c1b8015c6d29baca30a3fb6b0.1920x1080.jpg?t=1796719596",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "玩家管理十二名罪人小队，在章节故事与关卡中组建身份、搭配技能和 E.G.O；回合中根据速度与攻击类型处理冲突，资源与角色成长用于推进更高难度关卡及活动。",
+      "core_hook": "强烈的角色/世界观叙事与复杂战斗系统并置；免费持续章节让玩家为剧情、人物关系和配乐保持回访。",
+      "monetization": "免费游玩并使用抽取获得角色身份与装备；通行证和高级货币是付费点。玩家评论认为目标角色可通过游戏资源兑换，但抽取和活动节奏仍属于 gacha 经济。",
+      "success_factors": [
+        "连贯的系列世界观、密集章节叙事和鲜明角色让剧情本身成为留存引擎。",
+        "身份与 E.G.O 构筑建立角色收集、队伍搭配和玩法挑战的多条循环。",
+        "小型工作室直接回应社群与持续更新强化了玩家对开发团队的情感连接。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "Steam 高帮助度评价赞赏世界观、剧情、角色、配乐和开发团队持续更新。",
+          "玩家也肯定抽取系统较慷慨、角色有机会靠游戏资源获得。"
+        ],
+        "negative": [
+          "批评集中于战斗操作较干、后期内容重复和活动/赛季推进压力。",
+          "也有玩家反感 gacha 商业模式，或认为平衡/活动安排损伤长期体验。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/1973530/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 117574,
+          "total_negative": 17456,
+          "total_reviews": 135030,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/1973530/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=1973530&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/1973530/reviews/"
+        }
+      ],
+      "players_at_snapshot": 67425,
+      "peak_in_snapshot": 74923,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Feb 26, 2023",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 11,
+      "steam_chart_rank": 12,
+      "appid": 2868840,
+      "title": "Slay the Spire 2",
+      "developer": "Mega Crit",
+      "publisher": "Mega Crit",
+      "genre": [
+        "Indie",
+        "Strategy",
+        "Early Access"
+      ],
+      "store_url": "https://store.steampowered.com/app/2868840/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1787169309",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "每局从路线图选择战斗、事件、商店和休息点，逐步构筑卡组与遗物组合；克服精英和首领后重开新局，使用新角色、难度层级和合作模式继续探索。",
+      "core_hook": "规则很少但组合空间巨大：每张卡的取舍都改变后续线路与战斗策略，失败也能快速转化成下一局的新实验。",
+      "monetization": "截至快照是 $24.99 买断制抢先体验游戏；商店展示的具体折扣会变动。当前未见以付费抽取或持续赛季为核心的变现结构。",
+      "success_factors": [
+        "短局结构让学习、失败和再开一局之间的间隔很短，适合持续试验。",
+        "卡牌、遗物、事件和角色技能形成可理解但难以穷尽的组合系统。",
+        "合作模式将既有构筑玩法转为共享策略与临场讨论，扩大了社交场景。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家认为它是第一作的有力延续，称赞构筑、合作模式和再开一局的强烈吸引力。",
+          "抢先体验玩家认可内容体量和持续更新潜力。"
+        ],
+        "negative": [
+          "负面评价认为难度、敌人反制和 RNG 让一些局面缺少可控性。",
+          "玩家也指出角色/卡牌平衡及部分地图阶段可能单调，期待后续迭代。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/2868840/reviews/",
+        "rating_summary": {
+          "score_label": "Mixed",
+          "total_positive": 160773,
+          "total_negative": 82491,
+          "total_reviews": 243264,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/2868840/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=2868840&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/2868840/reviews/"
+        }
+      ],
+      "players_at_snapshot": 59824,
+      "peak_in_snapshot": 107018,
+      "is_free": false,
+      "listed_price_usd": 24.99,
+      "release_date": "Mar 5, 2026",
+      "early_access": true,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 12,
+      "steam_chart_rank": 13,
+      "appid": 230410,
+      "title": "Warframe",
+      "developer": "Digital Extremes",
+      "publisher": "Digital Extremes",
+      "genre": [
+        "Action",
+        "RPG",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/230410/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/ss_2e4077f215eccde84171a4b8e0f2bc8a3264c776.1920x1080.jpg?t=1796961151",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "接受任务、以不同 Warframe 和武器完成战斗目标，获得蓝图与材料后在铸造舱制作装备；升级、极化和配装角色，再进入剧情任务、开放区域和更高难度活动。",
+      "core_hook": "高速移动与近战/枪械组合提供强烈操作快感，超长内容年表则把战斗奖励连接到框架、武器、MOD和外观收集。",
+      "monetization": "免费游玩；付费白金可购买外观、仓库/武器栏位与便利内容，部分白金可通过玩家交易获得。战斗进度主要仍靠游戏内材料与时间。",
+      "success_factors": [
+        "高速跑酷与技能战斗容易形成即时快感，降低长期养成游戏的等待感。",
+        "海量角色、武器、MOD和配装目标提供数百小时的收集与优化空间。",
+        "玩家交易可把游戏内努力转为高级货币，缓和纯付费墙感受。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家赞赏动作、音乐、视觉风格、免费内容量和对老玩家友好的交易系统。",
+          "长期回流评价常把新战甲、故事任务和配装优化视为重新投入的理由。"
+        ],
+        "negative": [
+          "新玩家认为教程、系统和任务指引不足，需要依赖 Wiki/社区资料。",
+          "负面评价聚焦数值/资源刷取、重复任务、客服与账号封禁处理。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/230410/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 603105,
+          "total_negative": 83492,
+          "total_reviews": 686597,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/230410/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=230410&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/230410/reviews/"
+        }
+      ],
+      "players_at_snapshot": 57578,
+      "peak_in_snapshot": 87293,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Mar 25, 2013",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 13,
+      "steam_chart_rank": 14,
+      "appid": 252490,
+      "title": "Rust",
+      "developer": "Facepunch Studios",
+      "publisher": "Facepunch Studios",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Massively Multiplayer",
+        "RPG"
+      ],
+      "store_url": "https://store.steampowered.com/app/252490/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.1920x1080.jpg?t=1781536981",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "玩家从裸身开局采集材料、制作工具和武器，寻找地点建设基地并储存物资；与环境和其他玩家争夺资源、结盟或掠夺，服务器周期性重置让玩家反复经历从零到强势的过程。",
+      "core_hook": "在线世界中其他玩家既是最大威胁也是主要内容；基地、库存和关系网会因每次突袭而真实损失，风险制造高强度故事。",
+      "monetization": "付费买断；官方 DLC、Rust 皮肤商店/市场和 Rust+ 订阅提供额外付费。当前评价对订阅和新增收费方式有明显争议。",
+      "success_factors": [
+        "生存、建造和 PvP 在同一服务器上相互影响，使玩家关系成为动态内容。",
+        "蓝图与资源成长、基地防守和服务器 wipe 提供清楚的长短期目标。",
+        "突袭与反突袭带来高风险、可讲述、适合视频传播的玩家故事。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "支持者喜欢和朋友建家、临时结盟、抢资源以及从弱势成长的强烈故事感。",
+          "玩家认可沙盒交互自由度和长期服务器竞争所带来的不可预测性。"
+        ],
+        "negative": [
+          "负面评价强调极高时间投入、社区毒性和新手/单人玩家容易被强队碾压。",
+          "玩家也批评作弊、运行性能，以及新增订阅收费让基础定制内容变成付费功能。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/252490/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 1234073,
+          "total_negative": 190768,
+          "total_reviews": 1424841,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/252490/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=252490&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/252490/reviews/"
+        }
+      ],
+      "players_at_snapshot": 52097,
+      "peak_in_snapshot": 94644,
+      "is_free": false,
+      "listed_price_usd": 19.99,
+      "release_date": "Feb 8, 2018",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 14,
+      "steam_chart_rank": 15,
+      "appid": 3240220,
+      "title": "Grand Theft Auto V Enhanced",
+      "developer": "Rockstar North",
+      "publisher": "Rockstar Games",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Racing"
+      ],
+      "store_url": "https://store.steampowered.com/app/3240220/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "在洛圣都完成剧情任务、驾驶和开放世界活动；GTA Online 让玩家继续进行合作任务、抢劫、职业经营和自由模式活动，并通过载具、房产和角色装扮扩展个人玩法。",
+      "core_hook": "单人电影式叙事与多人沙盒共用同一座高密度城市；玩家可以在任务、探索、社交和自创挑战间自由切换。",
+      "monetization": "买断制；GTA Online 另有 Shark Cards 等可选付费货币及付费内容。Steam 当前版本还需要 Rockstar 账号与相关启动/安全组件，构成购买和进入门槛。",
+      "success_factors": [
+        "主线剧情、角色切换与城市探索给单人玩家完整体验，降低只靠在线运营的风险。",
+        "长期扩展的在线抢劫、载具和玩家目标把核心世界转成社交平台。",
+        "庞大模组、视频和用户故事持续为旧内容带来发现与回流。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家赞赏仍然成立的剧情、开放世界探索、任务设计和丰富在线内容。",
+          "一部分玩家认为画面升级和载入优化让旧作在新设备上仍值得重玩。"
+        ],
+        "negative": [
+          "评价批评 Rockstar Launcher/旧账号绑定和单人游玩也需登录所造成的进入障碍。",
+          "安全组件、语音/文字聊天变更、性能和在线模式收费方式也是常见不满。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/3240220/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 222737,
+          "total_negative": 40091,
+          "total_reviews": 262828,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/3240220/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=3240220&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/3240220/reviews/"
+        }
+      ],
+      "players_at_snapshot": 51979,
+      "peak_in_snapshot": 87667,
+      "is_free": false,
+      "listed_price_usd": 14.99,
+      "release_date": "Mar 4, 2025",
+      "early_access": false,
+      "steam_app_type": "game",
+      "version_note": "GTA V Enhanced 与 GTA V Legacy 是不同 Steam App ID；榜单并发数按应用分别统计。"
+    },
+    {
+      "rank": 15,
+      "steam_chart_rank": 16,
+      "appid": 3678970,
+      "title": "TBH: Task Bar Hero",
+      "developer": "Nugem Studio, Tesseract Studio",
+      "publisher": "Nugem Studio, Smilegate STOVE",
+      "genre": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/3678970/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678970/5a3d304f755ba0f244a3afb9348c466286034895/ss_5a3d304f755ba0f244a3afb9348c466286034895.1920x1080.jpg?t=1796086586",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "像素英雄常驻于任务栏，在后台持续战斗和积累收益；玩家通过几秒钟查看来选择职业、技能、装备和升级路线，再继续让角色自动推进。",
+      "core_hook": "用几秒钟的注意力参与角色养成，把“挂机”与工作/日常桌面共存；横向小窗让进度一直在视野边缘。",
+      "monetization": "Steam 标记为免费游玩；评价提到付费职业/船只、仓库类 DLC 和横幅广告。付费内容与广告呈现可能影响原本轻量、后台运行的定位。",
+      "success_factors": [
+        "几乎不用持续操作，适合碎片时间和长时间后台运行。",
+        "任务栏位置把游戏变成桌面伴侣，视觉进度成为低成本回访提醒。",
+        "职业、技能和装备构筑给简单挂机循环增加轻度策略目标。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家欣赏无需反射操作、能在工作时旁观进展，以及开发者积极更新。",
+          "低门槛和像素英雄收集让它适合作为长期轻量桌面游戏。"
+        ],
+        "negative": [
+          "评价指出挂机久了成长会变慢，付费职业/道具和广告会让免费体验出现压力。",
+          "玩家担忧断网触发账号限制、封禁申诉困难及后台运行的安全/性能问题。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/3678970/reviews/",
+        "rating_summary": {
+          "score_label": "Mixed",
+          "total_positive": 38995,
+          "total_negative": 24075,
+          "total_reviews": 63070,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/3678970/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=3678970&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/3678970/reviews/"
+        }
+      ],
+      "players_at_snapshot": 48514,
+      "peak_in_snapshot": 54673,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "May 27, 2026",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 16,
+      "steam_chart_rank": 17,
+      "appid": 236390,
+      "title": "War Thunder",
+      "developer": "Gaijin Entertainment",
+      "publisher": "Gaijin Network Ltd",
+      "genre": [
+        "Action",
+        "Massively Multiplayer",
+        "Simulation",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/236390/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/de6d75a09c3cd2a91ae9d6aadded27206ca1808b/ss_de6d75a09c3cd2a91ae9d6aadded27206ca1808b.1920x1080.jpg?t=1797412150",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "玩家在陆战、空战和海战中驾驶历史或现代载具完成目标；战斗获得经验和银狮以研究科技树、配置战斗编队，再进入更高等级的载具和对抗。",
+      "core_hook": "航空、装甲与舰船都在同一个长期研究系统中；载具细节、弹道、部位损伤和战斗等级带来独特军事模拟感。",
+      "monetization": "免费游玩；高级账号时间、付费载具、外观和加速推进是主要付费点。进阶研究时间和载具战力对付费的敏感度是评价争议来源。",
+      "success_factors": [
+        "可从同一科技树追逐不同军种，覆盖模拟、收藏和竞争玩家。",
+        "复杂载具模型与部位破坏让知识和装备熟练度产生持续提升目标。",
+        "季度更新与真实装备题材保持社区讨论和长期收集欲望。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家喜欢飞机/坦克/舰船的广度、载具模型细节和与朋友组队作战。",
+          "多种真实与街机模式允许不同程度的军事模拟玩家找到合适节奏。"
+        ],
+        "negative": [
+          "最常见抱怨是科技树研磨时间过长，付费高级载具/账号影响成长与平衡感。",
+          "玩家也批评匹配等级、载具平衡、排队等待和社区沟通。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/236390/reviews/",
+        "rating_summary": {
+          "score_label": "Mostly Positive",
+          "total_positive": 579348,
+          "total_negative": 233857,
+          "total_reviews": 813205,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/236390/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=236390&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/236390/reviews/"
+        }
+      ],
+      "players_at_snapshot": 44928,
+      "peak_in_snapshot": 86305,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Aug 15, 2013",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 17,
+      "steam_chart_rank": 18,
+      "appid": 3393110,
+      "title": "AION 2",
+      "developer": "NC",
+      "publisher": "NC",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/3393110/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/517655424f56e352896ec2da69e31208c5a2e88f/ss_517655424f56e352896ec2da69e31208c5a2e88f.1920x1080.jpg?t=1797429672",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "玩家创建奇幻角色，完成主线和支线任务，升级职业并进入日常副本、远征与跨阵营 PvP；装备、资源和角色成长用于挑战更高阶内容，社交/公会支撑长期组队。",
+      "core_hook": "大型多人世界、角色外观定制、职业技能和阵营 PvP 提供韩国 MMO 常见的连续成长目标与社交归属。",
+      "monetization": "Steam 商店标免费游玩；玩家评价提到订阅权益、额外副本次数/精力和 PvP 付费优势。该部分视为玩家观察，具体不同地区收费方案需按商店页复核。",
+      "success_factors": [
+        "大规模角色成长和周期性副本/赛季给出持续投入目标。",
+        "画面、角色捏脸和高频内容目标帮助新品初期快速吸引 MMO 玩家。",
+        "公开世界的 PvP 与公会协作能把装备成长转化为社会竞争。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家喜欢画面、角色定制、剧情开局和亚洲服务器所提供的 MMO 社交选择。",
+          "一部分评论认可其上手轻松、内容更新和初期成长反馈。"
+        ],
+        "negative": [
+          "玩家指出日常内容循环重复、主线短、战斗职业差异不足及后期追赶困难。",
+          "对订阅/付费优势、PvP 公平、服务器延迟、机器人和客服的担忧较多。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/3393110/reviews/",
+        "rating_summary": {
+          "score_label": "Mixed",
+          "total_positive": 30688,
+          "total_negative": 26033,
+          "total_reviews": 56721,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/3393110/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=3393110&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/3393110/reviews/"
+        }
+      ],
+      "players_at_snapshot": 43642,
+      "peak_in_snapshot": 101271,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Oct 5, 2026",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 18,
+      "steam_chart_rank": 19,
+      "appid": 2507950,
+      "title": "Delta Force",
+      "developer": "Team Jade",
+      "publisher": "TiMi Studio Group",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "Free To Play"
+      ],
+      "store_url": "https://store.steampowered.com/app/2507950/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/ca57e306bfb6e0ad73ca5227448dd5d068dd5005/ss_ca57e306bfb6e0ad73ca5227448dd5d068dd5005.1920x1080.jpg?t=1796177710",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "在大型团队战争模式中使用操作员与武器参与多目标战斗，或进入高风险搜撤模式搜集装备、完成目标并撤离；不同模式共用枪械自定义与成长目标。",
+      "core_hook": "用免费入口把大规模战线、团队射击与撤离玩法放进一个游戏中心，玩家能按当日时间和风险偏好切换模式。",
+      "monetization": "免费游玩；商店/外观、赛季通行证和运营商品是主要付费方向。Steam 玩家评价将部分装扮售卖称为抽取式或手游式，但具体当前价格应以商店为准。",
+      "success_factors": [
+        "多个射击模式共享玩家基础，减少单一模式冷却时的流失。",
+        "熟悉的枪械手感与不同规模的团队玩法，为 FPS 玩家提供快速识别的入门点。",
+        "免费游玩和跨模式成长适合好友拉新与长期运营。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家称赞枪械手感、操作员、地图和大规模战争模式的爽快度。",
+          "玩家认为其融合了多种射击体验，学习后能同时玩团队战和撤离模式。"
+        ],
+        "negative": [
+          "负面评价集中在组队/技能水平匹配、作弊、网络命中判定和性能不稳定。",
+          "大量下载体积、冗余资源和更新下载被玩家反复抱怨。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/2507950/reviews/",
+        "rating_summary": {
+          "score_label": "Mixed",
+          "total_positive": 117271,
+          "total_negative": 86182,
+          "total_reviews": 203453,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/2507950/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=2507950&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/2507950/reviews/"
+        }
+      ],
+      "players_at_snapshot": 43151,
+      "peak_in_snapshot": 80800,
+      "is_free": true,
+      "listed_price_usd": null,
+      "release_date": "Dec 4, 2024",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 19,
+      "steam_chart_rank": 20,
+      "appid": 1623730,
+      "title": "Palworld",
+      "developer": "Pocketpair",
+      "publisher": "Pocketpair",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "store_url": "https://store.steampowered.com/app/1623730/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "探索开放世界、捕捉并训练 Pals，使用它们战斗、采集、耕作和经营基地；制作装备、挑战首领并与朋友联机，将生存、自动化和生物收集串成成长循环。",
+      "core_hook": "把可爱的伙伴收集与生存建造、基地自动化、武器战斗结合，既能轻松探索也能深度优化生产链。",
+      "monetization": "截至该快照为买断制游戏，商店价格受促销影响；玩家评价称主要大型更新持续免费。没有证据显示以抽取付费作为核心变现。",
+      "success_factors": [
+        "生物收集为采集、战斗和基地工作同时提供奖励，捕获行为不断改变玩法组合。",
+        "生存建造和自动化带来不同于单纯收集游戏的长期优化目标。",
+        "多人联机、夸张武器和可分享的伙伴故事扩展了社交传播。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家称赞伙伴设计、捕捉和探索、建造基地及朋友联机的内容密度。",
+          "评论认可买断后仍有免费大型更新，认为相对价格可玩时间充足。"
+        ],
+        "negative": [
+          "部分评价认为后期内容深度不足、任务重复、故事弱或生存系统浅。",
+          "玩家也批评 AI/性能问题和版本推进慢，担忧创意被同类玩法稀释。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/1623730/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 488250,
+          "total_negative": 26893,
+          "total_reviews": 515143,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/1623730/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=1623730&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/1623730/reviews/"
+        }
+      ],
+      "players_at_snapshot": 41907,
+      "peak_in_snapshot": 68117,
+      "is_free": false,
+      "listed_price_usd": 20.99,
+      "release_date": "Jul 9, 2026",
+      "early_access": false,
+      "steam_app_type": "game"
+    },
+    {
+      "rank": 20,
+      "steam_chart_rank": 21,
+      "appid": 271590,
+      "title": "Grand Theft Auto V Legacy",
+      "developer": "Rockstar North",
+      "publisher": "Rockstar Games",
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
+      "store_url": "https://store.steampowered.com/app/271590/",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_32aa18ab3175e3002217862dd5917646d298ab6b.1920x1080.jpg?t=1765387725",
+      "image_type": "Steam 官方商店首张截图",
+      "gameplay_loop": "GTA V Legacy 延续洛圣都单人故事和开放世界活动，同时通过旧版 GTA Online 提供驾驶、任务、抢劫、商业经营和自由模式；车辆、房产、武器和角色成长驱动长期在线循环。",
+      "core_hook": "经过多年积累的故事、地图和在线内容构成极高内容密度；旧版客户端为老设备和既有好友/模组生态保留入口。",
+      "monetization": "买断制；在线模式通过 Shark Cards 等可选货币和扩展商品收费。Legacy 与 Enhanced 是不同 Steam 应用，价格/兼容性和账号需求应分开核验。",
+      "success_factors": [
+        "单人故事有完整叙事闭环，开放世界也支持自由探索和自定目标。",
+        "多年的 GTA Online 任务和玩家社交保留了大规模长期内容池。",
+        "Legacy 构建了与 Enhanced 并存的版本兼容选择，老设备用户评价其运行更容易。"
+      ],
+      "player_feedback": {
+        "positive": [
+          "玩家怀念主线故事、城市氛围和开放驾驶，认为长期以来仍有大量玩法。",
+          "部分老硬件用户认为 Legacy 比新版更容易运行，回忆和好友生态也维持回流。"
+        ],
+        "negative": [
+          "近期评价批评 Rockstar Launcher/账号绑定，认为这会阻止单人内容启动。",
+          "安全组件、稳定性、在线模式商业化和老旧服务器体验是主要负面主题。"
+        ],
+        "evidence_source_url": "https://store.steampowered.com/app/271590/reviews/",
+        "rating_summary": {
+          "score_label": "Very Positive",
+          "total_positive": 1838058,
+          "total_negative": 256094,
+          "total_reviews": 2094152,
+          "as_of": "2026-12-17T09:03:42Z"
+        },
+        "sampling_note": "Steam 总体评价标签与赞/踩数取 Valve IUserReviewsService 的 all-language query_summary；定性主题由英文 Helpful 排序评价样本概括，API 默认使用近 30 日窗口，在评价不足时可能自动扩大时间范围。评论主题不是总体调查结果；新作、地区语言及近期版本都会影响样本。Deadlock 暂无 Steam 评价，改列官方论坛/Steam 社区讨论，并明确标示。"
+      },
+      "sources": [
+        {
+          "label": "Steam 商店页",
+          "url": "https://store.steampowered.com/app/271590/"
+        },
+        {
+          "label": "Steam 商店详情 API",
+          "url": "https://store.steampowered.com/api/appdetails?appids=271590&cc=us&l=en"
+        },
+        {
+          "label": "Steam 玩家评价",
+          "url": "https://store.steampowered.com/app/271590/reviews/"
+        }
+      ],
+      "players_at_snapshot": 40199,
+      "peak_in_snapshot": 66664,
+      "is_free": false,
+      "listed_price_usd": null,
+      "release_date": "Apr 13, 2015",
+      "early_access": false,
+      "steam_app_type": "game",
+      "version_note": "GTA V Enhanced 与 GTA V Legacy 是不同 Steam App ID；榜单并发数按应用分别统计。"
+    }
+  ]
+}

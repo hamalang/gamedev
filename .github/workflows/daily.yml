@@ -1,0 +1,60 @@
+name: Daily game research
+
+on:
+  schedule:
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  analyze-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Set UTC report date
+        run: echo "REPORT_DATE=$(date -u +%F)" >> "$GITHUB_ENV"
+      - name: Collect current store evidence
+        run: npm run collect
+      - name: Analyze each chart entry independently
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_CHAT_COMPLETIONS_URL: ${{ vars.LLM_CHAT_COMPLETIONS_URL }}
+          ANALYSIS_CONCURRENCY: '2'
+        run: npm run analyze
+      - run: npm run report
+      - run: npm test
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - name: Commit dated evidence and report archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "data/evidence/$REPORT_DATE" "data/profiles/$REPORT_DATE" "reports/$REPORT_DATE.md" "reports/$REPORT_DATE.json" reports/index.json SUMMARY.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish game research report $REPORT_DATE"
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

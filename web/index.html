@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102820">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <meta name="description" content="iOS、Google Play 与 Steam 热门游戏的每日榜单、独立深度画像、玩法拆解和玩家反馈。">
+  <title>游研观察室 · 每日游戏市场报告</title>
+  <link rel="preconnect" href="https://is1-ssl.mzstatic.com">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="游研观察室首页"><span class="brand-mark">游</span><span><strong>游研观察室</strong><small>GAME MARKET OBSERVATORY</small></span></a>
+    <nav aria-label="主要导航"><a href="#rankings">榜单</a><a href="#insights">市场观察</a><a href="#method">研究方法</a><a id="summary-link" href="./SUMMARY.md">完整报告 ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">DAILY MARKET INTELLIGENCE <span id="report-date">读取报告中</span></p><h1>看懂热门游戏<br><em>为什么好玩。</em></h1><p class="hero-lede">追踪 iOS、Google Play 与 Steam 榜单，逐款拆解玩法循环、商业化、玩家声音和可验证的设计实验。</p><a class="hero-link" href="#rankings">浏览 60 款游戏 <span>↓</span></a></div>
+      <div class="hero-stamp" aria-hidden="true"><div class="stamp-orbit orbit-one"></div><div class="stamp-orbit orbit-two"></div><div class="stamp-core">60<small>独立画像</small></div><span class="stamp-dot dot-one"></span><span class="stamp-dot dot-two"></span><span class="stamp-dot dot-three"></span></div>
+      <div class="hero-foot"><span>市场快照 · <span id="snapshot-time">—</span></span><span>榜单代表热度信号，不代表收入排名或成功因果</span></div>
+    </section>
+
+    <section class="metrics" id="overview" aria-label="报告概况"></section>
+
+    <section class="insights-section" id="insights">
+      <div class="section-heading"><div><p class="eyebrow">FIELD NOTES</p><h2>跨游戏观察</h2></div><p>基于当日报告中的 60 份独立分析；机制判断均是待验证的假设。</p></div>
+      <div class="insights-grid" id="insights-grid"></div>
+    </section>
+
+    <section class="catalog-section" id="rankings">
+      <div class="section-heading catalog-heading"><div><p class="eyebrow">THE DAILY CHARTS</p><h2>热门游戏档案</h2></div><label class="archive-control">报告日期<select id="report-select" aria-label="选择报告日期"></select></label></div>
+      <div class="toolbar"><div class="platform-tabs" role="group" aria-label="筛选平台"><button class="tab active" data-platform="all">全部平台 <span>60</span></button><button class="tab" data-platform="ios">iOS</button><button class="tab" data-platform="android">Google Play</button><button class="tab" data-platform="steam">Steam</button></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索游戏或开发者" aria-label="搜索游戏或开发者"><kbd>⌘ K</kbd></label></div>
+      <div id="platform-sections" class="platform-sections" aria-live="polite"></div>
+    </section>
+
+    <section class="method-section" id="method"><div><p class="eyebrow">HOW TO READ THIS REPORT</p><h2>指标各有口径，<br>结论留有边界。</h2></div><div class="method-copy" id="method-copy"></div></section>
+  </main>
+  <footer><a class="brand" href="./"><span class="brand-mark">游</span><span><strong>游研观察室</strong><small>OPEN RESEARCH ARCHIVE</small></span></a><p>数据来自公开商店与榜单。画像提供设计研究线索，不替代真实的留存、营收和玩家访谈数据。</p><a id="download-data" href="./latest.json" download>下载本期数据 ↗</a></footer>
+
+  <dialog id="detail-dialog" aria-labelledby="detail-title"><button class="dialog-close" aria-label="关闭详情">×</button><article id="detail-content"></article></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
