@@ -136,17 +136,109 @@ function gameEvidence(platform, game) {
   };
 }
 
+function uniqueHttpUrls(values) {
+  return [...new Set(values.filter(value => typeof value === 'string' && /^https?:\/\//.test(value)))];
+}
+
+function allowedSourceUrls(platform, game) {
+  return uniqueHttpUrls([
+    platform.source_url,
+    game.store_url,
+    ...(game.sources || []).map(source => source?.url),
+    ...(game.reviews || []).map(review => review?.url)
+  ]);
+}
+
+// Models occasionally copy an invented review id or a source URL from a
+// different game. Remove those unsupported claims before the strict validator
+// runs, then let the repair prompt fill any missing evidence back in.
+function normalizeProfile(profile, platform, game) {
+  if (!profile || typeof profile !== 'object' || Array.isArray(profile)) return profile;
+  const reviewIds = new Set((game.reviews || []).map(review => String(review.id)));
+  const feedback = profile.feedback;
+  if (feedback && typeof feedback === 'object') {
+    for (const polarity of ['positive', 'negative']) {
+      const themes = Array.isArray(feedback[polarity]) ? feedback[polarity] : [];
+      feedback[polarity] = themes.flatMap(theme => {
+        if (!theme || typeof theme !== 'object') return [];
+        const rawIds = [...new Set((Array.isArray(theme.review_ids) ? theme.review_ids : [])
+          .map(id => String(id)))];
+        const ids = rawIds.filter(id => reviewIds.has(id));
+        return rawIds.length === ids.length && typeof theme.theme === 'string' && theme.theme.trim() && ids.length
+          ? [{ ...theme, review_ids: ids }] : [];
+      });
+    }
+  }
+  const sources = Array.isArray(profile.sources) ? profile.sources : [];
+  const allowed = new Set(allowedSourceUrls(platform, game));
+  const seen = new Set();
+  const cleanSources = sources.flatMap(source => {
+    if (!source || typeof source !== 'object') return [];
+    const url = String(source.url || '');
+    const label = String(source.label || '').trim();
+    if (!label || !allowed.has(url) || seen.has(url)) return [];
+    seen.add(url);
+    return [{ ...source, label, url }];
+  });
+  // Always retain the two primary facts needed by the report, using URLs that
+  // came directly from the collected snapshot. This is deterministic evidence
+  // completion, not a generated citation.
+  const canonicalSources = [
+    { label: '当前游戏商店页', url: game.store_url },
+    { label: '榜单源', url: platform.source_url }
+  ];
+  for (const source of canonicalSources) {
+    if (source.url && allowed.has(source.url) && !seen.has(source.url)) {
+      seen.add(source.url);
+      cleanSources.push(source);
+    }
+  }
+  profile.sources = cleanSources;
+  return profile;
+}
+
 function profilePrompt(platform, game, date) {
   return [
     '你是游戏产品研究员，只研究下面这一款游戏。请从商店元数据、当前截图 URL 和指定评论样本中做独立分析。',
     '返回纯 JSON 对象，不要代码围栏，严格符合下列字段：key,title,researched_at,analyst,positioning,gameplay,systems,monetization,success_factors,risks,takeaways,feedback,sources。',
-    '中文深度分析至少 900 个汉字。gameplay 至少 120 字，systems 至少 100 字。至少 3 个 success_factors（每项 title/analysis），2 个 risks，2 个 takeaways。',
+    '中文深度分析至少 900 个汉字；为避免边界误差，positioning、gameplay、systems、monetization 分别写到至少 180 个汉字。至少 3 个 success_factors（每项 title/analysis），2 个 risks，2 个 takeaways。',
     '玩法应写明操作、目标、失败代价、短局/日常/长期循环；系统讲资源、成长、活动、社交如何相连；商业化须把商店事实与推测分开，不推算营收或因果。成功机制写成由机制到行为再到可能结果的假设，并说明怎样验证。',
     'feedback 格式为 {positive:[{theme,review_ids}],negative:[{theme,review_ids}],caveat}。只能使用该游戏给出的真实评论 id；把评论归纳成中文主题，不伪造玩家意见。没有对应极性的证据则该数组可空并解释限制。Steam score 的 5/1 表示推荐/不推荐，不是星级。样本不足要清楚说明。',
-    '截图 URL 是证据链接，无须下载；sources 至少包含当前游戏商店页和榜单源，URL 从给定材料取。分析当前证据，未知的规则和数值明确标未知。',
+    '截图 URL 是证据链接，无须下载；sources 至少包含当前游戏商店页和榜单源，且每个 URL 必须逐字复制给定材料中的 URL，不能自行拼接或引用其他游戏。review_ids 也必须逐字复制该游戏给出的评论 id。分析当前证据，未知的规则和数值明确标未知。',
     '游戏数据：\n' + JSON.stringify(gameEvidence(platform, game)),
     '输出必须设置 key 为 ' + game.key + '，title 为 ' + JSON.stringify(game.title) + '，researched_at 为 ' + date + '，analyst 为 daily_independent_analysis。'
   ].join('\n\n');
+}
+
+function repairPrompt(platform, game, date, profile, issues) {
+  return [
+    '上一版 JSON 未通过严格校验。请只输出修正后的完整 JSON，不要解释、不要代码围栏。',
+    '逐条修复这些问题：\n- ' + issues.join('\n- '),
+    '再次检查：positioning、gameplay、systems、monetization 各至少 180 个汉字；总中文至少 1200 个汉字；sources 至少 2 项且只能使用允许的 URL；feedback 中每个 review_id 只能来自允许的评论 id。不要缩写字段，不要省略字段。',
+    '允许的 source URL：' + JSON.stringify(allowedSourceUrls(platform, game)),
+    '允许的 review id：' + JSON.stringify((game.reviews || []).map(review => String(review.id))),
+    '原始证据和字段要求：\n' + profilePrompt(platform, game, date),
+    '上一版输出：\n' + JSON.stringify(profile)
+  ].join('\n\n');
+}
+
+async function generateValidatedProfile(platform, game, date) {
+  const baseMessages = [
+    { role: 'system', content: '你输出严谨、具体的中文游戏研究报告。不得伪造事实、评论、评论编号或来源。只输出可解析 JSON。' },
+    { role: 'user', content: profilePrompt(platform, game, date) }
+  ];
+  let profile = normalizeProfile(await invoke(baseMessages, 3500), platform, game);
+  let issues = validateProfile(game, profile, date);
+  for (let attempt = 1; issues.length && attempt <= 2; attempt++) {
+    profile = normalizeProfile(await invoke([
+      { role: 'system', content: '你是严格的 JSON 修复器。只返回完整、可解析的中文游戏研究画像 JSON。不得伪造评论编号或来源。' },
+      { role: 'user', content: repairPrompt(platform, game, date, profile, issues) }
+    ], 3500), platform, game);
+    issues = validateProfile(game, profile, date);
+    if (!issues.length) console.log('Repaired ' + game.key + ' on attempt ' + attempt);
+  }
+  if (issues.length) throw new Error(issues.join('; '));
+  return profile;
 }
 
 async function mapLimit(items, limit, fn) {
@@ -181,12 +273,7 @@ export async function analyze(date = DATE) {
   const failed = [];
   await mapLimit(targets, CONCURRENCY, async ({ platform, game }) => {
     try {
-      const profile = await invoke([
-        { role: 'system', content: '你输出严谨、具体的中文游戏研究报告。不得伪造事实、评论、评论编号或来源。只输出可解析 JSON。' },
-        { role: 'user', content: profilePrompt(platform, game, date) }
-      ], 3000);
-      const issues = validateProfile(game, profile, date);
-      if (issues.length) throw new Error(issues.join('; '));
+      const profile = await generateValidatedProfile(platform, game, date);
       await fs.writeFile(path.join(outputDir, game.key + '.json'), JSON.stringify(profile, null, 2) + '\n');
       console.log('Analyzed ' + game.key + ' (' + platform.name + ' #' + game.rank + ')');
     } catch (error) { failed.push({ key: game.key, error: error.message }); console.error('Failed ' + game.key + ': ' + error.message); }
