@@ -49,6 +49,14 @@ npm run analyze 对 60 款游戏分别发起一次独立上下文的分析请求
 3. 如果服务使用非默认地址，添加 variable LLM_CHAT_COMPLETIONS_URL。
 4. 确认 Pages 的发布源为 GitHub Actions，Actions 对仓库拥有写入报告归档的权限。
 
+也可以使用已登录的 GitHub CLI 配置前两项；命令会交互式读取密钥，不要把密钥写进仓库：
+
+    gh secret set LLM_API_KEY --repo hamalang/gamedev
+    gh variable set LLM_MODEL --repo hamalang/gamedev --body '<model-name>'
+    gh variable set LLM_CHAT_COMPLETIONS_URL --repo hamalang/gamedev --body '<https://provider.example/v1/chat/completions>'
+
+配置后运行 `gh workflow run "Daily game research" --repo hamalang/gamedev --ref main`，再用 `gh run list --repo hamalang/gamedev` 查看结果。每日工作流会在采集前检查密钥和模型名是否存在，且不会输出密钥内容。
+
 未配置有效模型访问凭据时，定时任务会在模型分析步骤失败，保留现有线上报告；它不会用空白模板或占位文本伪装当天分析已完成。手动运行 Daily game research workflow 可提前生成一次报告。
 
 ## 开发检查

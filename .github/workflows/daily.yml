@@ -28,6 +28,20 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Check model configuration
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: |
+          if [ -z "$LLM_API_KEY" ]; then
+            echo '::error::Missing repository secret LLM_API_KEY. Configure it in Settings > Secrets and variables > Actions.'
+            exit 1
+          fi
+          if [ -z "$LLM_MODEL" ]; then
+            echo '::error::Missing repository variable LLM_MODEL. Configure it in Settings > Secrets and variables > Actions.'
+            exit 1
+          fi
+          echo 'Model configuration is present; the secret value is not printed.'
       - name: Set UTC report date
         run: echo "REPORT_DATE=$(date -u +%F)" >> "$GITHUB_ENV"
       - name: Collect current store evidence
