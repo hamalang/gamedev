@@ -9,6 +9,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  copilot-requests: write
 
 concurrency:
   group: pages
@@ -32,26 +33,36 @@ jobs:
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'copilot' }}
         run: |
-          if [ -z "$LLM_API_KEY" ]; then
-            echo '::error::Missing repository secret LLM_API_KEY. Configure it in Settings > Secrets and variables > Actions.'
+          if [ "$LLM_PROVIDER" = 'copilot' ]; then
+            echo 'Using GitHub Copilot CLI with the workflow token; no external LLM secret is required.'
+          elif [ "$LLM_PROVIDER" = 'openai' ]; then
+            if [ -z "$LLM_API_KEY" ] || [ -z "$LLM_MODEL" ]; then
+              echo '::error::LLM_PROVIDER=openai requires repository secret LLM_API_KEY and variable LLM_MODEL.'
+              exit 1
+            fi
+            echo 'Using the configured OpenAI-compatible model provider; the secret value is not printed.'
+          else
+            echo "::error::Unsupported LLM_PROVIDER: $LLM_PROVIDER. Use copilot or openai."
             exit 1
           fi
-          if [ -z "$LLM_MODEL" ]; then
-            echo '::error::Missing repository variable LLM_MODEL. Configure it in Settings > Secrets and variables > Actions.'
-            exit 1
-          fi
-          echo 'Model configuration is present; the secret value is not printed.'
       - name: Set UTC report date
         run: echo "REPORT_DATE=$(date -u +%F)" >> "$GITHUB_ENV"
       - name: Collect current store evidence
         run: npm run collect
+      - name: Install Copilot CLI
+        if: ${{ vars.LLM_PROVIDER == '' || vars.LLM_PROVIDER == 'copilot' }}
+        run: npm install --global @github/copilot
       - name: Analyze each chart entry independently
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'copilot' }}
           LLM_CHAT_COMPLETIONS_URL: ${{ vars.LLM_CHAT_COMPLETIONS_URL }}
           ANALYSIS_CONCURRENCY: '2'
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
         run: npm run analyze
       - run: npm run report
       - run: npm test

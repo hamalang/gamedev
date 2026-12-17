@@ -29,10 +29,11 @@
 
 默认日期使用 UTC。可设置 REPORT_DATE=YYYY-MM-DD 指定归档日期。采集结果保存到 data/evidence/<date>/；画像和跨游戏综合保存到 data/profiles/<date>/；Markdown、完整 JSON 和日期索引保存在 reports/。
 
-npm run analyze 对 60 款游戏分别发起一次独立上下文的分析请求，再用另一请求综合跨游戏观察。默认使用兼容 OpenAI Chat Completions 的服务。设置：
+npm run analyze 对 60 款游戏分别发起一次独立上下文的分析请求，再用另一请求综合跨游戏观察。GitHub Actions 默认通过 Copilot CLI 推理，也支持 OpenAI 兼容接口。设置：
 
+- LLM_PROVIDER：`copilot` 或 `openai`；未设置时默认使用 `copilot`。
 - LLM_API_KEY：模型服务 API 密钥。
-- LLM_MODEL：服务端支持的模型名称。
+- LLM_MODEL：服务端支持的模型名称；Copilot 模式留空时使用 Copilot CLI 默认模型。
 - LLM_CHAT_COMPLETIONS_URL：可选的兼容接口完整地址；默认 OpenAI Chat Completions。
 - ANALYSIS_CONCURRENCY：并行数，范围 1 至 6，默认 2。
 
@@ -42,22 +43,24 @@ npm run analyze 对 60 款游戏分别发起一次独立上下文的分析请求
 
 .github/workflows/pages.yml 在应用变更后构建和发布静态站点。.github/workflows/daily.yml 每天 15:00 UTC（美国东部夏令时 11:00、标准时 10:00）更新商店证据，逐游戏生成分析和综合报告，通过质量检查后归档，并部署新报告。
 
-要启用每日自动分析，请在仓库 Settings → Secrets and variables → Actions 设置：
+每日工作流默认使用 GitHub Copilot CLI 和 `copilot-requests: write` 权限，不需要额外的模型密钥。若仓库账号没有 Copilot Requests 权限，或希望使用其他 OpenAI 兼容服务，请在仓库 Settings → Secrets and variables → Actions 设置：
 
-1. 添加 repository secret LLM_API_KEY，使用所选兼容模型服务的密钥。
-2. 添加 repository variable LLM_MODEL，填该接口支持的精确模型名。
-3. 如果服务使用非默认地址，添加 variable LLM_CHAT_COMPLETIONS_URL。
-4. 确认 Pages 的发布源为 GitHub Actions，Actions 对仓库拥有写入报告归档的权限。
+1. 添加 repository variable `LLM_PROVIDER`，值为 `openai`。
+2. 添加 repository secret `LLM_API_KEY`，使用所选兼容模型服务的密钥。
+3. 添加 repository variable `LLM_MODEL`，填该接口支持的精确模型名。
+4. 如果服务使用非默认地址，添加 variable `LLM_CHAT_COMPLETIONS_URL`。
+5. 确认 Pages 的发布源为 GitHub Actions，Actions 对仓库拥有写入报告归档的权限。
 
-也可以使用已登录的 GitHub CLI 配置前两项；命令会交互式读取密钥，不要把密钥写进仓库：
+也可以使用已登录的 GitHub CLI 配置 OpenAI 兼容服务；命令会交互式读取密钥，不要把密钥写进仓库：
 
+    gh variable set LLM_PROVIDER --repo hamalang/gamedev --body 'openai'
     gh secret set LLM_API_KEY --repo hamalang/gamedev
     gh variable set LLM_MODEL --repo hamalang/gamedev --body '<model-name>'
     gh variable set LLM_CHAT_COMPLETIONS_URL --repo hamalang/gamedev --body '<https://provider.example/v1/chat/completions>'
 
-配置后运行 `gh workflow run "Daily game research" --repo hamalang/gamedev --ref main`，再用 `gh run list --repo hamalang/gamedev` 查看结果。每日工作流会在采集前检查密钥和模型名是否存在，且不会输出密钥内容。
+配置后运行 `gh workflow run "Daily game research" --repo hamalang/gamedev --ref main`，再用 `gh run list --repo hamalang/gamedev` 查看结果。每日工作流会在采集前检查后端配置，且不会输出密钥内容。
 
-未配置有效模型访问凭据时，定时任务会在模型分析步骤失败，保留现有线上报告；它不会用空白模板或占位文本伪装当天分析已完成。手动运行 Daily game research workflow 可提前生成一次报告。
+Copilot 模式不可用时，工作流会在模型分析步骤失败，保留现有线上报告；它不会用空白模板或占位文本伪装当天分析已完成。手动运行 Daily game research workflow 可提前生成一次报告。
 
 ## 开发检查
 

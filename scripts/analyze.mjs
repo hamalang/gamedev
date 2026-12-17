@@ -1,10 +1,13 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { spawn } from 'node:child_process';
 import { ROOT, readSnapshot, validateProfile, validateCorpus } from './validate.mjs';
 
 const API_URL = process.env.LLM_CHAT_COMPLETIONS_URL || 'https://api.openai.com/v1/chat/completions';
 const MODEL = process.env.LLM_MODEL;
 const API_KEY = process.env.LLM_API_KEY;
+const PROVIDER = (process.env.LLM_PROVIDER || (API_KEY ? 'openai' : 'copilot')).toLowerCase();
+const COPILOT_CLI = process.env.COPILOT_CLI_PATH || 'copilot';
 const DATE = process.env.REPORT_DATE || new Date().toISOString().slice(0, 10);
 const CONCURRENCY = Math.max(1, Math.min(6, Number(process.env.ANALYSIS_CONCURRENCY || 2)));
 
@@ -15,9 +18,67 @@ function textContent(value) {
 }
 function parseJson(content) {
   const cleaned = content.trim().replace(/^[\u0060]{3}(?:json)?\s*/i, '').replace(/\s*[\u0060]{3}$/, '');
-  return JSON.parse(cleaned);
+  try { return JSON.parse(cleaned); }
+  catch (error) {
+    const start = cleaned.indexOf('{');
+    const end = cleaned.lastIndexOf('}');
+    if (start >= 0 && end > start) return JSON.parse(cleaned.slice(start, end + 1));
+    throw error;
+  }
 }
+function invokeCopilot(messages) {
+  const system = messages.filter(message => message.role === 'system').map(message => String(message.content || '').trim()).filter(Boolean).join('\n\n');
+  const prompt = messages.filter(message => message.role !== 'system').map(message => String(message.content || '').trim()).filter(Boolean).join('\n\n');
+  const fullPrompt = system ? `${system}\n\n${prompt}` : prompt;
+  if (!fullPrompt) throw new Error('Copilot prompt is empty');
+  const modelArgs = MODEL ? ['--model', MODEL] : [];
+  return new Promise((resolve, reject) => {
+    const child = spawn(COPILOT_CLI, ['-p', fullPrompt, '-s', '--no-ask-user', ...modelArgs], { env: process.env });
+    let stdout = '';
+    let stderr = '';
+    let settled = false;
+    const timer = setTimeout(() => {
+      child.kill('SIGTERM');
+      if (!settled) { settled = true; reject(new Error('Copilot CLI timed out after 180000 ms')); }
+    }, 180000);
+    child.stdout.on('data', chunk => { stdout += chunk.toString(); });
+    child.stderr.on('data', chunk => { stderr += chunk.toString(); });
+    child.on('error', error => {
+      clearTimeout(timer);
+      if (!settled) { settled = true; reject(new Error(`Could not start Copilot CLI (${COPILOT_CLI}): ${error.message}`)); }
+    });
+    child.on('close', code => {
+      clearTimeout(timer);
+      if (settled) return;
+      settled = true;
+      if (code !== 0) {
+        const detail = stderr.trim().replace(/\s+/g, ' ').slice(0, 500);
+        reject(new Error(`Copilot CLI exited with code ${code}${detail ? ': ' + detail : ''}`));
+        return;
+      }
+      if (!stdout.trim()) { reject(new Error('Copilot CLI returned an empty response')); return; }
+      resolve(stdout);
+    });
+  });
+}
+
 async function invoke(messages, maxTokens) {
+  if (PROVIDER === 'copilot') {
+    let last;
+    for (let attempt = 0; attempt < 4; attempt++) {
+      try { return parseJson(await invokeCopilot(messages)); }
+      catch (error) {
+        last = error;
+        const message = String(error.message);
+        if (attempt === 3 || (!/rate|limit|timeout|temporar|5\d\d/i.test(message) && !message.includes('429'))) throw error;
+        await new Promise(resolve => setTimeout(resolve, (attempt + 1) * 5000));
+      }
+    }
+    throw last;
+  }
+  if (PROVIDER !== 'openai') throw new Error(`Unsupported LLM_PROVIDER: ${PROVIDER}. Use copilot or openai.`);
+  if (!API_KEY) throw new Error('LLM_API_KEY is required when LLM_PROVIDER=openai');
+  if (!MODEL) throw new Error('LLM_MODEL is required when LLM_PROVIDER=openai');
   let last;
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
@@ -110,8 +171,8 @@ function validateSynthesis(synthesis, keys) {
 }
 
 export async function analyze(date = DATE) {
-  if (!API_KEY) throw new Error('Daily analysis requires the GitHub Actions secret LLM_API_KEY. Add an OpenAI-compatible API key as a repository secret; no usable model credential is configured.');
-  if (!MODEL) throw new Error('Daily analysis requires the LLM_MODEL repository variable.');
+  if (PROVIDER === 'openai' && (!API_KEY || !MODEL)) throw new Error('LLM_PROVIDER=openai requires both LLM_API_KEY and LLM_MODEL.');
+  if (PROVIDER === 'copilot') console.log('Using GitHub Copilot CLI for model inference' + (MODEL ? ` (${MODEL})` : ' (default model)') + '.');
   const snapshot = await readSnapshot(date);
   const targets = snapshot.platforms.flatMap(platform => platform.games.map(game => ({ platform, game })));
   if (targets.length !== 60) throw new Error('Expected 60 chart entries before independent analysis; got ' + targets.length);
