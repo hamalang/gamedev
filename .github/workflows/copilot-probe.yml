@@ -1,0 +1,27 @@
+name: Copilot token probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  copilot-requests: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Install Copilot CLI
+        run: npm install --global @github/copilot
+      - name: Make one minimal inference request
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          copilot -p 'Return exactly JSON: {"ok":true}' -s --no-ask-user --model gpt-4.1 > response.txt
+          test -s response.txt
+          sed -n '1,5p' response.txt
