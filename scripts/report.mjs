@@ -1,12 +1,12 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { ROOT, locateProfile, readSnapshot, validateCorpus } from './validate.mjs';
+import { formatPrice } from '../web/formatters.js';
 
 const esc = value => String(value ?? '').replaceAll('|', '\\|').replaceAll('\n', ' ');
 const formatRating = game => game.platform === 'steam'
   ? (game.rating_summary?.review_score_desc ?? '评价数据缺失')
   : (Number.isFinite(Number(game.rating)) ? `${Number(game.rating).toFixed(2)} / 5` : '未提供');
-const formatPrice = game => game.is_free || Number(game.price) === 0 ? '免费' : `${game.currency ?? ''} ${game.price}`.trim();
 
 export async function createBundle(date, root = ROOT) {
   const snapshot = await readSnapshot(date, root);

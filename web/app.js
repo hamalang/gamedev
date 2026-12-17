@@ -1,10 +1,11 @@
+import { formatPrice as price } from './formatters.js';
+
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const state = { site: null, bundle: null, platform: 'all', query: '' };
 const labels = { ios: 'iOS · 美国区畅销榜', android: 'Google Play · 美国区畅销榜', steam: 'Steam · 全球同时在线' };
 function node(tag, className, text) { const e = document.createElement(tag); if (className) e.className = className; if (text !== undefined && text !== null) e.textContent = String(text); return e; }
 function number(value) { return Number(value || 0).toLocaleString('zh-CN'); }
-function price(g) { return g.is_free || Number(g.price) === 0 ? '免费' : ((g.currency || '') + ' ' + Number(g.price).toFixed(2)).trim(); }
 function signal(g) { return g.platform === 'steam' ? number(g.players) + ' 在线' : '榜单第 ' + g.rank; }
 function rating(g) { return g.platform === 'steam' ? (g.rating_summary?.review_score_desc || '社区评价') : (Number.isFinite(Number(g.rating)) ? Number(g.rating).toFixed(1) + ' ★' : '暂无评分'); }
 function extLink(label, href) { const a = node('a', '', label); a.href = href || '#'; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; }

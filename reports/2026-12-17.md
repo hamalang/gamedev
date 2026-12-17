@@ -77,7 +77,7 @@ Valve concurrent_in_game 快照；按可玩游戏顺序选前 20，保留原始�
 | 5 | [Bongo Cat](https://store.steampowered.com/app/3419430/) | Irox Games | 2 user reviews | 免费 | 1 |
 | 6 | [ROB RUN](https://store.steampowered.com/app/4262460/) | Kefir | No user reviews | 免费 | 0 |
 | 7 | [Team Fortress 2](https://store.steampowered.com/app/440/) | Valve | Mostly Positive | 免费 | 50 |
-| 8 | [Deadlock](https://store.steampowered.com/app/1422450/) | Valve | No user reviews | 免费 | 0 |
+| 8 | [Deadlock](https://store.steampowered.com/app/1422450/) | Valve | No user reviews | 价格未提供 | 0 |
 | 9 | [Apex Legends™](https://store.steampowered.com/app/1172470/) | Respawn | Mostly Positive | 免费 | 1 |
 | 10 | [Limbus Company](https://store.steampowered.com/app/1973530/) | ProjectMoon | No user reviews | 免费 | 0 |
 | 11 | [Slay the Spire 2](https://store.steampowered.com/app/2868840/) | Mega Crit | Very Positive | USD 24.99 | 50 |
@@ -88,7 +88,7 @@ Valve concurrent_in_game 快照；按可玩游戏顺序选前 20，保留原始�
 | 16 | [War Thunder](https://store.steampowered.com/app/236390/) | Gaijin Entertainment | Mixed | 免费 | 2 |
 | 17 | [TBH: Task Bar Hero](https://store.steampowered.com/app/3678970/) | Nugem Studio, Tesseract Studio | Mixed | 免费 | 4 |
 | 18 | [Delta Force](https://store.steampowered.com/app/2507950/) | Team Jade | No user reviews | 免费 | 0 |
-| 19 | [Grand Theft Auto V Legacy](https://store.steampowered.com/app/271590/) | Rockstar North | Very Positive | 免费 | 50 |
+| 19 | [Grand Theft Auto V Legacy](https://store.steampowered.com/app/271590/) | Rockstar North | Very Positive | 价格未提供 | 50 |
 | 20 | [Palworld](https://store.steampowered.com/app/1623730/) | Pocketpair | Overwhelmingly Positive | USD 20.99 | 50 |
 
 ## 跨游戏观察
@@ -2932,7 +2932,7 @@ Team Fortress 2 是免费多人团队射击游戏，以九个身份鲜明、能�
 
 #### 8. Deadlock
 
-**Valve** · Action · 全球同时在线采集值 84657 · 免费 · [商店页](https://store.steampowered.com/app/1422450/)
+**Valve** · Action · 全球同时在线采集值 84657 · 价格未提供 · [商店页](https://store.steampowered.com/app/1422450/)
 
 ![Deadlock 商店截图 1](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.1920x1080.jpg?t=1790716179)
 
@@ -3553,7 +3553,7 @@ Operator 能力、武器改装、队伍角色、地图目标、载具和多模�
 
 #### 19. Grand Theft Auto V Legacy
 
-**Rockstar North** · Action / Adventure · 全球同时在线采集值 48031 · 免费 · [商店页](https://store.steampowered.com/app/271590/)
+**Rockstar North** · Action / Adventure · 全球同时在线采集值 48031 · 价格未提供 · [商店页](https://store.steampowered.com/app/271590/)
 
 ![Grand Theft Auto V Legacy 商店截图 1](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_32aa18ab3175e3002217862dd5917646d298ab6b.1920x1080.jpg?t=1765387725)
 
