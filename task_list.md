@@ -26,7 +26,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | Steam | 19 | Geometry Dash | steam/19-geometry-dash | queued |
 | Steam | 20 | VRChat | steam/20-vrchat | queued |
 | iOS | 1 | MONOPOLY GO! | ios/01-monopoly-go | completed — batch 1 reviewed |
-| iOS | 2 | Royal Match | ios/02-royal-match | in progress — batch 2 |
+| iOS | 2 | Royal Match | ios/02-royal-match | completed — batch 2 |
 | iOS | 3 | Gossip Harbor®: Merge & Story | ios/03-gossip-harbor-merge-story | queued |
 | iOS | 4 | Roblox | ios/04-roblox | queued |
 | iOS | 5 | Candy Crush Saga | ios/05-candy-crush-saga | queued |

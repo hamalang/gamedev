@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#162454">
+  <title>Royal Match · Castle Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="crown">♛</span><div><small>ROYAL MATCH</small><strong>城堡花园</strong></div></div>
+      <button class="icon-button" id="settings" aria-label="打开设置">⚙</button>
+    </header>
+
+    <section class="resource-strip" aria-label="资源">
+      <div class="resource hearts"><span>♥</span><div><small>生命</small><b id="lives">5/5</b></div></div>
+      <div class="resource coins"><span>◈</span><div><small>金币</small><b id="coins">120</b></div><button id="coin-plus" aria-label="领取金币">＋</button></div>
+      <div class="resource level"><span>★</span><div><small>关卡</small><b id="level">12</b></div></div>
+    </section>
+
+    <section class="castle-card" aria-label="城堡修复进度">
+      <div class="castle-illustration"><span class="sun"></span><span class="tower tower-a">♜</span><span class="tower tower-b">♜</span><span class="flag">⚑</span></div>
+      <div class="castle-copy"><span class="eyebrow">RESTORE THE CASTLE</span><h1>皇家花园</h1><p>收集星星，让城堡重焕光彩</p><div class="castle-progress"><i id="castle-progress"></i></div><small><b id="stars">7</b> / 20 颗星星</small></div>
+      <button id="castle-button" class="castle-button" aria-label="查看城堡">›</button>
+    </section>
+
+    <section class="mission-panel" aria-label="本关目标">
+      <div class="mission-heading"><div><span class="eyebrow">LEVEL <b id="level-label">12</b></span><h2>花园里的午后</h2></div><div class="moves"><small>剩余步数</small><strong id="moves">24</strong></div></div>
+      <div class="goals"><div class="goal"><span class="gem gem-red"></span><b id="goal-red">12</b><small>红宝石</small></div><div class="goal"><span class="gem gem-blue"></span><b id="goal-blue">12</b><small>蓝宝石</small></div><div class="goal"><span class="gem gem-yellow"></span><b id="goal-yellow">12</b><small>太阳石</small></div><div class="goal"><span class="crate-icon">▦</span><b id="goal-crates">4</b><small>木箱</small></div></div>
+    </section>
+
+    <section class="board-wrap" aria-label="三消棋盘"><div id="board" class="board" role="grid" aria-label="8乘8棋盘"></div><div id="hint" class="hint" hidden>点击两个相邻棋子交换</div></section>
+
+    <section class="booster-bar" aria-label="助推器">
+      <button class="booster" id="hammer"><span>⚒</span><b>锤子</b><small>×<i id="hammer-count">2</i></small></button>
+      <button class="booster" id="shuffle"><span>⤨</span><b>洗牌</b><small>×<i id="shuffle-count">1</i></small></button>
+      <button class="booster booster-coin" id="extra-moves"><span>＋</span><b>加步</b><small>60 金币</small></button>
+    </section>
+    <p class="tip">匹配四枚会生成火箭 · 五枚会生成光球 · 组合助推器更强</p>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="modal-backdrop" id="modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="关闭">×</button><div id="modal-icon" class="modal-icon">♛</div><h2 id="modal-title"></h2><p id="modal-copy"></p><div id="modal-actions" class="modal-actions"></div></section></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
