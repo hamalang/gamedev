@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f1ead7">
+  <title>Royal Kingdom · Match & Rebuild</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b3760'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-size='24' font-family='serif' fill='%23f5cf62'%3E%E2%99%95%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-crest" aria-hidden="true">♜</span><div><small>THE KINGDOM OF</small><h1>Royal <b>Kingdom</b></h1></div></div>
+      <div class="wallet" aria-label="Resources">
+        <div class="wallet-chip lives-chip"><span aria-hidden="true">♥</span><b id="lives-count">5</b><small>Lives</small></div>
+        <div class="wallet-chip coin-chip"><span aria-hidden="true">●</span><b id="coin-count">0</b><small>Coins</small></div>
+        <div class="wallet-chip star-chip"><span aria-hidden="true">★</span><b id="star-count">0</b><small>Stars</small></div>
+      </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Game sections">
+      <button class="nav-tab selected" data-view="puzzle-view"><span>✦</span> Puzzle trail</button>
+      <button class="nav-tab" data-view="kingdom-view"><span>♜</span> Kingdom</button>
+      <button id="help-button" class="help-button" aria-label="How to play">?</button>
+    </nav>
+
+    <section id="puzzle-view" class="view puzzle-view">
+      <section class="story-banner" aria-labelledby="level-heading">
+        <div class="story-copy"><span class="chapter-pill">CHAPTER 1 · THE SHADOW GATE</span><p class="story-eyebrow">KING RICHARD'S QUEST</p><h2 id="level-heading">A path to the throne</h2><p>Help Princess Bella and the Wizard break the Dark King's hold on the old castle.</p></div>
+        <div class="story-art" aria-hidden="true"><div class="hill hill-back"></div><div class="castle"><i></i><b></b><em></em><span>♜</span></div><div class="hero-silhouette">♞</div><div class="spark spark-a">✦</div><div class="spark spark-b">✧</div></div>
+      </section>
+
+      <div class="level-strip">
+        <div class="level-marker"><small>LEVEL</small><b id="level-number">1</b></div>
+        <div class="level-copy"><b id="level-title">The Shadow Gate</b><small id="level-subtitle">Break the crates and gather crowns</small></div>
+        <div class="record-pill"><span>🏆</span><b id="best-score">BEST 0</b></div>
+      </div>
+
+      <div class="goal-row" aria-label="Level goals">
+        <div class="goal-card crown-goal"><span class="goal-icon">♛</span><div><small>CROWNS</small><b><i id="crown-count">0</i><em>/</em><span id="crown-goal">12</span></b></div><span class="goal-check" id="crown-check">○</span></div>
+        <div class="goal-card crate-goal"><span class="goal-icon">▧</span><div><small>DARK CRATES</small><b><i id="crate-count">0</i><em>/</em><span id="crate-goal">5</span></b></div><span class="goal-check" id="crate-check">○</span></div>
+        <div class="moves-card"><small>MOVES</small><b id="moves-count">22</b></div>
+      </div>
+
+      <section class="board-card" aria-label="Match three puzzle">
+        <div class="board-head"><div><span class="live-dot"></span><span>THE DARK KING'S FORTRESS</span></div><span class="score-label">SCORE <b id="score-count">0</b></span></div>
+        <div class="boss-meter"><div class="boss-avatar" aria-hidden="true">♛</div><div class="boss-meter-main"><div><b>Dark King's ward</b><small id="ward-label">Still holding strong</small></div><div class="meter-track"><i id="ward-progress"></i></div></div><span class="ward-value" id="ward-value">0%</span></div>
+        <div id="board" class="game-board" role="grid" aria-label="Puzzle board"></div>
+        <div id="game-message" class="game-message" role="status" aria-live="polite">Select a tile, then swap it with a neighbor.</div>
+      </section>
+
+      <div class="booster-row" aria-label="Boosters">
+        <button class="booster-button" data-booster="hammer"><span class="booster-icon hammer-icon">⚒</span><span><b>Royal Hammer</b><small>Clear one tile</small></span><i id="hammer-count">3</i></button>
+        <button class="booster-button" data-booster="shuffle"><span class="booster-icon shuffle-icon">⟳</span><span><b>Royal Shuffle</b><small>Mix the board</small></span><i id="shuffle-count">2</i></button>
+        <button id="restart-button" class="restart-button">↺<small>Restart</small></button>
+      </div>
+      <p class="hint-line">Tap two neighboring pieces to swap · Match four for a row blast · Match five for a cross blast</p>
+    </section>
+
+    <section id="kingdom-view" class="view kingdom-view" hidden>
+      <section class="kingdom-hero"><div><span class="chapter-pill">YOUR REALM · CHAPTER 1</span><p class="story-eyebrow">A KINGDOM REBUILT, ONE STAR AT A TIME</p><h2>Restore the royal lands</h2><p>Win puzzle levels to earn stars, then use them to build the districts back to life.</p></div><div class="kingdom-scene" aria-hidden="true"><div class="sun"></div><div class="mountain"></div><div class="keep"><span>♜</span></div><div class="flag">⚑</div></div></section>
+      <div class="kingdom-progress"><div><span>ROYAL RESTORATION</span><b id="restoration-count">0 / 3 landmarks</b></div><div class="progress-track"><i id="restoration-progress"></i></div></div>
+      <section class="district-list" id="district-list" aria-label="Kingdom districts"></section>
+      <section class="campaign-card"><div class="campaign-medal">♜</div><div><small>THE DARK KING CAMPAIGN</small><b id="campaign-title">The road is open</b><p id="campaign-copy">Clear puzzle levels to push back the fortress ward.</p></div><span id="campaign-progress">0 / 5</span></section>
+      <button id="return-puzzle" class="primary-button">RETURN TO PUZZLE TRAIL <span>→</span></button>
+    </section>
+
+    <footer class="page-footer"><span>♕</span><p>Local browser prototype · original art · progress saved on this device</p><button id="reset-progress">Reset local progress</button></footer>
+  </main>
+
+  <div id="modal-backdrop" class="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button id="modal-close" class="modal-close" aria-label="Close dialog">×</button><div id="modal-art" class="modal-art">✦</div><small id="modal-kicker" class="story-eyebrow">ROYAL NOTICE</small><h2 id="modal-title"></h2><div id="modal-copy" class="modal-copy"></div><div id="modal-actions" class="modal-actions"></div></section></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="game.js"></script>
+</body>
+</html>
