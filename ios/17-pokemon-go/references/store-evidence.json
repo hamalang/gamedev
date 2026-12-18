@@ -1,0 +1,454 @@
+{
+  "key": "ios-1094591345",
+  "platform": "ios",
+  "id": "1094591345",
+  "rank": 17,
+  "title": "Pokémon GO",
+  "developer": "Scopely Explore, Inc.",
+  "genre": [
+    "Games",
+    "Strategy",
+    "Roleplaying",
+    "Health & Fitness"
+  ],
+  "store_url": "https://apps.apple.com/us/app/pok%C3%A9mon-go/id1094591345?uo=4",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/60/5f/7b605fca-78f5-3251-2642-19da7f55920c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "images": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/36/44/323644e3-94b5-4874-9d26-ccb8e2b9358b/PGO_ASO-Screenshots-EG-01-S24_1242x2208__static_UA_EN_NV.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/c6/52/cfc6528e-968c-441e-4f72-8ed59a01ef9d/PGO_ASO-Screenshots-EG-02-WIN_1242x2208__static_UA_EN_NV.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/a3/a3/88a3a3a9-35eb-2464-9a5c-b833759b3225/PGO_ASO-Screenshots-EG-03-RAID_1242x2208__static_UA_EN_NV.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/4d/6e/d04d6e04-55bc-a798-324d-d6f7734887e2/PGO_ASO-Screenshots-EG-04-CATCH_1242x2208__static_UA_EN_NV.png/392x696bb.png"
+  ],
+  "description": "Join Trainers across the globe who are discovering Pokémon as they explore the world around them. Pokémon GO is the global gaming sensation that has been downloaded over 1 billion times and named “Best Mobile Game” by the Game Developers Choice Awards and “Best App of the Year” by TechCrunch.\n_______________\n\nUNCOVER THE WORLD OF POKÉMON: Explore and discover Pokémon wherever you are!\n \nCATCH more Pokémon to complete your Pokédex!\n \nJOURNEY alongside your Buddy Pokémon to help make your Pokémon stronger and earn rewards!\n\nCOMPETE in epic Gym battles and...\n\nTEAM UP and UNITE with other Trainers to catch powerful Pokémon during Raid Battles!\n \nIt’s time to get moving—your real-life adventures await! Let’s GO!\n_______________\n\nWith the player’s permission, Adventure Sync uses the Health app to enable the player to earn walking distance when the app is closed.\n\nNotes:\n- This app is free-to-play and offers in-game purchases. It is optimized for smartphones, not tablets.\n- It is recommended to play while connected to a network in order to obtain accurate location information.\n- Compatibility is not guaranteed for devices without GPS capabilities or devices that are connected only to Wi-Fi networks.\n- Compatibility information may be changed at any time.\n- Information current as of July 11, 2019.\n- Compatible with iPhone® 5s / SE / 6 / 6s / 6 Plus / 6s Plus / 7 / 7 Plus / 8 / 8 Plus / X devices with iOS Version 9 or later installed.\n- Not compatible with 5th generation iPod Touch devices or iPhone 5c or earlier iPhone devices.\n- Please visit PokemonGO.com for additional compatibility information.\n- Compatibility is not guaranteed for all devices.\n- Continued use of GPS running in the background can dramatically reduce battery life.",
+  "version": "0.441.2",
+  "updated": "2026-12-14T19:23:29Z",
+  "release_date": "2016-07-07T00:39:49Z",
+  "rating": 4.00484,
+  "rating_count": 658976,
+  "price": 0,
+  "currency": "USD",
+  "content_rating": "9+",
+  "review_method": "美国区 App Store 最近评论 RSS，最多 50 条；不代表总体玩家意见。",
+  "reviews": [
+    {
+      "id": "14920357268",
+      "score": 4,
+      "text": "Battle\nI love Pokemon Go it is a great game that has constant fun. But the battling is very very boring. For years I was addicted to a game called teens titan go and it wasn’t because of the story it was because of the battles I loved them the bar would charge and you could use a move when the bar reached an attack. I know it probably won’t happen but please think about changing the battling.",
+      "date": "2026-12-16T06:23:09-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14919768294",
+      "score": 2,
+      "text": "Garbage PvP\nEvery time I get into a match, my leading Pokémon is always against a Pokémon that is super effective. For example: My fire type leading my team gets obliterated by a water type. So whenever I switch the leading pokemon on my team for the next match to something else like a grass type, the first pokemon I fight against is a fire type. Fix that garbage stop having me intentionally lose. Your PvP is trash.",
+      "date": "2026-12-16T03:34:01-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14919521239",
+      "score": 1,
+      "text": "Greedy and can’t be competitive without someone money\nThey make cups so that you have to use certain pokemon, they make you have to buy. Greedy don’t play this game and let it die",
+      "date": "2026-12-16T02:06:55-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14918381187",
+      "score": 1,
+      "text": "Nice job rigging battle league\nI love randomly freezing while being on 5G Internet it’s honestly amazing and it’s so funny how it happens after I do a charged move or after a charge move is done to me and I’m just unable to react or do anything",
+      "date": "2026-12-15T18:27:35-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14918166024",
+      "score": 1,
+      "text": "Pose is still broken.\nHow hard is it to fix a live service game? Why does this game always break? The app never works. Maybe put at least a billion of the 4 billion into a better code? Why never fix the game?",
+      "date": "2026-12-15T17:08:53-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14918095602",
+      "score": 5,
+      "text": "Best game ever\nHonestly, this is one of the best Pokémon games. You can find shinies often, you get different ratings for how strong they are, you get legendaries and mythicals early on, and not to mention the special research tasks that are absolutely great. One thing I would suggest is getting rid of Pokémon storage and bag storage, or at least raising the caps to 960 minimum. Because if I get another notification that I’m out of Pokémon storage because I can hold only 340 Pokémon one more time…\nAlso, the average Pokémon game has 32 boxes and can hold 30 Pokémon per box. So please raise the cap to 960 MINIMUM.\nBest game ever excluding that.",
+      "date": "2026-12-15T16:43:06-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14917853445",
+      "score": 5,
+      "text": "I love it\nPokemon is a amazing game for your kids let them tray it your kids with love its",
+      "date": "2026-12-15T15:13:15-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14917792061",
+      "score": 5,
+      "text": "The best game in the world leave me so many memories. It’s my family.\nIf we could go to 1 trillion stars, I would",
+      "date": "2026-12-15T14:50:15-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14917640945",
+      "score": 1,
+      "text": "Game wont open\nCrash every time",
+      "date": "2026-12-15T13:54:58-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14917505707",
+      "score": 1,
+      "text": "I can’t play\nI can’t play the game. The signup screen cant sign me up",
+      "date": "2026-12-15T13:07:17-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14917504910",
+      "score": 1,
+      "text": "GIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!! \nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!\nGIVE US CHIEN-PAO NOW!!!",
+      "date": "2026-12-15T13:07:00-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14917217337",
+      "score": 1,
+      "text": "The game sucks\nThis game sucks cause the remote raid passes are so dang expensive for no reason now and the team rocket balloons only show up once a day now scammer ahh game don’t play this anymore",
+      "date": "2026-12-15T11:30:57-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14917106510",
+      "score": 1,
+      "text": "Disappointed\nThis game will forever be a one star for me. The constant glitches. There’s never a new Pokemon out in the wild. It telling me I’m out of range of a pokestop when I’m right next to it. Constantly losing battles due to nothing happening on my screen then straight to the good effort screen. This game is ridiculous!! If it wasn’t for my son I wouldn’t play at all.",
+      "date": "2026-12-15T10:55:21-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14916869733",
+      "score": 4,
+      "text": "Love it but some changes I’d like to see!\nI love this game but, I would love if they changed the daily limit on coins you can receive from Pokemon in gyms, if they up it it entices more people to involve themselves in the gyms meaning they battle them more often! That being said when taking over a gym it feels redundant sometimes, I feel overall damage should be time based so like if I beat a mob within 30 seconds I shouldn’t have to fight it again. Other than those changes I love this game and have played since it came out!",
+      "date": "2026-12-15T09:42:27-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14916501718",
+      "score": 5,
+      "text": "Won’t let me get anything rare\nGive me a show room delete the app because it’s not good when it doesn’t give me any shinys",
+      "date": "2026-12-15T07:56:06-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14916144335",
+      "score": 5,
+      "text": "BEST GAME EVER\nI love this game",
+      "date": "2026-12-15T06:16:25-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14916090089",
+      "score": 5,
+      "text": "GO rating\nI LUV DIS GAME!",
+      "date": "2026-12-15T06:01:21-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14915641282",
+      "score": 5,
+      "text": "Weekly challenges\nI love weekly challenges they really don’t take much effort but it’s fun trying to get the top score of the group But I think the rewards are just underwhelming maybe randomize the encounter or it could be each week is a different set of possible encounters and the cherry on top would be to raise the shiny odds just a little",
+      "date": "2026-12-15T03:48:16-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14914744683",
+      "score": 3,
+      "text": "Make It Better\nOptimize it for iPhone Duo users already please!!",
+      "date": "2026-12-14T21:38:36-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14914710131",
+      "score": 5,
+      "text": "Respect\nNiantic was a great company, but Scopely is even better about the way they’re running the game. No ad spamming, not pay to play (and pay to win isn’t necessarily true), and actively listens to the communities complaints. Scopely Pokemon Go team deserves more respect",
+      "date": "2026-12-14T21:22:55-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14914660201",
+      "score": 1,
+      "text": "Optimize for iPhone Duo\nPlease optimize for the iPhone Duo",
+      "date": "2026-12-14T21:00:32-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14914241024",
+      "score": 3,
+      "text": "Not the same\nI miss niantic it’s so damn hard to get a shiny now It’s all about the money in order to get something good you have to pay. I also miss the rocket balloons you only get one once a day that sucks.",
+      "date": "2026-12-14T18:12:19-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14913570943",
+      "score": 1,
+      "text": "WHERE IS IPHONE DUO UPDATE!!!???\n1 star until then.",
+      "date": "2026-12-14T14:05:02-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14912702742",
+      "score": 3,
+      "text": "Good replay value, mediocre quality\nI’ve dumped a ton of hours into this game, it’s fun but I consistently find bugs in the game. Mainly in pvp. The pvp mechanics are where most of the replay value is yet it’s where most of the bugs are which will regularly cost the match which leads me to feel this is a waste of time.",
+      "date": "2026-12-14T09:16:18-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14912535287",
+      "score": 1,
+      "text": "PVP IS GENUINELY STUPID\nI am sick and tired of losing pvp games due to lag, it is asinine that my inputs do not register or have less priority than my opponents simply because they have better WiFi",
+      "date": "2026-12-14T08:26:44-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14912080510",
+      "score": 5,
+      "text": "Amazingly Awesome!\nAmazing game—I love raiding with friends, taking on max pokemon,and challenging friends to battles!",
+      "date": "2026-12-14T06:16:00-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14911826649",
+      "score": 2,
+      "text": "…\nEvery time I try to catch a Pokémon it fleas",
+      "date": "2026-12-14T05:02:43-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14911634705",
+      "score": 5,
+      "text": "So  fun 🤩\nSo, this game is rumored to be glitchy—right?  Well not for me …for now anyway !my only complaint is the log in is so difficult!  But it is still a good game!",
+      "date": "2026-12-14T04:03:11-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14911111560",
+      "score": 5,
+      "text": "Best game ever\nGot me into my health grind and just playing is so relaxing and rewarding. Make remote raids cheaper that’s it.",
+      "date": "2026-12-14T00:39:25-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14910605628",
+      "score": 1,
+      "text": "Can’t throw fruit after update\nYou guys are harvesting massive data and you can’t even keep your app functional….  Guess you don’t need my data.",
+      "date": "2026-12-13T21:01:24-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14910371455",
+      "score": 1,
+      "text": "Good Game Overeall Battles are definitely rigged\nI love the game been playing it for years the fact that this game gives other people the win on battle mode is pathetic I pick a team and it chooses a person with Pokémon who are stronger than my Pokémon I accept my losses but there will be times I’m ready to use my loaded up charge attacks and somehow that person goes way before me also there was times the opponents Pokémon never even touched me after I just launched 2 charged attacks and all of a sudden their charge attack is full it’s frustrating trying to be good in this game when they rig the matches",
+      "date": "2026-12-13T19:23:45-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14910312372",
+      "score": 3,
+      "text": "IT GOOD VERY GOOD\nI like this game it’s just not a constantly every day kind of thing for me I use it every once in a while I’ve known what Pokémon was since kindergarten this has been a big thing for me but now it not my number one favorite. I’m sorry \n…🥺🥺😓😓😞😞but still has like 3 hours every month. I do collect cards though but it’s just not the same on the app (I’ve been collecting since 1st)I have 2 binders full I have some OG’s but I like the cards better so I give it a three",
+      "date": "2026-12-13T19:00:50-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14910297255",
+      "score": 1,
+      "text": "Was great…. Going downhill fast\nI’ve been playing the game since 2016 and to be honest ever since Scopely took over it’s been going downhill… swiftly becoming a typical Scopely cash grab garbage dumpster fire of a game. Will definitely be moving onto something else if it doesn’t get any better.",
+      "date": "2026-12-13T18:54:51-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14910025179",
+      "score": 5,
+      "text": "To go outside\nThis game makes gamers actually go outside and touch some grass as a gamer myself\nI like it I just stay in the car",
+      "date": "2026-12-13T17:12:57-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14909953286",
+      "score": 1,
+      "text": "Current update is trash\nIt keeps making me force close the app and I lost some critical pvp battles because it is glitching out. This update is awful.",
+      "date": "2026-12-13T16:46:21-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14909804811",
+      "score": 1,
+      "text": "Do NOT participate in remote raids\nYou paid to join a remote raid, did your best, and in the end even after 15 excellent throws all with the golden berry boost you still got nothing. That happened on many people for countless times. Spending money in this game is a total waste.",
+      "date": "2026-12-13T15:51:39-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14909625733",
+      "score": 1,
+      "text": "too hard to log in\ni try to put my email but it doesn't work and keeps telling me to log in every time i sign in",
+      "date": "2026-12-13T14:44:02-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14909570546",
+      "score": 4,
+      "text": "Remote raid passes\nI really love the game 💕 and all it’s features but the remote raid passes are kind of frustrating. I can’t do the raid so l think that feature should be taken away so everyone can do raids freely, thank you 😊.",
+      "date": "2026-12-13T14:23:44-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14909001096",
+      "score": 3,
+      "text": "Good but unfair\nIt’s an awesome game, yes, but it feels unfair that when you throw about all your pokeballs, then the pokemon escapes, it doesn’t count the pokeballs you threw in the go pass or any claimable things. It makes everything so hard and unfair. Please change it as soon as possible.",
+      "date": "2026-12-13T11:14:31-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14908815652",
+      "score": 2,
+      "text": "Some of the worst PvP in mobile history\nThe pvp in this game is beyond tedious and yet they continue to try to make people play it to progress or get medals and require medals to level up in the 70s. It’s unbalanced takes too long and is just plainly unenjoyable. It feels like a chore and not a break from the rest of the game. They have never fixed it at its concept and they keep throwing new modes at it that you then have to find a team to use and if it’s not meta it’s just going to be worse.",
+      "date": "2026-12-13T10:18:35-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14908566556",
+      "score": 4,
+      "text": "Pokemon GO\nI love this game and I play it with my mom and dad. No words can explain how much I enjoy playing this game. However, every time I log back in, it keeps signing me out and not letting me play and then I have to make a new account and lose all of my progress. Even then, it still signs me out. If you could fix this, it would be awesome.",
+      "date": "2026-12-13T09:06:58-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14908283928",
+      "score": 2,
+      "text": "In app Purchase the game\nI used to play this over covid, and was nostalgic so I redownloaded. You can’t even participate in community days without paying 5$. To engage with your friends in another state it’s 1$ PER pass. That pass does not guarantee you the pokemon you fought for. They can run away. You don’t get your pass back. The inventory upgrades are in increments of 50, and 2$ each. It’s literally pokemon catch them all but I have to buy backpack space???? This game is only even feasible to play if you’re living in the heart of a major city. Literally anywhere else forget about it. It’s really sad how anti friendly this whole literal community game has become. Very anti core Pokemon values.",
+      "date": "2026-12-13T07:47:33-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14908249630",
+      "score": 5,
+      "text": "W game\nW game",
+      "date": "2026-12-13T07:37:56-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14908116317",
+      "score": 1,
+      "text": "Can’t restore account\nI thought about redownloading and playing again tired getting back into my account and resetting the password about 10 times and it never lets me log in just keeps sending me back to password resets or telling me it’s wrong.",
+      "date": "2026-12-13T07:00:50-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14906471503",
+      "score": 5,
+      "text": "Love the app\nI love the game and how it encourages me to get out but I really wish that there was a way to recall your Pokémon when it’s been on the gym for more than 5hrs. I have had one on for almost 10 days because other people keep feeding it treats. My guy has been given 111 berries so far. It also wouldn’t hurt if yall threw more Mimikyus out there (they’re my favorite)",
+      "date": "2026-12-12T21:09:58-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14906339952",
+      "score": 1,
+      "text": "Horrible app/company\nWas permanently banned for no apparent reason. Stated that I had “three strikes”, even though I never got a single warning for any sort of supposed violation. The tab stated it was for cheating? I’m not tech savvy and have no idea how I would even “cheat” in this app, nor am I aware of any specific glitches that would be considered suspicious. I had my profile for over a decade, spent countless hours and money on it and this is what niantic/scopely will do. Wretched company which have been a stain on the Pokémon franchises name.",
+      "date": "2026-12-12T20:16:54-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14906317396",
+      "score": 5,
+      "text": "Bring back prime Pokémon go\nBest game for walks",
+      "date": "2026-12-12T20:08:08-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14906149475",
+      "score": 1,
+      "text": "Worst gooning app ever I recommend talking John dog\nAfter the first night of gooning to each evielution I realized that I wasn’t satisfied from that gooning session, I hopped back on talking John dog and I slept like a rock afterwards",
+      "date": "2026-12-12T19:04:46-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14905845991",
+      "score": 5,
+      "text": "Super good\nIt’s the best app but during minior events the don’t spawn when 5pm to 9pm",
+      "date": "2026-12-12T17:14:45-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14905802717",
+      "score": 1,
+      "text": "My eggs are stuck\nI walk my dogs for weeks still on the same egg",
+      "date": "2026-12-12T16:58:55-07:00",
+      "url": "https://apps.apple.com/us/app/id1094591345?see-all=reviews",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Apple 官方游戏畅销榜",
+      "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=50/genre=6014/json"
+    },
+    {
+      "label": "Apple 商店详情",
+      "url": "https://itunes.apple.com/lookup?id=1094591345&country=us"
+    },
+    {
+      "label": "Apple 最近评论 RSS",
+      "url": "https://itunes.apple.com/us/rss/customerreviews/id=1094591345/sortBy=mostRecent/json"
+    },
+    {
+      "label": "App Store",
+      "url": "https://apps.apple.com/us/app/pok%C3%A9mon-go/id1094591345?uo=4"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

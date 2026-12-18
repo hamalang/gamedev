@@ -1,0 +1,447 @@
+{
+  "key": "android-com.roblox.client",
+  "platform": "android",
+  "id": "com.roblox.client",
+  "rank": 2,
+  "title": "Roblox",
+  "developer": "Roblox Corporation",
+  "genre": [
+    "Adventure"
+  ],
+  "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=us",
+  "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE",
+  "images": [
+    "https://play-lh.googleusercontent.com/HElFiWYK50y1a-GzJGeFDhPEXm66Tw3-udajDPzE8J-DfSaoZJowxc6G8PmVRa2mBh5rgXPE71uZ03lVLQq0Lg",
+    "https://play-lh.googleusercontent.com/glTw26cKGa0yTtGPi174FdVSKm6oRBq00drHByHILfWeHYog1gyNfDNd3tneoJoPjWcmLYQijBxvpDaZD4k_",
+    "https://play-lh.googleusercontent.com/AQZebeb2g-DFnmknDO6NTiVwZHK0YiMtmZp6ns8nOhbpmTvHfSW4-JO_FI-oS0DjFNoZwq3yN_GN5xEbQe0xA4c",
+    "https://play-lh.googleusercontent.com/gII1u-ZKyUcUAuxj2BhbmwLpgEgteOmPYj5O0_xEFrG7Ws1ARAnhtRvas0x3TqPAW_iSAoCJsYCh1OHMsbrrXg"
+  ],
+  "description": "ROBLOX – MILLIONS OF GAMES ACROSS EVERY GENRE. PLAY FREE.\n\nRoblox is home to every kind of game, for every kind of player. Compete in high-octane racing games, battle it out in hardcore tactical shooters, or put your survival skills to the test in unpredictable environments. Embark on an epic adventure in immersive RPGs, build massive empires in tycoons, or dive into horror, anime, and sports games with friends worldwide.\n\nRoblox is constantly evolving, with unique experiences and ambitious, high-fidelity games built by a global community including professional studios, indie teams, and solo creators. There’s always something new to discover every day.\n\nStart playing some of the most popular games on Roblox today, including Dress to Impress, RIVALS, Steal a Brainrot, Brookhaven RP, Adopt Me! and more.\n\nWHAT YOU CAN DO ON ROBLOX\n\nPLAY ONLINE MULTIPLAYER GAMES\n- Discover deep role-playing games, immersive simulators, action-packed adventures, and more\n- Explore trending experiences and new games daily\n- Compete in massive multiplayer battles, run your own digital business, or embark on epic quests\n\nCREATE YOUR OWN AVATAR\n- Customize your avatar with detailed clothing, accessories, and dynamic hairstyles\n- Discover thousands of user-created 3D avatar items in the Marketplace\n- Express yourself with unique emotes, and fashion\n\nCHAT, COMPETE, AND EXPLORE TOGETHER—ANYTIME, ANYWHERE\n- Hang out and play with friends in cross-platform multiplayer games on mobile, tablet, PC, console, and VR headsets\n- Join a Party and jump into competitive or social experiences together\n- Age-verified users can communicate in real-time via voice chat or text\n\nCREATE, PLAY, AND SHARE ON ROBLOX\n- Design high-fidelity games and virtual spaces using the Roblox Studio engine on Windows or Mac\n- Publish your experiences and empower yourself as a creator in a massive global community\n- Dive into immersive 3D multiplayer games and safe, inclusive environments designed for users of all ages\n- Enjoy endless new content added daily and share your creations with millions of players\n\nELEVATE YOUR EXPERIENCE WITH ROBLOX PLUS\n- Get up to 20% discounts on in-game items, enjoy fee-free Robux transfers, and receive a distinct profile badge\n- Host free, unlimited private servers for your friends \n- Publish, trade, and resell your own custom avatar creations on the Marketplace\n\nINDUSTRY-LEADING SAFETY, PRIVACY, AND CIVILITY\n- Advanced content filtering and age-appropriate moderation\n- Access age-verified spaces and manage your privacy with Roblox Kids and Select Accounts\n- Clear community guidelines promoting respectful interactions\n- Dedicated trust & safety teams working around the clock\n\nCREATE YOUR OWN GAMES: https://www.roblox.com/develop\nSUPPORT: https://en.help.roblox.com/hc/en-us\nCONTACT: https://corp.roblox.com/contact/\nPRIVACY POLICY: https://www.roblox.com/info/privacy\nPARENT’S GUIDE: https://corp.roblox.com/parents/\nTERMS OF USE: https://en.help.roblox.com/hc/en-us/articles/115004647846\n\nPLEASE NOTE: A network connection is required. Roblox works best over Wi-Fi.\n\n※ Information on App Permissions: Roblox requires the following permissions for your seamless use of the Roblox app.\n[Optional Permissions]\nNotification: For sending notifications (related to the services, experiences, etc.)\nMicrophone: For in-game voice chat features\nCamera: For animating your avatar with your movement\nContacts: For contact importer features (find other users you may know and make recommendations for friends)\n* You can use the app regardless of whether or not you consent to optional permissions\n* Certain app features may not work properly if you refuse optional permissions",
+  "version": "2.750.2046",
+  "updated": "2026-12-12T16:48:44.000Z",
+  "release_date": "Jul 15, 2014",
+  "rating": 4.268538,
+  "rating_count": 54877981,
+  "price": 0,
+  "currency": "USD",
+  "installs": "1,000,000,000+",
+  "offers_iap": true,
+  "iap_range": "$0.50 - $199.99 per item",
+  "contains_ads": true,
+  "content_rating": "Teen",
+  "review_method": "Google Play 英文/美国请求参数，按最新排序最多 50 条；语言、地区和服务端筛选影响样本。",
+  "reviews": [
+    {
+      "id": "349aebea-28b7-48ba-a384-dcd3c5c3d165",
+      "score": 5,
+      "text": "peak",
+      "date": "2026-12-17T00:10:12.495Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=349aebea-28b7-48ba-a384-dcd3c5c3d165",
+      "helpful": 0
+    },
+    {
+      "id": "8bc2336c-2674-4f20-85ab-d2de0ab0ab36",
+      "score": 5,
+      "text": "its fun",
+      "date": "2026-12-17T00:06:47.910Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=8bc2336c-2674-4f20-85ab-d2de0ab0ab36",
+      "helpful": 0
+    },
+    {
+      "id": "fb2e5a3e-9ad3-40a9-8260-baa6ee17c7e3",
+      "score": 5,
+      "text": "roblox is the best game for me because it's more fun",
+      "date": "2026-12-17T00:06:30.415Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=fb2e5a3e-9ad3-40a9-8260-baa6ee17c7e3",
+      "helpful": 0
+    },
+    {
+      "id": "b352bfd6-977b-4ea7-917e-6cb1e4c1f6a0",
+      "score": 1,
+      "text": "why did y'all change the browser roblox, i can't even play anymore",
+      "date": "2026-12-17T00:03:21.412Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=b352bfd6-977b-4ea7-917e-6cb1e4c1f6a0",
+      "helpful": 0
+    },
+    {
+      "id": "d4baaea9-aa8c-4e1f-9076-1b7cc09331c1",
+      "score": 5,
+      "text": "best game ever",
+      "date": "2026-12-17T00:02:01.410Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=d4baaea9-aa8c-4e1f-9076-1b7cc09331c1",
+      "helpful": 0
+    },
+    {
+      "id": "e4d374c9-2a35-452e-9eb2-8e79d6e0077d",
+      "score": 1,
+      "text": "I cant click the agree on the updated agreements because its being blocked by the terms of use and privacy policy",
+      "date": "2026-12-17T00:01:13.760Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=e4d374c9-2a35-452e-9eb2-8e79d6e0077d",
+      "helpful": 0
+    },
+    {
+      "id": "c23140d7-ab0a-411f-8f81-cfed47c9f317",
+      "score": 3,
+      "text": "cool",
+      "date": "2026-12-16T23:52:08.652Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=c23140d7-ab0a-411f-8f81-cfed47c9f317",
+      "helpful": 0
+    },
+    {
+      "id": "ecbd9cd0-a1de-47e1-981b-aead6690c8d4",
+      "score": 5,
+      "text": "wow it's a beautiful",
+      "date": "2026-12-16T23:51:17.691Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=ecbd9cd0-a1de-47e1-981b-aead6690c8d4",
+      "helpful": 0
+    },
+    {
+      "id": "868a530d-5789-4e7e-8626-1aee89c4177f",
+      "score": 4,
+      "text": "I mean it's a good game, great things, and cool things, but everything is becoming expensive, the 80 robux used to be 0.92$ now it's 1.02$, this is buuuuuullllshiiiiiiiiit!",
+      "date": "2026-12-16T23:51:14.976Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=868a530d-5789-4e7e-8626-1aee89c4177f",
+      "helpful": 0
+    },
+    {
+      "id": "72a0c00c-dc29-4563-b0ff-c7f42e9d8faf",
+      "score": 5,
+      "text": "I love this game so much and I have been playing for four years now. I really enjoy how there are variety of games and they lighten up Roblox. I just wish there was a way in which you could create servers in all regions to reduce the ping so that there is less lag and I also wish you could reduce the tagging of people's statements. Some don't make sense",
+      "date": "2026-12-16T23:47:18.550Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=72a0c00c-dc29-4563-b0ff-c7f42e9d8faf",
+      "helpful": 3
+    },
+    {
+      "id": "38a58b04-0aa3-4fe8-99bd-200dfe1ea058",
+      "score": 5,
+      "text": "this game is good",
+      "date": "2026-12-16T23:45:00.685Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=38a58b04-0aa3-4fe8-99bd-200dfe1ea058",
+      "helpful": 0
+    },
+    {
+      "id": "ed52d846-727d-42cf-80c7-2b714d337b3b",
+      "score": 1,
+      "text": "BRING CHAT BACK!!! AND FIX EVERYTHING AND LET MY FRIENDS PLAY",
+      "date": "2026-12-16T23:43:26.506Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=ed52d846-727d-42cf-80c7-2b714d337b3b",
+      "helpful": 1
+    },
+    {
+      "id": "0560d423-b8d7-4a34-8f1d-d2e6db4847b1",
+      "score": 2,
+      "text": "Had a good run, really enjoyed the early days of playing roblox. but man is it declining. the amount of ai pushes and ad pushes are getting indescribable. it was never like this, and now it's just gotten so much worse. the moderation system is terrible, and there are only a few genuinely good games that i play now.",
+      "date": "2026-12-16T23:43:01.748Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=0560d423-b8d7-4a34-8f1d-d2e6db4847b1",
+      "helpful": 2
+    },
+    {
+      "id": "a00efc32-e9af-44eb-ab31-7f0c9db91a44",
+      "score": 5,
+      "text": "its fun",
+      "date": "2026-12-16T23:42:50.540Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=a00efc32-e9af-44eb-ab31-7f0c9db91a44",
+      "helpful": 0
+    },
+    {
+      "id": "de5d1241-b5d8-4698-ac6b-6adeb4a197fd",
+      "score": 5,
+      "text": "I like it very much",
+      "date": "2026-12-16T23:42:01.344Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=de5d1241-b5d8-4698-ac6b-6adeb4a197fd",
+      "helpful": 1
+    },
+    {
+      "id": "52c96f3f-8670-47aa-a9f6-3f7f9a860557",
+      "score": 3,
+      "text": "slow and blurry and could need more interesting games and themes",
+      "date": "2026-12-16T23:41:38.690Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=52c96f3f-8670-47aa-a9f6-3f7f9a860557",
+      "helpful": 0
+    },
+    {
+      "id": "063f38fd-fd61-454a-84f2-7029487636ba",
+      "score": 1,
+      "text": "Every new update makes this game worse",
+      "date": "2026-12-16T23:37:50.874Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=063f38fd-fd61-454a-84f2-7029487636ba",
+      "helpful": 0
+    },
+    {
+      "id": "c2737b95-ceae-4368-a210-26cd492a9213",
+      "score": 5,
+      "text": "It will always be my favorite game, first and foremost. ⭐️⭐️⭐️⭐️",
+      "date": "2026-12-16T23:33:58.400Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=c2737b95-ceae-4368-a210-26cd492a9213",
+      "helpful": 0
+    },
+    {
+      "id": "3215b5d8-3c19-4ed3-97c5-407c303a0f45",
+      "score": 5,
+      "text": "ROBLOX YALL NEED TO ALLOW NOM GAMES TO BE PLAYABLE AND THEN YOU MIGHT BE ABLE TO GET SOME OF YALLS OLD PLAYERS BACK BECAUSE THEY ALL LOVE PLAYING THE NOM GAMES AND THEY ARE NOT HAPPY WITH YOU BECAUSE THEY WANT TO PLAY NOM GAMES SO PLEASE UNBAN ALL NOM GAME CREATORS AND THEN YOU WILL HAVE ALL YOUR BEST PLAYERS BACK SO UNBAN ALL THE NOM GAMES PLEASE 🙏🏽 😠",
+      "date": "2026-12-16T23:28:22.630Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=3215b5d8-3c19-4ed3-97c5-407c303a0f45",
+      "helpful": 0
+    },
+    {
+      "id": "bc763dc7-2a97-49d0-96ef-56a0576a0d85",
+      "score": 4,
+      "text": "nice game,it made me meet some friends from the Us",
+      "date": "2026-12-16T23:24:24.280Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=bc763dc7-2a97-49d0-96ef-56a0576a0d85",
+      "helpful": 0
+    },
+    {
+      "id": "a56911ae-ebe1-4049-821a-62b4e1ae2b9b",
+      "score": 5,
+      "text": "I've been playing for years I haven't found a better game than this",
+      "date": "2026-12-16T23:23:18.334Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=a56911ae-ebe1-4049-821a-62b4e1ae2b9b",
+      "helpful": 0
+    },
+    {
+      "id": "af6ad78d-d00e-4702-8663-784b944ee8fb",
+      "score": 4,
+      "text": "Really good game and its very fun but God it's become so brainrotted 🫩 There are some great games out there though and there are even some nice child friendly games like Adopt Me, Car Dealership Simulator, etc. I recommend but PARENTS DONT LET THEM PLAY STEAL A BRAINROT OR GROW A GARDEN THEY WILL BE ADDICTED AND HAVE BREAKDOWNS.",
+      "date": "2026-12-16T23:21:35.460Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=af6ad78d-d00e-4702-8663-784b944ee8fb",
+      "helpful": 1
+    },
+    {
+      "id": "86ff374a-f763-44fe-9fa4-7318085dfe7e",
+      "score": 5,
+      "text": "it's ok",
+      "date": "2026-12-16T23:20:37.656Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=86ff374a-f763-44fe-9fa4-7318085dfe7e",
+      "helpful": 0
+    },
+    {
+      "id": "beb8474d-1015-4981-9af0-a5a4024c912b",
+      "score": 5,
+      "text": "best game to play on online",
+      "date": "2026-12-16T23:20:13.704Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=beb8474d-1015-4981-9af0-a5a4024c912b",
+      "helpful": 0
+    },
+    {
+      "id": "f2630e48-c862-47b1-9223-3c5d9cc94818",
+      "score": 1,
+      "text": "this game sucks I got banned on my main and alt because of a fake report I recommend that you don't play because you might start to like it and then you get a fake report on it and you get banned for something you did not do",
+      "date": "2026-12-16T23:19:31.269Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=f2630e48-c862-47b1-9223-3c5d9cc94818",
+      "helpful": 0
+    },
+    {
+      "id": "83bc3629-728c-4afd-8979-3305f32596c7",
+      "score": 5,
+      "text": "This is favorite game but every time I try to download it. it says something went wrong but I have Internet and data",
+      "date": "2026-12-16T23:18:00.164Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=83bc3629-728c-4afd-8979-3305f32596c7",
+      "helpful": 0
+    },
+    {
+      "id": "6bd411c8-b64e-4ba2-a2f0-38ca93659b35",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-16T23:14:03.434Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=6bd411c8-b64e-4ba2-a2f0-38ca93659b35",
+      "helpful": 0
+    },
+    {
+      "id": "cb0eca70-1f60-4061-977b-16d4d04a5f2c",
+      "score": 3,
+      "text": "I hate Roblox",
+      "date": "2026-12-16T23:09:29.441Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=cb0eca70-1f60-4061-977b-16d4d04a5f2c",
+      "helpful": 0
+    },
+    {
+      "id": "8b39e9fd-103c-445d-a46e-59bc1ed0a7c0",
+      "score": 5,
+      "text": "it's so fun",
+      "date": "2026-12-16T23:06:40.997Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=8b39e9fd-103c-445d-a46e-59bc1ed0a7c0",
+      "helpful": 0
+    },
+    {
+      "id": "a70294bf-a8af-4737-b090-a33e2d7882e2",
+      "score": 1,
+      "text": "Used to be good",
+      "date": "2026-12-16T23:05:12.454Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=a70294bf-a8af-4737-b090-a33e2d7882e2",
+      "helpful": 0
+    },
+    {
+      "id": "fc23d305-f01c-4b91-897c-a4f845f9f2c0",
+      "score": 5,
+      "text": "medal bro",
+      "date": "2026-12-16T23:04:42.533Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=fc23d305-f01c-4b91-897c-a4f845f9f2c0",
+      "helpful": 0
+    },
+    {
+      "id": "1d6293e2-f483-4794-ac79-78d64b737a3b",
+      "score": 5,
+      "text": "best game ever",
+      "date": "2026-12-16T23:04:35.690Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=1d6293e2-f483-4794-ac79-78d64b737a3b",
+      "helpful": 0
+    },
+    {
+      "id": "43c3932a-07d8-4099-984b-c8b4b9b18612",
+      "score": 3,
+      "text": "too much bad updates",
+      "date": "2026-12-16T23:03:26.998Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=43c3932a-07d8-4099-984b-c8b4b9b18612",
+      "helpful": 0
+    },
+    {
+      "id": "0be3ff9a-d204-4062-b3f4-a1acbe605e26",
+      "score": 5,
+      "text": "I love roblox",
+      "date": "2026-12-16T23:03:09.280Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=0be3ff9a-d204-4062-b3f4-a1acbe605e26",
+      "helpful": 0
+    },
+    {
+      "id": "3b8d11bd-f5e3-477d-bd53-90dd93fc89d1",
+      "score": 5,
+      "text": "idk ratings so bye",
+      "date": "2026-12-16T23:01:53.629Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=3b8d11bd-f5e3-477d-bd53-90dd93fc89d1",
+      "helpful": 0
+    },
+    {
+      "id": "bc17ecfd-e1ef-4c0c-b79c-78ebea5a0a3b",
+      "score": 5,
+      "text": "it is good",
+      "date": "2026-12-16T23:01:01.110Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=bc17ecfd-e1ef-4c0c-b79c-78ebea5a0a3b",
+      "helpful": 0
+    },
+    {
+      "id": "433afbd8-423a-4238-ab9c-dbecc4194902",
+      "score": 5,
+      "text": "this platform has many fun games",
+      "date": "2026-12-16T22:54:29.480Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=433afbd8-423a-4238-ab9c-dbecc4194902",
+      "helpful": 0
+    },
+    {
+      "id": "14e2431f-556c-4ff7-a3f1-41b8bf050ab4",
+      "score": 4,
+      "text": "this game was really fun to play",
+      "date": "2026-12-16T22:52:31.786Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=14e2431f-556c-4ff7-a3f1-41b8bf050ab4",
+      "helpful": 0
+    },
+    {
+      "id": "9d181d54-3dc1-4508-be28-b6c55af554f9",
+      "score": 5,
+      "text": "omg I love this game!!! 5 stars definitely <3",
+      "date": "2026-12-16T22:51:09.942Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=9d181d54-3dc1-4508-be28-b6c55af554f9",
+      "helpful": 1
+    },
+    {
+      "id": "c02c1fef-a196-4f79-b040-22b83c0d8ac6",
+      "score": 1,
+      "text": "this game just banned people for no reason and it is ai slop it used to be fun until roblox decided to make it trash",
+      "date": "2026-12-16T22:50:26.907Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=c02c1fef-a196-4f79-b040-22b83c0d8ac6",
+      "helpful": 0
+    },
+    {
+      "id": "707f6db0-72f6-4086-8833-fc7746b1f1ce",
+      "score": 5,
+      "text": "Roblox is fun. It has all kinds of games to play. Farming and friends is my favorite game, but the gears are set too low and to much to the right on my tablet. I also like Worm Odyssey, but the left control is too far to the right. it is difficult to play. please fix ROBLOX",
+      "date": "2026-12-16T22:47:27.251Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=707f6db0-72f6-4086-8833-fc7746b1f1ce",
+      "helpful": 314
+    },
+    {
+      "id": "bdaec82b-9c7b-46f3-9265-e01207cea2b0",
+      "score": 1,
+      "text": "i hate the age restriction because I can't play with my brother and ps Roblox I hate you because of this age restriction",
+      "date": "2026-12-16T22:46:30.825Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=bdaec82b-9c7b-46f3-9265-e01207cea2b0",
+      "helpful": 1
+    },
+    {
+      "id": "75bd07b8-669c-4e21-8eb3-80c2598401e1",
+      "score": 5,
+      "text": "this game is so good",
+      "date": "2026-12-16T22:45:38.519Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=75bd07b8-669c-4e21-8eb3-80c2598401e1",
+      "helpful": 0
+    },
+    {
+      "id": "a660690a-2c4d-4710-b024-76812c31d2be",
+      "score": 5,
+      "text": "There are so many Games it's so 👍 Amazing",
+      "date": "2026-12-16T22:45:01.666Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=a660690a-2c4d-4710-b024-76812c31d2be",
+      "helpful": 1
+    },
+    {
+      "id": "5e12990a-6e09-46d3-8ddf-3dacbd9d0233",
+      "score": 5,
+      "text": "jjk and demon slayer was in it and that's all I have to say",
+      "date": "2026-12-16T22:44:33.884Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=5e12990a-6e09-46d3-8ddf-3dacbd9d0233",
+      "helpful": 0
+    },
+    {
+      "id": "12248c49-9114-4825-b502-4afb129402db",
+      "score": 5,
+      "text": "100m stars but I want more games that let you make your own pshin with back rounds of inf time still 100m stars",
+      "date": "2026-12-16T22:43:26.347Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=12248c49-9114-4825-b502-4afb129402db",
+      "helpful": 0
+    },
+    {
+      "id": "5c6d7aab-57e1-47e4-9dc7-d04a22238abc",
+      "score": 5,
+      "text": "this is a very good app for children but sometimes they have bad intentions and keelo them tkkkk old",
+      "date": "2026-12-16T22:42:47.400Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=5c6d7aab-57e1-47e4-9dc7-d04a22238abc",
+      "helpful": 0
+    },
+    {
+      "id": "ed3a454b-50f1-4b92-8285-a4e1314545a5",
+      "score": 5,
+      "text": "Super game",
+      "date": "2026-12-16T22:42:39.127Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=ed3a454b-50f1-4b92-8285-a4e1314545a5",
+      "helpful": 0
+    },
+    {
+      "id": "b29e58b6-f258-4135-a227-15868568ca87",
+      "score": 4,
+      "text": "cool 🤙",
+      "date": "2026-12-16T22:34:07.920Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=b29e58b6-f258-4135-a227-15868568ca87",
+      "helpful": 0
+    },
+    {
+      "id": "87a4868a-189b-4bfd-9776-054ed53f7193",
+      "score": 4,
+      "text": "winterxslaven is the best to watch while watching this!",
+      "date": "2026-12-16T22:33:37.534Z",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&reviewId=87a4868a-189b-4bfd-9776-054ed53f7193",
+      "helpful": 1
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "AppBrain 美国游戏畅销榜（第三方）",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_grossing/game/us"
+    },
+    {
+      "label": "Google Play 官方商店与评论",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=us"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

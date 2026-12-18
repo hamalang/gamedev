@@ -1,0 +1,447 @@
+{
+  "key": "android-com.scopely.monopolygo",
+  "platform": "android",
+  "id": "com.scopely.monopolygo",
+  "rank": 1,
+  "title": "MONOPOLY GO!",
+  "developer": "Scopely",
+  "genre": [
+    "Board"
+  ],
+  "store_url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&hl=en&gl=us",
+  "icon": "https://play-lh.googleusercontent.com/AUGFPG5XqzHukTUDH2mcdOTpEwlDmZ5hUuWPXwu9IcvcyaBTwhV2WJeKKFAj_UA2m05ZxPgJuhrllXIqlW0i",
+  "images": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaewOQ9oylOdotgm_jwjOnVpx8qEI-tk52ve_mFB84tSFCZKL5pKasIo0AIrbmgDgHNdDddAfD3cW4cXJ5hdk_DMe8QewM",
+    "https://play-lh.googleusercontent.com/UPjy_1HMHDid_FPGe98oX4GxvslA-tQne_V4pRiGSnqQu2KMVrD0HyERr7-tME1rO6RFgvaAhgBAN9AiDwJFYdo",
+    "https://play-lh.googleusercontent.com/xTWVTiPeBTFCdGFQpNvAEeaJ4IpUk2E3El8o4zAaJuH1rsqAayj7yjv4V9a2rxlwGT8ImWAg0QQzwAqyru2p5RU",
+    "https://play-lh.googleusercontent.com/f8O63xa3tZQqktzCxxjPBlNhppDvTtc0OcMkwzMeTlP3lqLP9W00i8UtCUgYe1lac0Eix4TwFvv8Tvlei288xnQ"
+  ],
+  "description": "Marvel Super Heroes and Villains are here! Inspired by Marvel Studios Avengers Doomsday hit GO and roll the dice in MONOPOLY GO! - the free-to-play game reimagining the world’s most iconic multiplayer board game now featuring the most iconic Super Heroes and Villains from the Marvel Universe like Doctor Doom, Wolverine, Thor and Spider-Man. Enjoy a blend of classic tabletop nostalgia and fast-paced social play as you build your empire, explore iconic Marvel locations and connect with friends, and compete in an exciting online board game.\n\n• JOIN ANYTIME, ANYWHERE: Play for minutes or hours - MONOPOLY GO! fits your life perfectly. Jump into casual board games on your phone whenever you want to play. \n• PLAY TOGETHER OR SOLO: Team up for Doomsday-themed co-op multiplayer games, target friends and shut down their landmarks, or enjoy solo games like Treasures and Boutique.\n• JOIN EVENTS: Take part in time-limited events and mini-games like Partners, Blocks Boutique or Racers. Roll the dice, collect rewards, and climb the ranks.\n• CLIMB THE LEADERBOARD: The Marvel Express has arrived! Compete in global tournaments, rank up to unlock exclusive Marvel-themed rewards and prove you’re the ultimate tycoon!\n• COLLECT & TRADE: Complete the Doomsday GO! album and trade with the online MONOPOLY GO! community to unlock new stickers, emojis, shields, and tokens.\n• CONNECT WITH FAMILY & FRIENDS: Invite your family or make new friends as you play co-op games, trade stickers from the Doomsday GO! album, and even steal from their bank!\n• ROLL & BUILD: Relive the MONOPOLY board game nostalgia! Roll the dice to pass GO, collect rent, and draw cards as you build your MONOPOLY GO! empire. Expand your board with new landmarks featuring iconic Marvel locations and bring the game’s board to life. \n\nA CLASSIC TWIST ON BOARD GAME FUN \nExperience MONOPOLY reimagined for fast, casual mobile play. Build your empire on the go - roll the dice, collect rent, and upgrade landmarks at your own pace. Whether you have thirty seconds or thirty minutes, every dice roll brings the board to life. MONOPOLY GO! is the ultimate free multiplayer game for classic but fast-paced board game fun.\n\nCONNECT, PLAY, AND COMPETE\nIn MONOPOLY GO!, you never play alone: The Super Heroes and Villains of Marvel are joining you! Every dice roll creates new chances! Land on the right spaces to sneak into your friends’ vaults for a Bank Heist or shut down their landmarks. Join a global online community to trade Doomsday-themed stickers and complete the Doomsday GO! album together for big rewards. Stay connected, make new friends, and enjoy multiplayer games that feel like a family board game night.\n\nNEW EVENTS EVERY DAY\nPlay fun mini-games like Peg-E Prize Drop, Juggle Jam, or Fortune Flip to win rewards. Team up with friends in co-op partner events to build exciting Marvel-themed attractions or play solo adventures like Treasure Dig to unlock hidden rewards. With new boards and custom dice tokens dropping every season, the adventure never stops!\n\nEASY TO PICK UP, HARD TO PUT DOWN\nPlay for a few minutes or longer, MONOPOLY GO! fits your life. Whether you’re a lifelong board game fan or a new tycoon, roll the dice and win anytime, anywhere. Download MONOPOLY GO! now and start building your empire in one of the most popular online board games.\n\nMONOPOLY GO! is free to play, though some in-game items can also be purchased for real money. An internet connection is required to play the game.\n\nThe MONOPOLY name and logo, the distinctive design of the game board, the four corner squares, the MR. MONOPOLY name and character, as well as each of the distinctive elements of board and playing pieces are trademarks of Hasbro, Inc. for its property trading game and game equipment. © 1935, 2026 Hasbro.\n\nMONOPOLY TM, ® & © 2026 Hasbro. ©2026 MARVEL. Created by Scopely, Inc.",
+  "version": "1.83.5",
+  "updated": "2026-12-15T07:59:02.000Z",
+  "release_date": "Apr 11, 2023",
+  "rating": 4.5890665,
+  "rating_count": 3248097,
+  "price": 0,
+  "currency": "USD",
+  "installs": "100,000,000+",
+  "offers_iap": true,
+  "iap_range": "$0.99 - $199.99 per item",
+  "contains_ads": false,
+  "content_rating": "Everyone",
+  "review_method": "Google Play 英文/美国请求参数，按最新排序最多 50 条；语言、地区和服务端筛选影响样本。",
+  "reviews": [
+    {
+      "id": "6eaefdc7-bff8-4414-8e7d-68426c85e6bc",
+      "score": 4,
+      "text": "all issues resolved but its clear you gotta pay to play, have never been able to finish a sticker set ever, its insane",
+      "date": "2026-12-16T23:43:00.770Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=6eaefdc7-bff8-4414-8e7d-68426c85e6bc",
+      "helpful": 2
+    },
+    {
+      "id": "9d8cb45a-565d-4411-9b96-709084fcc79e",
+      "score": 1,
+      "text": "suspended twice, restricted again, no explanation given despite asking, loyal paying player never cheated as don't know how . aged over 60",
+      "date": "2026-12-16T23:10:27.435Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=9d8cb45a-565d-4411-9b96-709084fcc79e",
+      "helpful": 0
+    },
+    {
+      "id": "408f475a-4e48-4f8f-82dc-416900843d6d",
+      "score": 5,
+      "text": "fantastic game, I love it",
+      "date": "2026-12-16T22:43:37.145Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=408f475a-4e48-4f8f-82dc-416900843d6d",
+      "helpful": 0
+    },
+    {
+      "id": "6f27b882-36d5-4602-a38b-f46caf0a62ea",
+      "score": 5,
+      "text": "it's a pretty fun game, especially with it. it being avengers doomsday themed",
+      "date": "2026-12-16T22:33:40.380Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=6f27b882-36d5-4602-a38b-f46caf0a62ea",
+      "helpful": 0
+    },
+    {
+      "id": "e6baeb98-41dc-479f-b0d7-4ef12df8a113",
+      "score": 1,
+      "text": "f u and POS rip off game............. UNINSTALL! actually you are a -3 Stars",
+      "date": "2026-12-16T22:04:09.510Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=e6baeb98-41dc-479f-b0d7-4ef12df8a113",
+      "helpful": 1
+    },
+    {
+      "id": "c1e21041-6553-4b94-98f2-a04e77ab464c",
+      "score": 3,
+      "text": "the game is easy to lose yourself in however it can start to become repetitive and the events do not have much variation or individuality",
+      "date": "2026-12-16T21:41:25.984Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=c1e21041-6553-4b94-98f2-a04e77ab464c",
+      "helpful": 0
+    },
+    {
+      "id": "865ec6cc-e1e2-4dde-ad34-a548877f9702",
+      "score": 5,
+      "text": "its amazing but maby you could continue how much money and roles go to the next bord",
+      "date": "2026-12-16T21:30:41.248Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=865ec6cc-e1e2-4dde-ad34-a548877f9702",
+      "helpful": 0
+    },
+    {
+      "id": "8f6e6a38-cfee-45d8-8a34-2f4b3330ccff",
+      "score": 1,
+      "text": "Installed unsolicited and without permission. Cannot believe anything good can come of this. deleted instantaneously on discovery.",
+      "date": "2026-12-16T21:30:39.440Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=8f6e6a38-cfee-45d8-8a34-2f4b3330ccff",
+      "helpful": 0
+    },
+    {
+      "id": "9b27ee40-1888-4798-aaaf-e4cfcec08a2b",
+      "score": 4,
+      "text": "I really love this game but I just completed one row of those blocks but I didn't got any prize, I am not sure will I get it at end or I just won't get anything, please check it if that's okay🫶🏻",
+      "date": "2026-12-16T19:39:33.722Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=9b27ee40-1888-4798-aaaf-e4cfcec08a2b",
+      "helpful": 0
+    },
+    {
+      "id": "6cfd671d-4d5a-4289-960f-500d2699daf7",
+      "score": 5,
+      "text": "so addicting and simple",
+      "date": "2026-12-16T19:34:31.606Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=6cfd671d-4d5a-4289-960f-500d2699daf7",
+      "helpful": 0
+    },
+    {
+      "id": "20844ed8-3402-4df0-8cb4-b66d7f986af4",
+      "score": 5,
+      "text": "I love it state craft is good",
+      "date": "2026-12-16T19:14:20.452Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=20844ed8-3402-4df0-8cb4-b66d7f986af4",
+      "helpful": 0
+    },
+    {
+      "id": "f12cdff0-7c16-48f0-9918-a6dc5af7093c",
+      "score": 5,
+      "text": "love it!!!!!!",
+      "date": "2026-12-16T19:04:40.705Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=f12cdff0-7c16-48f0-9918-a6dc5af7093c",
+      "helpful": 0
+    },
+    {
+      "id": "cff70e11-d089-414e-8016-f853f2e74a2f",
+      "score": 1,
+      "text": "pay to win🤦‍♀️",
+      "date": "2026-12-16T18:57:58.114Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=cff70e11-d089-414e-8016-f853f2e74a2f",
+      "helpful": 0
+    },
+    {
+      "id": "ab0995ae-b908-4d97-ba22-083b97e50f26",
+      "score": 2,
+      "text": "I've been a pretty avid Monopoly Go player for a while. I love playing it overall, but it's definitely rigged against you. And that's why I'm done playing after I finish this album.",
+      "date": "2026-12-16T18:56:52.169Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=ab0995ae-b908-4d97-ba22-083b97e50f26",
+      "helpful": 0
+    },
+    {
+      "id": "00605ee5-962e-4a64-80fa-0fc3d42fdfde",
+      "score": 3,
+      "text": "Monopoly Go is a fun game to play. The theme right now is The Avengers. I think it's rather boring.",
+      "date": "2026-12-16T18:41:10.550Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=00605ee5-962e-4a64-80fa-0fc3d42fdfde",
+      "helpful": 0
+    },
+    {
+      "id": "752b2ee2-f901-47f1-bf3c-972397a34545",
+      "score": 3,
+      "text": "It could be fun but it is totally pay and play which sucks 😞",
+      "date": "2026-12-16T18:29:45.360Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=752b2ee2-f901-47f1-bf3c-972397a34545",
+      "helpful": 0
+    },
+    {
+      "id": "57bd03a2-1f1d-4359-b89b-456cb2bf85d8",
+      "score": 5,
+      "text": "yes it's a best game I played in a while...",
+      "date": "2026-12-16T18:12:27.136Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=57bd03a2-1f1d-4359-b89b-456cb2bf85d8",
+      "helpful": 0
+    },
+    {
+      "id": "b708ef93-c3a4-442c-b726-e6a496a6226a",
+      "score": 5,
+      "text": "wow you guys have been doing great the deals... if bought through tycoon club are amazing 👏 I hope they do great deals more thank you and I FINALLY FINISHED AN A WHOLE ALBUM BUT I HAD TO SPEND A LIL I WISH I DIDN'T NOW BUT YES THIS GAME WILL HAVE YOUR BATTERY GO DOWN AND YOU'LL BE WANTING MORE ITS ADDICTING BUT IF YOU LIKE THIS HERE IT'S YOUR THING...",
+      "date": "2026-12-16T18:12:21.109Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=b708ef93-c3a4-442c-b726-e6a496a6226a",
+      "helpful": 0
+    },
+    {
+      "id": "9a40b7fe-e9f7-4b34-97c6-c79acb763910",
+      "score": 5,
+      "text": "I love this game IT'S AWESOME",
+      "date": "2026-12-16T17:24:40.189Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=9a40b7fe-e9f7-4b34-97c6-c79acb763910",
+      "helpful": 0
+    },
+    {
+      "id": "b09c180e-b41b-47bf-8566-72b326068669",
+      "score": 1,
+      "text": "the game itself is fun the rating is for this is for playmix the company that said they would give you a gift card if you played and reached a certain level by a certain time. I think it's a scam because they see where I got it but don't see where I played it. you can send them the evidence but they don't care.",
+      "date": "2026-12-16T17:22:42.751Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=b09c180e-b41b-47bf-8566-72b326068669",
+      "helpful": 0
+    },
+    {
+      "id": "0fc6eb0d-592d-47d8-8474-9bc073782134",
+      "score": 5,
+      "text": "love it",
+      "date": "2026-12-16T17:04:00.264Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=0fc6eb0d-592d-47d8-8474-9bc073782134",
+      "helpful": 0
+    },
+    {
+      "id": "8bc36048-c37b-4c41-9119-7377a465480c",
+      "score": 5,
+      "text": "I started playing Monopoly Go years ago and I finally completed 100 boards and my favorite season is the Looney Tunes one. I appreciated for all the fun in the game it gives me. Thank you!",
+      "date": "2026-12-16T16:35:35.216Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=8bc36048-c37b-4c41-9119-7377a465480c",
+      "helpful": 0
+    },
+    {
+      "id": "3a47ad94-1455-4ac5-a35c-ee54ee5c5b5f",
+      "score": 5,
+      "text": "Awesome game",
+      "date": "2026-12-16T16:17:22.137Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=3a47ad94-1455-4ac5-a35c-ee54ee5c5b5f",
+      "helpful": 0
+    },
+    {
+      "id": "7ae1b1a7-fc04-472d-a38b-877151e17780",
+      "score": 5,
+      "text": "great to pass the time. plus you can cash out and win!!! cha chingy",
+      "date": "2026-12-16T15:17:59.839Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=7ae1b1a7-fc04-472d-a38b-877151e17780",
+      "helpful": 0
+    },
+    {
+      "id": "b3b1b4df-2a77-4aed-915d-42c736b19e90",
+      "score": 1,
+      "text": "if you dont spend any real money on thos game the odds are automatically stacked against you. game is fun for a bit then you stop winning all of a sudden",
+      "date": "2026-12-16T15:10:36.600Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=b3b1b4df-2a77-4aed-915d-42c736b19e90",
+      "helpful": 0
+    },
+    {
+      "id": "7c2e1822-19ce-427c-8b8a-30377e9f0331",
+      "score": 4,
+      "text": "fun game",
+      "date": "2026-12-16T15:10:19.160Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=7c2e1822-19ce-427c-8b8a-30377e9f0331",
+      "helpful": 0
+    },
+    {
+      "id": "aa88dde2-b980-44e6-94eb-280709af620f",
+      "score": 5,
+      "text": "this game is good! It might be different from the original board game of this version but I'm still thrilled and enjoy collecting money and having property!",
+      "date": "2026-12-16T15:07:52.676Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=aa88dde2-b980-44e6-94eb-280709af620f",
+      "helpful": 0
+    },
+    {
+      "id": "ac068b33-8f9a-4fc4-a6c7-e19d38cb1a78",
+      "score": 5,
+      "text": "fun game",
+      "date": "2026-12-16T14:32:25.369Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=ac068b33-8f9a-4fc4-a6c7-e19d38cb1a78",
+      "helpful": 0
+    },
+    {
+      "id": "2c0fbd5c-d338-458b-be67-ec8fc4a4731f",
+      "score": 5,
+      "text": "great",
+      "date": "2026-12-16T14:23:43.750Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=2c0fbd5c-d338-458b-be67-ec8fc4a4731f",
+      "helpful": 0
+    },
+    {
+      "id": "22790e12-dc52-4797-8d3d-56b137b7936c",
+      "score": 5,
+      "text": "best blend of monopoly and building game",
+      "date": "2026-12-16T13:28:13.450Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=22790e12-dc52-4797-8d3d-56b137b7936c",
+      "helpful": 0
+    },
+    {
+      "id": "af193655-0e6e-4f48-882d-a2c9bd439e17",
+      "score": 5,
+      "text": "I love this game so much I really recommend it if you are bored of more popular games",
+      "date": "2026-12-16T13:26:11.825Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=af193655-0e6e-4f48-882d-a2c9bd439e17",
+      "helpful": 0
+    },
+    {
+      "id": "390beda0-9761-480e-b4fd-d68d6b77a988",
+      "score": 2,
+      "text": "was enjoying the game, until we went into avenger mode. 😐 Now, I don't want to play it.",
+      "date": "2026-12-16T12:42:11.738Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=390beda0-9761-480e-b4fd-d68d6b77a988",
+      "helpful": 2
+    },
+    {
+      "id": "2e7ccf5f-630f-43ae-b52d-2344ded3f592",
+      "score": 5,
+      "text": "From old monopoly to now, been playing it and never going to quit! Grateful to be in the community and hands down to the M Empire lol for the Masterpiece in the flesh for me if nobody else. (Hint) Glass of fruit punch in the air, lol. Much love to M Empire! To wheels fall off!",
+      "date": "2026-12-16T11:55:35.718Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=2e7ccf5f-630f-43ae-b52d-2344ded3f592",
+      "helpful": 1
+    },
+    {
+      "id": "93dea481-0fb5-4c89-97a6-405d3094d7e0",
+      "score": 5,
+      "text": "Nice",
+      "date": "2026-12-16T11:13:25.168Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=93dea481-0fb5-4c89-97a6-405d3094d7e0",
+      "helpful": 0
+    },
+    {
+      "id": "4d0acce3-9f79-420d-a449-86a11faa090f",
+      "score": 5,
+      "text": "very very good game 👍",
+      "date": "2026-12-16T10:53:43.585Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=4d0acce3-9f79-420d-a449-86a11faa090f",
+      "helpful": 0
+    },
+    {
+      "id": "bd0bf9ea-7b3f-4eed-9455-2c862b160600",
+      "score": 5,
+      "text": "love it. good game play from the start.",
+      "date": "2026-12-16T09:17:15.777Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=bd0bf9ea-7b3f-4eed-9455-2c862b160600",
+      "helpful": 0
+    },
+    {
+      "id": "55db5fdc-a90d-4a5a-bcda-3b02a2aa2f1b",
+      "score": 5,
+      "text": "Awesome",
+      "date": "2026-12-16T08:56:51.895Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=55db5fdc-a90d-4a5a-bcda-3b02a2aa2f1b",
+      "helpful": 0
+    },
+    {
+      "id": "a7d69810-d5d9-48aa-b06f-d6302d06722d",
+      "score": 5,
+      "text": "like it it's fun",
+      "date": "2026-12-16T08:40:28.150Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=a7d69810-d5d9-48aa-b06f-d6302d06722d",
+      "helpful": 0
+    },
+    {
+      "id": "c3e97ef6-6192-4e2a-9dae-9ad2aa7d62ab",
+      "score": 5,
+      "text": "Fun!!!",
+      "date": "2026-12-16T08:16:21.649Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=c3e97ef6-6192-4e2a-9dae-9ad2aa7d62ab",
+      "helpful": 1
+    },
+    {
+      "id": "15a2ac77-c9c5-4d52-b4a5-7c109dcebe56",
+      "score": 4,
+      "text": "fun game",
+      "date": "2026-12-16T07:47:51.257Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=15a2ac77-c9c5-4d52-b4a5-7c109dcebe56",
+      "helpful": 0
+    },
+    {
+      "id": "1f574c78-fc65-4b59-bb57-23f8ff00c569",
+      "score": 5,
+      "text": "One of the top 5 best mobile games in my opinion",
+      "date": "2026-12-16T07:20:36.253Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=1f574c78-fc65-4b59-bb57-23f8ff00c569",
+      "helpful": 0
+    },
+    {
+      "id": "a8766115-39bf-4317-80d4-80337949b2e9",
+      "score": 5,
+      "text": "great game",
+      "date": "2026-12-16T07:00:19.170Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=a8766115-39bf-4317-80d4-80337949b2e9",
+      "helpful": 0
+    },
+    {
+      "id": "4ca174c3-c567-411b-b948-422a51c67031",
+      "score": 1,
+      "text": "I only started playing this game to help out a friend in need, and at first the game is a fun experience. As you go on though, the difficulty ramps to where you need insane amounts of money to progress. What bothers me the most is that during the timed special events, it is near impossible to win them unless the other people you're paired with can get their act together, or, you pay to win. Sometimes it's needed to do both. Sadly, it's only gotten worse over time, and I'm not the only one mad.",
+      "date": "2026-12-16T06:35:25.196Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=4ca174c3-c567-411b-b948-422a51c67031",
+      "helpful": 1
+    },
+    {
+      "id": "4a1f9af4-ff53-4c58-bad1-5851e8e56ec2",
+      "score": 1,
+      "text": "To be honest, the avengers coin flips are bad. It's a shame that you make special games for avengers doomsday but it has the worst event. Trick or treat event in the Halloween are much much better.",
+      "date": "2026-12-16T05:36:16.973Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=4a1f9af4-ff53-4c58-bad1-5851e8e56ec2",
+      "helpful": 0
+    },
+    {
+      "id": "ea0e25c0-5d98-4378-b5b6-b018930f71f3",
+      "score": 5,
+      "text": "so far so good.",
+      "date": "2026-12-16T04:46:31.140Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=ea0e25c0-5d98-4378-b5b6-b018930f71f3",
+      "helpful": 0
+    },
+    {
+      "id": "ce99d0c5-cb05-4fe0-9b2b-a3c08f2ba8c4",
+      "score": 3,
+      "text": "pay to win some events people completely don't play",
+      "date": "2026-12-16T04:19:23.581Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=ce99d0c5-cb05-4fe0-9b2b-a3c08f2ba8c4",
+      "helpful": 0
+    },
+    {
+      "id": "20d1bfa0-85ea-492e-9dd7-a9ea336e984e",
+      "score": 5,
+      "text": "FUN but a bit pushy with bundles",
+      "date": "2026-12-16T04:19:08.641Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=20d1bfa0-85ea-492e-9dd7-a9ea336e984e",
+      "helpful": 1
+    },
+    {
+      "id": "75f653c0-089e-4481-80d3-7b4a215ab07b",
+      "score": 5,
+      "text": "🤞🫰",
+      "date": "2026-12-16T04:15:57.591Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=75f653c0-089e-4481-80d3-7b4a215ab07b",
+      "helpful": 1
+    },
+    {
+      "id": "f36083b9-5cde-4255-9b09-f1ac61a00d49",
+      "score": 1,
+      "text": "I have played this game for years now. its addictive and misleading. please do not download it. you will never win",
+      "date": "2026-12-16T02:20:23.992Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=f36083b9-5cde-4255-9b09-f1ac61a00d49",
+      "helpful": 0
+    },
+    {
+      "id": "e4e98f0e-9e52-49d0-97e7-4c24ec4a954d",
+      "score": 1,
+      "text": "4 months later nothing has changed.. Money Grab. This game used to be semi-playable without sticking real cash into it. The rewards \"earned\" have been cut down considerably in an obvious effort to take your money update 11/14/25: What happened to the big events? It's been 5or 6 months of the same thing on repeat... Perfect example of Google artificially inflating an app's rating.... all the 1star reviews and still 4.6 😬",
+      "date": "2026-12-16T02:18:17.705Z",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&reviewId=e4e98f0e-9e52-49d0-97e7-4c24ec4a954d",
+      "helpful": 3
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "AppBrain 美国游戏畅销榜（第三方）",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_grossing/game/us"
+    },
+    {
+      "label": "Google Play 官方商店与评论",
+      "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&hl=en&gl=us"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

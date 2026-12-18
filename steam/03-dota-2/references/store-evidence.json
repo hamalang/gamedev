@@ -1,0 +1,90 @@
+{
+  "key": "steam-570",
+  "platform": "steam",
+  "id": "570",
+  "rank": 3,
+  "raw_rank": 3,
+  "title": "Dota 2",
+  "developer": "Valve",
+  "genre": [
+    "Action",
+    "Strategy",
+    "Free To Play"
+  ],
+  "store_url": "https://store.steampowered.com/app/570/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/ss_ad8eee787704745ccdecdfde3a5cd2733704898d.1920x1080.jpg?t=1796860592",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/ss_7ab506679d42bfc0c0e40639887176494e0466d9.1920x1080.jpg?t=1796860592",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/ss_c9118375a2400278590f29a3537769c986ef6e39.1920x1080.jpg?t=1796860592",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/ss_f9ebafedaf2d5cfb80ef1f74baa18eb08cad6494.1920x1080.jpg?t=1796860592"
+  ],
+  "description": "The most-played game on Steam.Every day, millions of players worldwide enter battle as one of over a hundred Dota heroes. And no matter if it's their 10th hour of play or 1,000th, there's always something new to discover. With regular updates that ensure a constant evolution of gameplay, features, and heroes, Dota 2 has truly taken on a life of its own.One Battlefield. Infinite Possibilities.When it comes to diversity of heroes, abilities, and powerful items, Dota boasts an endless array—no two games are the same. Any hero can fill multiple roles, and there's an abundance of items to help meet the needs of each game. Dota doesn't provide limitations on how to play, it empowers you to express your own style.All heroes are free.Competitive balance is Dota's crown jewel, and to ensure everyone is playing on an even field, the core content of the game—like the vast pool of heroes—is available to all players. Fans can collect cosmetics for heroes and fun add-ons for the world they inhabit, but everything you need to play is already included before you join your first match.Bring your friends and party up.Dota is deep, and constantly evolving, but it's never too late to join. Learn the ropes playing co-op vs. bots. Sharpen your skills in the hero demo mode. Jump into the behavior- and skill-based matchmaking system that ensures you'll be matched with the right players each game.",
+  "short_description": "Every day, millions of players worldwide enter battle as one of over a hundred Dota heroes. And no matter if it's their 10th hour of play or 1,000th, there's always something new to discover. With regular updates that ensure a constant evolution of gameplay, features, and heroes, Dota 2 has taken on a life of its own.",
+  "updated": null,
+  "release_date": "Jul 9, 2013",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 358587,
+  "peak_players": 769697,
+  "rating_summary": {
+    "num_reviews": 4,
+    "review_score": 8,
+    "review_score_desc": "Very Positive",
+    "total_positive": 5432,
+    "total_negative": 693,
+    "total_reviews": 6125
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "241841583",
+      "score": 5,
+      "text": "Dota is Life and Life is hell!",
+      "date": "2026-11-25T22:34:07.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198095511551/recommended/570/",
+      "helpful": 1
+    },
+    {
+      "id": "243095107",
+      "score": 1,
+      "text": "This game has ruined my life",
+      "date": "2026-12-05T04:25:04.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198028939726/recommended/570/",
+      "helpful": 0
+    },
+    {
+      "id": "240499136",
+      "score": 5,
+      "text": "Good free game, give it a shot.",
+      "date": "2026-11-18T12:17:28.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198079070379/recommended/570/",
+      "helpful": 0
+    },
+    {
+      "id": "240499145",
+      "score": 5,
+      "text": "Good for a few relaxing hours.",
+      "date": "2026-11-18T12:17:41.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198091395557/recommended/570/",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/570/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=570&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

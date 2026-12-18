@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6a3ec5">
+  <title>MONOPOLY GO! — local prototype</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true">MG</div>
+        <div><strong>MONOPOLY GO!</strong><span>City builder prototype</span></div>
+      </div>
+      <div class="top-actions">
+        <button id="dailyButton" class="icon-button" type="button" title="Daily gift" aria-label="Claim daily gift">✧</button>
+        <button id="resetButton" class="icon-button" type="button" title="Reset local game" aria-label="Reset local game">↻</button>
+      </div>
+    </header>
+
+    <section class="resource-row" aria-label="Resources">
+      <div class="resource cash-resource"><span class="resource-icon">$</span><div><small>Cash</small><strong id="cashValue">0</strong></div><button id="cashPlus" class="plus-button" aria-label="Get a small cash bonus">+</button></div>
+      <div class="resource dice-resource"><span class="resource-icon dice-icon">••</span><div><small>Dice</small><strong><span id="diceValue">0</span><em> / 80</em></strong></div><button id="dicePlus" class="plus-button" aria-label="Claim dice bonus">+</button></div>
+      <div class="resource bank-resource"><span class="resource-icon">▣</span><div><small>Community bank</small><strong id="bankValue">0</strong></div></div>
+    </section>
+
+    <main>
+      <section class="season-card" aria-label="Season event progress">
+        <div class="season-copy"><span class="eyebrow">LIVE EVENT · LOCAL SIMULATION</span><strong>Starlight Express</strong><small>Collect points as you roll and build</small></div>
+        <div class="event-progress"><div class="progress-label"><span id="eventText">0 / 5 stars</span><span>Reward: sticker + dice</span></div><div class="progress-track"><i id="eventProgress"></i></div></div>
+        <div class="season-art" aria-hidden="true">✦</div>
+      </section>
+
+      <section class="game-layout">
+        <div class="board-wrap">
+          <div class="board-heading"><div><span class="eyebrow">BOARD <b id="boardNumber">01</b></span><h1 id="boardTitle">Grand Harbor</h1></div><div class="level-pill">NET WORTH <strong id="netWorth">0</strong></div></div>
+          <div id="board" class="board" aria-label="Game board">
+            <div class="board-center">
+              <div class="center-top"><span class="mini-badge">CITY TOUR</span><span id="lapLabel">Lap 1</span></div>
+              <div class="city-illustration" aria-hidden="true"><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span><div class="skyline"><i></i><i></i><i></i><i></i><i></i></div><div class="water"></div><span class="sun">✦</span></div>
+              <div class="center-message"><strong id="statusTitle">Your turn, tycoon!</strong><span id="statusText">Roll the dice, collect rent, and grow your city.</span></div>
+              <div class="dice-display"><span id="dieOne" class="die">1</span><span id="dieTwo" class="die">1</span></div>
+              <button id="rollButton" class="roll-button" type="button"><span>ROLL DICE</span><small><b id="rollCost">1</b> dice</small></button>
+              <div class="multiplier-row" aria-label="Dice multiplier">
+                <button data-multiplier="1" class="multiplier active" type="button">x1</button>
+                <button data-multiplier="2" class="multiplier" type="button">x2</button>
+                <button data-multiplier="5" class="multiplier" type="button">x5</button>
+                <button data-multiplier="10" class="multiplier" type="button">x10</button>
+              </div>
+            </div>
+          </div>
+          <p class="board-hint"><span>↗</span> Roll to move around the board. Landmarks earn more rent as they grow.</p>
+        </div>
+
+        <aside class="side-panel">
+          <section class="panel-card landmarks-card">
+            <div class="panel-heading"><div><span class="eyebrow">YOUR CITY</span><h2>Landmarks</h2></div><span class="build-count" id="buildCount">0 / 20</span></div>
+            <p class="panel-intro">Spend cash to upgrade the skyline. Each level increases rent.</p>
+            <div id="landmarkList" class="landmark-list"></div>
+            <div class="city-progress"><div><span>City completion</span><strong id="cityProgressText">0%</strong></div><div class="progress-track"><i id="cityProgress"></i></div></div>
+          </section>
+
+          <section class="panel-card friends-card">
+            <div class="panel-heading"><div><span class="eyebrow">SOCIAL</span><h2>Friends</h2></div><span class="online-dot">2 online</span></div>
+            <div class="friend-row"><span class="friend-avatar avatar-coral">M</span><div><strong>Mia</strong><small>Building Moonlight Pier</small></div><span class="friend-state">●</span></div>
+            <div class="friend-row"><span class="friend-avatar avatar-blue">J</span><div><strong>Jordan</strong><small>Just rolled the dice</small></div><span class="friend-state">●</span></div>
+            <p class="social-note">Heists and shutdowns are simulated locally. No online players or trades are connected.</p>
+          </section>
+
+          <section class="panel-card album-card">
+            <div class="panel-heading"><div><span class="eyebrow">COLLECT</span><h2>Sticker album</h2></div><span class="album-icon">✧</span></div>
+            <div class="album-row"><div class="sticker-stack"><span>✦</span><span>☾</span><span>♜</span></div><div><strong><span id="stickerCount">0</span> / 8 stickers</strong><small>Event rewards add a sticker</small></div></div>
+            <div class="album-progress"><i id="albumProgress"></i></div>
+          </section>
+        </aside>
+      </section>
+
+      <section class="activity-panel panel-card">
+        <div class="panel-heading"><div><span class="eyebrow">RECENT ACTIVITY</span><h2>Roll history</h2></div><span class="history-caption">Saved on this device</span></div>
+        <ol id="activityList" class="activity-list"><li class="empty-activity">Your first roll starts the story.</li></ol>
+      </section>
+      <p class="prototype-note">Local playable prototype for product study. Progress is saved in this browser. Store behavior, prices, probabilities, and online services are not reproduced.</p>
+    </main>
+    <footer>Built from the public store description and research references in this task folder.</footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

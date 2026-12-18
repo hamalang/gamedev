@@ -1,0 +1,462 @@
+{
+  "key": "steam-438100",
+  "platform": "steam",
+  "id": "438100",
+  "rank": 20,
+  "raw_rank": 21,
+  "title": "VRChat",
+  "developer": "VRChat Inc.",
+  "genre": [
+    "Adventure",
+    "Casual",
+    "Massively Multiplayer",
+    "Simulation",
+    "Sports",
+    "Free To Play",
+    "Early Access"
+  ],
+  "store_url": "https://store.steampowered.com/app/438100/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1796663735",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg?t=1796663735",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_31f674ab2a2cdf3d72ff7e8155100f4539a65a72.1920x1080.jpg?t=1796663735",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_869211a61f76ff08db693092b43678278c396249.1920x1080.jpg?t=1796663735",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/ss_9f66a537db246bbf8fa0aa9c6681a37f65307ac2.1920x1080.jpg?t=1796663735"
+  ],
+  "description": "Imagine a space filled with limitless possibilities. Spend your afternoon dogfighting in fighter jets, before winding down in a treehouse that exists floating in a nebula. Make a new best friend while exploring a haunted mansion, right before playing a hand of cards with a robot, alien, and eight-foot tall wolf.In VRChat, there are hundreds of thousands of worlds, millions of avatars – all created by the users. No matter what you’re into, there’s a space in VRChat for you. And if there isn’t, we’ll give you the tools to make your dream a reality.While not required to join in on the fun, VRChat was built to take advantage of VR headsets in many unique ways. That means avatars that flow with your movement, and systems that work alongside various hardware platforms to provide full-body tracking, finger tracking, and much, much more.There’s something magical around every corner. Come take a look, and see what you find.In VRChat, there’s always something to do – and people to meet there.Visit a planetarium and have a chat about astronomy. Go on a virtual hike through a majestic fantasy forest. Pull up to a car meet, and talk shop with some gearheads. Attend a live music event underneath a chemical storage facility, and talk obscure genres with DJs. Once you find your crowd, join their Group, and you'll be able to find them again the next time you're on.Your community – whatever it is – is here.There are thousands of games to play in VRChat. Try running a kitchen in a busy restaurant, or racing go-karts in zero gravity. Fancy a battle royale? We’ve got those, too -- just probably with a wider diversity of avatars than you’ve ever seen before.It doesn’t matter what you like to play: casual card games, shooters, racing, platformers, puzzles, horror, and of course, endless party games. If you want to play it, it probably exists here (and if it doesn't, you can build it yourself).Everything here was built by the community using the VRChat SDK. Combined with Unity and Udon, our in-house scripting language, we give our users as much power as possible to build whatever their imaginations can conjure up.But creation isn’t just limited to worlds.VRChat provides a level of creative freedom that is unmatched anywhere else, and nowhere is that reflected best than on the avatars of our users. In VRChat, you can be anything, and explore your identity however you’d like. Want to be an alien? A talking dog? A sentient shoe with glowing bits that react to the beat of music by changing color? I mean, sure, if that’s what you’re about.Come on in -- hundreds of thousands of worlds (and a whole bunch of new friends!) are waiting for you.",
+  "short_description": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
+  "updated": null,
+  "release_date": "Feb 1, 2017",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 37964,
+  "peak_players": 52966,
+  "rating_summary": {
+    "num_reviews": 50,
+    "review_score": 8,
+    "review_score_desc": "Very Positive",
+    "total_positive": 91,
+    "total_negative": 18,
+    "total_reviews": 109
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "30020020",
+      "score": 1,
+      "text": "This game could be good, if only:\n\n* Had a moderation team that did not target non G-rated content\n* Allow for age-locked rooms, to prevent children from joining and to allow adults to be adults\n* Allow for password-protected rooms to play with your friends\n\nThe number of times I've seen moderators ban people for next to nothing is likely going to prevent this game from actually becoming successful. It's unfortunate because the formula they have is actually pretty good.\n\nUPDATE: Shortly after the posting of this review, I found myself IP-banned from the game. Cannot even access their website. The VRChat video of the banning also was \"banned\" from their community page. \n\nTLDR of the video: Someone else's actions resulted in a mass-banning of the entire world. This is not the way to generate a fanbase.",
+      "date": "2017-02-18T22:19:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197972692780/recommended/438100/",
+      "helpful": 470
+    },
+    {
+      "id": "30024140",
+      "score": 1,
+      "text": "developers ban normal users for having fun, while their friends get to virtually molest and curse at you while being on a whitelist that prevents you from blocking them...\n\nsteer clear of this, alternatives like altspacevr exist and are much better",
+      "date": "2017-02-19T02:58:18.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198326926421/recommended/438100/",
+      "helpful": 196
+    },
+    {
+      "id": "29973892",
+      "score": 1,
+      "text": "so  i thought it was pretty great. Talked with some great people. Until one day the \"host\" decided to get mad at me because someone in the room was speaking arabic so he banned me???? dont really know what that is about but whatever  I only recommend this game if you are willing to bow down to whoever is the current host or be banned. Im personally not one for putting up with some guy getting off to having a sense of authority.",
+      "date": "2017-02-17T00:36:31.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198122351207/recommended/438100/",
+      "helpful": 74
+    },
+    {
+      "id": "29690429",
+      "score": 5,
+      "text": "I am having a VR setup since December and I have seen A LOT, that includes a ton of games, \"experiences\", demos. And also a bunch of social VR apps, incl. Altxxxxx, HiFi and some others. This one I have to say blows ALL these experiences out of the water - by miles!\n\nLet me see. Today, this Friday night...I have been in a giant show which was excellently done with anime dancers. I climbed about a mile up in the sky with some people and then we dropped down. I have been in some sort of anime/game forest. I have been in a bowling alley which appeared very real, complete with 50s music and disco light :) I have been in a bar with about 20 people and a bar tender busy running around and serving drinks. I have been in an abandoned prison with scary ghosts, traps and all kinds of stuff. We have played games like CTF and we've been in an old Western town where we were the Sherrifs and shot some bad Bandit dudes :)\n\nA lot of fun also with people showing off their insanely creative avatars. I took my headset off later on and realized that I \"experienced\" more things in one single night than a normal person could ever experience in \"real life\" in a night, uh..a week or a month even. This is just frickin' awesome beyond words.\n\nFrom a technical point of view, the avatars are excellent and VRchat even allows making and importing your own from Unity. Lip sync, eye tracking and all. Some of the best avatars I have ever seen. The entire system seems polished and runs smooth.\n\nVRChat must have hundreds of \"worlds\" including games etc. to choose from since you can browse them for an half an hour and still didn't see them all. This is crazy. Uh, that being said people can also design their own worlds and games and put them in there. Possibilites: Endless. MIND. BLOWN.\n\nAnd the people are ALL extremely friendly and supportive etc.\n\nThis is VR as good as it can get with TONS of fun and infinite things to do. Seriously it's mind-blowingly good.",
+      "date": "2017-02-04T11:08:30.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197974288665/recommended/438100/",
+      "helpful": 30
+    },
+    {
+      "id": "30080600",
+      "score": 1,
+      "text": "Got Banned faster than a pedophile in a playground. Not a bad game but has bad moderaters.",
+      "date": "2017-02-21T15:11:09.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198066272433/recommended/438100/",
+      "helpful": 50
+    },
+    {
+      "id": "29671534",
+      "score": 5,
+      "text": "So far i like this social VR platform the best, it has a lot of mechanics that i would like to see incorporated into future VR games, especially any that have multiplayer (especially MMO's, i can wish right?). But seeing a guy be an undead from world of warcraft just makes me want a VR MMO so much more :P",
+      "date": "2017-02-03T15:27:33.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197965242041/recommended/438100/",
+      "helpful": 4
+    },
+    {
+      "id": "29744461",
+      "score": 5,
+      "text": "This is the best application for virtual reality, hands down. I have been a member of VRchat for over two years, and the community is what makes this place so special. Each \"room\" in VRchat is a direct upload of a scene in Unity (software used to create most VR experiences). This makes it very easy for community members to upload new rooms and content. The developers of VRchat are also making the games they have (Capture the Flag, Battle Discs, etc) available in the SDK. This means over the next few months anyone can adapt these games and create new versions of them!\n\nVRchat is a great way to gain exposure to Unity/development...but you can also just have fun and talk to others here. Other social VR apps don't even compare in that feeling of community you get when you log in. Our meetups are on Sundays, but since its public release there have been people logged in continuously. \n\nCome join our community, and see for yourself what makes this such a special place!",
+      "date": "2017-02-06T16:34:44.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198040367006/recommended/438100/",
+      "helpful": 16
+    },
+    {
+      "id": "29774313",
+      "score": 5,
+      "text": "This was a blast. It's fun visiting all of the cool places with people. The only thing I would recommend for the devs is in the smooth locomotion mode to make it \"hand based\" orientation like Onward does it as opposed to \"head based\" turning. It makes me feel a bit off when I turn my head while moving forward and my direction changes. If dev is reading check out the difference in Arizona Sunshine's new locomotion update to see what I am talking about. I would also recommend slowing the forward locomotion down 20% or so.",
+      "date": "2017-02-08T03:45:11.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197970508289/recommended/438100/",
+      "helpful": 19
+    },
+    {
+      "id": "29640406",
+      "score": 5,
+      "text": "Download it no questions asked! I was astounded when i opened this game was portaled in and greeted by devs and mods!  Really supportive and everything this is the future of gaming and wow just wow! Thanks for this experience now i really need a VR headset!",
+      "date": "2017-02-02T02:26:01.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198008597220/recommended/438100/",
+      "helpful": 4
+    },
+    {
+      "id": "29713445",
+      "score": 5,
+      "text": "The social VR games have always been my favorite, and this one is the best in my opinion.  The dev's are always on and incredibly helpful to anyone with questions.  If you've got a VR headset just grab it.  It's free and its fun.",
+      "date": "2017-02-05T08:53:47.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197969697294/recommended/438100/",
+      "helpful": 3
+    },
+    {
+      "id": "29659715",
+      "score": 5,
+      "text": "Best VR experience I have had, super easy to meet new friends who you can speak to and play games with for hours!\n\nEDIT: Making custom avatars is super fun, if you are able to deal with the price of major depression trying to get them to work this game is made for you <3",
+      "date": "2017-02-03T00:42:13.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198046487021/recommended/438100/",
+      "helpful": 7
+    },
+    {
+      "id": "29998258",
+      "score": 5,
+      "text": "A stunning display of humanity.\nOne of which I want to return to all the time.\nI love this game, and I love (most) of the people in this game.",
+      "date": "2017-02-18T02:27:08.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198080208738/recommended/438100/",
+      "helpful": 5
+    },
+    {
+      "id": "29913339",
+      "score": 5,
+      "text": "This is one of the most promising, brilliant, social apps out right now. It's as random as the internet and VR should be. It's got endless potential, has tons of random things to to and runs so bafflingly well I am shocked.\n\nSomeone wanted us to checkout his PT hallway world. There were like 60 people shoulder to shoulder and not a second of lag, or any framerate drops. I am baffled by it. The amount of customization they are offering and will offer in the future is crazy. It's free, everyone should be trying this out. Making stuff, turning it into the Second Life for VR we've been asking for for so long.",
+      "date": "2017-02-14T03:14:14.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198090796792/recommended/438100/",
+      "helpful": 19
+    },
+    {
+      "id": "30112078",
+      "score": 1,
+      "text": "If you like 1984 or the saviours from the walking dead than VRchat is for you.\n\nSay any curse word or if the admin doesn't like you, you will be banned on the spot. \n\nplease make a G rating, M rating and A rating filter system similar to second life so this nanny state moderating can stop please.\n\nEDIT: 6/01/18 \n\nSince the game has Exploded with popularity The Ban happy modernation mentallity is now very rare and the game is actually enjoyable now",
+      "date": "2017-02-23T03:58:28.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198005471033/recommended/438100/",
+      "helpful": 35
+    },
+    {
+      "id": "29637656",
+      "score": 5,
+      "text": "The best of the social VR experiences around. Extremely customizable, lots of room for growth, and a very friendly community.",
+      "date": "2017-02-01T22:41:09.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198050714429/recommended/438100/",
+      "helpful": 8
+    },
+    {
+      "id": "30017623",
+      "score": 5,
+      "text": "Good social game with a great potential. In my case I played without VR and was a bit lagged, but with VR should be a greater experience.",
+      "date": "2017-02-18T20:09:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198065603307/recommended/438100/",
+      "helpful": 4
+    },
+    {
+      "id": "29659691",
+      "score": 5,
+      "text": "about time it came out on steam ,i have been running around V.R chat since 2015 it has progressed so much in that time so many worlds to explore awesome multiplayer V.R arena battles that awesome V.R show gunters universe and the V.R community just keeps getting bigger it really kicks ass i use to love ALT SPACE V.R but it just does not compare in any form or way to how much more better V.R chat is i can't reccommend V.R chat enough its fun without vr but just amazing in vr 10/10 https://youtu.be/ow751zmsMrA i just updated my review here are more vids https://youtu.be/WD314dWmdwg  https://youtu.be/kNiC0XLUXj0 https://youtu.be/gUJkz2gXAzA enjoy",
+      "date": "2017-02-03T00:39:17.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197998873955/recommended/438100/",
+      "helpful": 1
+    },
+    {
+      "id": "29904968",
+      "score": 5,
+      "text": "I just recently started playing around with this VR experience or collection of games, or interactive application, it is hard to define really, but it is awesome.  This is now my new go to application to show off just how cool VR can be.  Not only does the communication with other uses work almost flawlessly (if both have good headsets and a microphone) but the app itself is beautifullly constructed with multiple \"Worlds\" on can visit.  Some of these worlds offer pretty fun competive multiplayer games, like capture the flag or gold with either laser pistols or six shooters (depending on the game) other experiences are in sight and sound, like multiple movie theater spots (where you can use your Youtube to play the content you desire), presentations rooms, etc.  There is so much to explore and/or create it is awesome.  Just last night I visited a moon base, not only was it beautiful and peaceful, I was surprised to see I could leave the moonbase and walk around the moon, jump in simulated low gravity and explore!   The avatars are full body and you can choose from a number of pre-created forms as well as upload your own.  I was standing next to Wolverine (with claws and everything) yesterday.    Definite a must have for any VR user.",
+      "date": "2017-02-13T17:27:05.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198016299604/recommended/438100/",
+      "helpful": 6
+    },
+    {
+      "id": "29680410",
+      "score": 5,
+      "text": "VRChat is a great social platform.\nI reccomend getting a VR headset Pref VIVE and have a Quadcore Cpu with 8gb ram and At least a 2GB Video Card.\nIt Can Play with a controller Although not as Good As Vive.\nYou cand download the SDK to create your own avatar aswell as set up voice and facial Recognition.\nIt really is a great Social Platform and i recommend it too.",
+      "date": "2017-02-03T23:35:38.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198258422208/recommended/438100/",
+      "helpful": 3
+    },
+    {
+      "id": "29933133",
+      "score": 5,
+      "text": "The first game to really make me forget I was in my room. Stable and  fun games. Even without them the atmosphere is great.",
+      "date": "2017-02-15T02:27:26.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197964337849/recommended/438100/",
+      "helpful": 9
+    },
+    {
+      "id": "29640696",
+      "score": 5,
+      "text": "This felt like the Second Life of VR, and if that is a good or bad thing depends on where they take the software. When I say that, it feels like the developers made an engine that could be used across multiple applications, and VR chat at this time is a demo for other people to take the engine and create a specific application. \n\nOr in another way, it feels like the second iteration of AltVR. \n\nNow it is free, and it is interesting to try out.. so on that it gets a YES on recommend. \nThat all said, it feels unpolished in the graphics, and the activities don't really grab me. After under an hour, I hopped back into the bright and happy world of Rec Room. \n\nThat all said.. I am going to follow this, and see how it grows. Gonna say, my other impression is that it looks like somebody wanted to transcribe EverQuest into VR.",
+      "date": "2017-02-02T02:50:23.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197970541793/recommended/438100/",
+      "helpful": 2
+    },
+    {
+      "id": "30004564",
+      "score": 5,
+      "text": "this game wouldent even start up loading got to 80% then just stoped i have a great pc and wifi i got it so me and my friend can play around and have some relaxing fun instead of fighting to the death in other games but my freind got in and sead a guy went over to him and was very rude and nobody cared he got called a and i quoght a \n\"niger\" and he uninstalled it (EDIT) idk why i reviewed this game in this light i dont play it since i have old drivers but it seems to be a good game to play and meet new people",
+      "date": "2017-02-18T09:58:39.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198260361078/recommended/438100/",
+      "helpful": 0
+    },
+    {
+      "id": "29660093",
+      "score": 5,
+      "text": "I had a chance to log in to this chatroom last night for about 30 minutes.  VERY impressive and was really comforting someone was there to always help you in the room.  Definately one of my favorite apps for sure!!!  Looking forward to creating my own personal Avatar soon :-)",
+      "date": "2017-02-03T01:14:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198127316121/recommended/438100/",
+      "helpful": 0
+    },
+    {
+      "id": "29655705",
+      "score": 5,
+      "text": "Honestly I dont even have a VR setup, and while there are certain limitations with not owning one this is truly a fun enteraining game and environment with many updates to come. The very first night this came out on steam I was up until midnight messing around and having fun with so many people and the creators themselves who are genuine and always willing to help out anyone right away. Along with working diligently and long hours to help the entire community. I would highly recommend this game to those who are searching for some VR fun or even if you dont have a VR setup like me and just play with a keyboard and mouse or a controller definitely worth checking out at the very least and meeting the wonderfully friendly, humorous, and kind community.",
+      "date": "2017-02-02T20:01:06.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198131368903/recommended/438100/",
+      "helpful": 0
+    },
+    {
+      "id": "29651533",
+      "score": 5,
+      "text": "VRChat in its early access is free and gives users the ability to build amazing worlds and avatars in Unity.   The Devs are remarkably accessible and this early user base is wonderful community of creative types.   Every time I log on, there is something new coming down the pike.  It is the World’s Fair 24/7 and I’m always looking forward to see what new content users have brought in.   I can’t wait to see what the community will do with game modifications.  \n\nWhile still in Early Release, VRChat does have its kinks here and there but the team is dedicated to quickly working those out.  This is the only social VR platform I have found so far that is truly living up to my expectations on what I hoped the metaverse would be.   If you have any creative bone in your body, get in there and make your own tree world.  An angry creature that pops out of a hole in the tree is optional but heavily encouraged!",
+      "date": "2017-02-02T16:08:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197961063480/recommended/438100/",
+      "helpful": 0
+    },
+    {
+      "id": "29646444",
+      "score": 5,
+      "text": "Played a lot prior to steam update. Awesome community. A lot of awesome environments to see and play games some fun games and activities. I do worry that the increase of users could spoil it. ( Full of kids like rec room)",
+      "date": "2017-02-02T11:01:51.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198037277954/recommended/438100/",
+      "helpful": 0
+    },
+    {
+      "id": "29931954",
+      "score": 5,
+      "text": "Gameplay/review: https://www.youtube.com/watch?v=aKusRXHALCc\n\nVR Chat is the best social game which I've played in virtual reality. I've played it for well over an hour and already had lots of fun. The people I've met have been very welcoming and friendly. So far I've only tried two minigames (discs and wild west) and both of them were well designed, bug free and simply fun to play.\n\nI've played a few other social games (e.g. Rec Room, AltSpaceVR) but VR Chat exceeds both those games in my mind. It just seems as if there's a more established community here and overall everything just seems better (e.g. the games).",
+      "date": "2017-02-15T01:06:40.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198327592223/recommended/438100/",
+      "helpful": 24
+    },
+    {
+      "id": "29663938",
+      "score": 5,
+      "text": "easily the best social vr app so far if what you want to do is design your own characters or build worlds.  the avatar interaction is super comfortable.  and i like that there's no teleporting, i find it better for group activities.  you can still kind of teleport if you're sensitive to motion sickness like some of us but your avatar moves at a normal pace, and then you catch up to it.  \n\nvrchat is quite powerful already and is only going to get more so, i encourage everyone to get familiar with unity since it's easier than it looks and you can create your own little corner of the metaverse now.",
+      "date": "2017-02-03T07:04:26.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198151323518/recommended/438100/",
+      "helpful": 0
+    },
+    {
+      "id": "29637382",
+      "score": 5,
+      "text": "This is the killer social app that VR needs. With the vast amount of customization, and the diverse, friendly, and accepting community that already exists, I seriously doubt that any other social platform will ever come close. The creators of this app truly understand the needs of the VR community. If you have VR, you need VRChat.",
+      "date": "2017-02-01T22:23:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198245510312/recommended/438100/",
+      "helpful": 3
+    },
+    {
+      "id": "30221641",
+      "score": 5,
+      "text": "Such a fun experience, meet some fun and interesting people and have had a lot of laughs.  Excited to see this evolve and become even better. If you're looking for some great social interaction this is the place to get them.",
+      "date": "2017-02-27T15:10:31.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198126037177/recommended/438100/",
+      "helpful": 7
+    },
+    {
+      "id": "29793029",
+      "score": 5,
+      "text": "had tons of fun so far, while it needs more things to do its a great start. def. recommend this to anybody that has a vive or is demo'ing one.",
+      "date": "2017-02-09T01:50:37.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198008259826/recommended/438100/",
+      "helpful": 5
+    },
+    {
+      "id": "29644295",
+      "score": 5,
+      "text": "Some of the best fun I've had in a while. Supports desktop and VR so you can play whichever way. Lots of weird people to talk to and lots of places to go and games to play. So much fun.",
+      "date": "2017-02-02T08:11:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197990515671/recommended/438100/",
+      "helpful": 3
+    },
+    {
+      "id": "29651312",
+      "score": 5,
+      "text": "It can be played with or without a virtual reality headset and or motion controls. It allows you to create your own rooms or avatars with Unity, so there is a lot to see.  And there is a few games you can play with others or watch videos (mainly youtube). So it is a chatroom for the virtual reality age. Unfortunatly at the moment there is no way to text chat if you need that.",
+      "date": "2017-02-02T15:55:34.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197970339951/recommended/438100/",
+      "helpful": 3
+    },
+    {
+      "id": "29692210",
+      "score": 5,
+      "text": "next gen social mmo hub\nseems like evolution of garrys mod cinema mod\n\nBest thing is it also supports non VR players and not hardware demanding",
+      "date": "2017-02-04T12:42:45.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197996186550/recommended/438100/",
+      "helpful": 6
+    },
+    {
+      "id": "29649273",
+      "score": 5,
+      "text": "Very cool game. love the design of the avatars and the environment is beautiful. Played CTF and had a blast!... Developers are extremely friendly and make you feel more than welcome into their game. i have alot more to explore with this game and excited to see the rest!",
+      "date": "2017-02-02T14:03:01.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198149383202/recommended/438100/",
+      "helpful": 2
+    },
+    {
+      "id": "30042100",
+      "score": 5,
+      "text": "One of the most creative and amazing VR experiences out there! It's a complete toss up of random and amazing adventures everytime I go in!",
+      "date": "2017-02-19T18:57:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198000179216/recommended/438100/",
+      "helpful": 4
+    },
+    {
+      "id": "29866831",
+      "score": 5,
+      "text": "This game is fun but it would be even better if the desktop mode was supported as much as vr mode. Yes i know this game is more twords the VR audience, but i saw the trailer for this game and i saw that it supports keyboard and mouse controlls and i instantly fell in love with the game. so in my oppinion, this game is like a 6/10",
+      "date": "2017-02-12T07:45:23.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198120488916/recommended/438100/",
+      "helpful": 7
+    },
+    {
+      "id": "29655574",
+      "score": 5,
+      "text": "I really like \"Games\" like this I feel like there is definitely a place for an App like this to go mainstream at some point in the future.  These VR social worlds make me excited for the future.",
+      "date": "2017-02-02T19:53:54.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198045381877/recommended/438100/",
+      "helpful": 3
+    },
+    {
+      "id": "29770394",
+      "score": 5,
+      "text": "Looking good so far gents. Keep up the good work. Friendly Admins, smooth fluid for both desktop and VR great little social sim/game. Looking forward to more and bringing in some custom models.",
+      "date": "2017-02-07T22:06:50.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197970352760/recommended/438100/",
+      "helpful": 3
+    },
+    {
+      "id": "29990986",
+      "score": 5,
+      "text": "Thanks to you and your staff for VRChat. It is without argument the best social program on the world wide web. You have brought the world to your doorstep and made it just a little bit smaller in doing so.",
+      "date": "2017-02-17T18:56:33.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198238334376/recommended/438100/",
+      "helpful": 4
+    },
+    {
+      "id": "29664341",
+      "score": 5,
+      "text": "This is easily the best social VR thing yet, and since it allows users to create their own worlds I only see it getting better.",
+      "date": "2017-02-03T07:38:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198042445257/recommended/438100/",
+      "helpful": 0
+    },
+    {
+      "id": "29656918",
+      "score": 5,
+      "text": "Kelly here, VRChat is my favorite VR app by far. Really hardworking guys and they've delivered a great experience. I've got some cool 3D scanned rooms in there search iontrades to find them.",
+      "date": "2017-02-02T21:12:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198029069702/recommended/438100/",
+      "helpful": 0
+    },
+    {
+      "id": "29774134",
+      "score": 5,
+      "text": "Best social VR app. Custom, full body avatars? Friendly devs? Fingers on the Vive? Flying into forbidden areas of the penthouse? Nice Hub and \"hyperspace\" loading screen... Yesssssss. Can't wait for it to grow and be full of activity all the time!",
+      "date": "2017-02-08T03:28:37.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198024972019/recommended/438100/",
+      "helpful": 2
+    },
+    {
+      "id": "30092455",
+      "score": 1,
+      "text": "Vrpill the head admin is outright abusing on anyone who is a fan of \"Britbongreturns\" who he bans unfairly and for no reason for promoting the game?\n\nThe other admins also ban people for just casually having fun and enjoying the game, avoid at all costs.",
+      "date": "2017-02-22T04:06:58.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197997187131/recommended/438100/",
+      "helpful": 34
+    },
+    {
+      "id": "29795587",
+      "score": 5,
+      "text": "After 2 hours of playing this game i gotta say that i would recommend this game!\nYou can play VR mode  and or Desktop Mode\nAt first i thought this game was just VR only till i figured that it can be used in these 2 modes\nOther thing is you can meet new people, Plus they are friendly! (By the way, i didnt know that you can visit their creative worlds, i visted one when i first played this game and it was amazing!)\nHowever, there is most games in VR chat that require just one hand and some games that you need VR only (less they update it, witch it is still early access)\nThis is going to be my new favorite game and i gotta admit, its addicting.\nKeep up the great work devs!",
+      "date": "2017-02-09T05:52:05.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198087762750/recommended/438100/",
+      "helpful": 5
+    },
+    {
+      "id": "29653878",
+      "score": 5,
+      "text": "This is one of the must have apps for VR and it's free, its better than some of the payed apps out there, also in this you can be pretty creative. so in conclusion If you have VR you need to try this out",
+      "date": "2017-02-02T18:15:08.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198032452537/recommended/438100/",
+      "helpful": 1
+    },
+    {
+      "id": "30143547",
+      "score": 5,
+      "text": "It Really Awsome place To Chat with other people you can make your own Avatar in Unity if you look up with youtube video about it. It show how to make them",
+      "date": "2017-02-24T15:33:17.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198020675807/recommended/438100/",
+      "helpful": 9
+    },
+    {
+      "id": "29975776",
+      "score": 5,
+      "text": "As a furry, being able to present myself using an anthro character in VR is very important to me. So far this is the only app (other than Anyland which is just too much going on to be useful) where I can create and upload an avatar that represents how I prefer to see myself. It's quite new, so the process of creating and uploading an avatar is still very complicated and buggy. Many people complain that they upload avatars and they can select them, but they never rez. There's also the thing where you have to map every individual part of your body that moves (including each individual finger) to your avatar in the Unity application before you can upload it. On another note, the things you can do in this VR space are fairly limited and static: There's never anything new, so the few demo worlds that are available are all you get, and it gets boring quickly. It's like the devs just arrived at a point where they went \"okay this is enough content, we're done.\" At the moment there's no way to change the luminosity of other avatars, so you've got those people who will crank the luminosity to maximum on their models so they glare in your face like direct sunlight. You've also got people who will make gigantic room-filling avatars and stand there waving their arms around in groups of people. While this app is an excellent concept, I see the freedom people have with avatar creation being stifled quite a bit because the way it is now just isn't scalable; the potential for abusive avatars palpable. Basically imagine all the problems jerks cause inSecond Life, but now it's all around you in 3D space.",
+      "date": "2017-02-17T03:10:35.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197999343602/recommended/438100/",
+      "helpful": 4
+    },
+    {
+      "id": "29639272",
+      "score": 5,
+      "text": "Pretty amazing game already i see frendly and nice people :D keep the keep going with the game ^^",
+      "date": "2017-02-02T00:45:06.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198172491822/recommended/438100/",
+      "helpful": 20
+    },
+    {
+      "id": "29905447",
+      "score": 5,
+      "text": "Geniunely a great concept, love the interaction part. Few minor bugs but a brilliant Free-To-Play",
+      "date": "2017-02-13T17:49:05.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198283268812/recommended/438100/",
+      "helpful": 5
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/438100/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=438100&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

@@ -1,0 +1,458 @@
+{
+  "key": "steam-2868840",
+  "platform": "steam",
+  "id": "2868840",
+  "rank": 15,
+  "raw_rank": 16,
+  "title": "Slay the Spire 2",
+  "developer": "Mega Crit",
+  "genre": [
+    "Indie",
+    "Strategy",
+    "Early Access"
+  ],
+  "store_url": "https://store.steampowered.com/app/2868840/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1787169309",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg?t=1787169309",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.1920x1080.jpg?t=1787169309",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.1920x1080.jpg?t=1787169309"
+  ],
+  "description": "THE SPIRE AWAKENSThe ultimate roguelike deckbuilder returns!For 1,000 years, the Spire lay dormant, its secrets buried and its horrors forgotten. Now, it has reopened, hungrier and more dangerous than ever, devouring all who dare to ascend.New perils demand sharper strategies, relentless cunning, and unwavering resolve. Outwit the Spire’s brutal trials and uncover the truths hidden at its peak.Will you attempt the climb alone or enlist the aid of your fellow adventurers?AN EVER-CHANGING SPIREStep into the newly evolved Spire, a twisted labyrinth teeming with strange and deadly foes. Adapt to an arsenal of brand new cards, relics, and potions, each offering game-changing possibilities—or dangerous consequences.Climb the Spire with a new and returning cast of characters, each with their own cards, motives, and secrets.No two climbs are ever the same. Unpredictable challenges and evolving strategies await those brave—or foolish—enough to ascend.CLIMB ALONE OR WITH ALLIESBrave the ascent on your own, or play with up to 4 players and face the Spire together in the all new co-op mode. Discover multiplayer-specific cards, powerful team synergies, and carry your friends (or get carried) to victory!A NEW AND RETURNING CAST OF CHARACTERSEmbark on your quest to Slay the Spire as one of five different characters, some of whom will be familiar to seasoned Slayers and two of whom who are brand new. Discover each character’s unique playstyle, full potential, and secret backstory as you conquer all who stand in their way.UNCOVER THE SPIRE’S LOREThe history of the Spire and its inhabitants, be they friend or foe, can now be discovered in entirely new ways. Unlock fragments of its mysterious timeline and encounter the most ancient of its residents through your myriad attempts.MORE TO COME IN EARLY ACCESSThe Spire truly is ever-changing… in more ways than one. More content—including cards, events, environments, enemies, and more—will be added and balanced throughout Early Access. Join the journey early to be a part of the Spire’s next evolution.Why release in Early Access, you ask? Slay the Spire's success comes from our community! It sounds corny, but the extra mile many of you went to report issues, translate content/announcements, create long video essays, make excellent (lol) tier lists, and draw goofy or gorgeous fan art is the reason we're doing it all again. We love our job!",
+  "short_description": "The iconic roguelike deckbuilder returns. Craft a unique deck, encounter bizarre creatures, and discover relics of immense power in Slay the Spire 2!",
+  "updated": null,
+  "release_date": "Mar 5, 2026",
+  "price": 19.99,
+  "currency": "USD",
+  "is_free": false,
+  "players": 45779,
+  "peak_players": 108059,
+  "rating_summary": {
+    "num_reviews": 50,
+    "review_score": 8,
+    "review_score_desc": "Very Positive",
+    "total_positive": 80046,
+    "total_negative": 5865,
+    "total_reviews": 85911
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "240978849",
+      "score": 5,
+      "text": "When i finish a run, i close the game. Then i sit there for a minute thinking about what to do now. Then i launch Slay the spire 2 and start a run.",
+      "date": "2026-11-23T21:10:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198049386937/recommended/2868840/",
+      "helpful": 65
+    },
+    {
+      "id": "242914073",
+      "score": 1,
+      "text": "I’m leaving a negative review not because the game is “too hard,” but because I feel the dev team’s balancing philosophy is pushing the game in an increasingly boring direction.\nFirst, the devs seem to rely too heavily on data for balance without seriously analyzing the reasons behind the data. A typical example is the Mushroom event. Option A restores 20 HP but makes you draw two fewer cards on the first turn; Option B makes you lose 15 HP and upgrade three random cards. Many players choose B not necessarily because B is too strong, but because A’s downside feels terrible. Drawing two fewer cards on turn one can directly affect tempo in many fights and even put you in danger. Choosing B feels more like choosing the lesser of two evils. But after seeing that B’s pick rate is much higher than A’s, the devs nerfed B from upgrading three cards to upgrading two. I think this is a very wrong way to balance. A high pick rate doesn’t necessarily mean something is overpowered; it may mean the other option is designed to feel too miserable. If you only look at surface-level data and don’t analyze why players choose the way they do, you’ll keep nerfing the option players are relatively willing to accept, and eventually make the event itself more unpleasant.\nSecond, some boss designs aren’t “challenging”—they “restrict deckbuilding.” This kind of design makes players lean more toward “useful” cards rather than “fun” ones when picking cards. Over time, the imaginative space for deckbuilding gets compressed.\nThird, the player environment for StS2 is already different from StS1, but the dev team still seems to be designing the game with the StS1 mindset. In early StS1, the player base was relatively smaller and more hardcore; it was a community that pursued extreme balance, lower win rates, and constant challenges for expert players. That direction is understandable. But StS2 is a more mainstream breakout work, with many new players, casual players, and ordinary card-game fans entering the game. I’m not saying the game should be easier, nor that high difficulty shouldn’t exist. But the game should have more interactivity, rather than forcing players to crawl and settle for average card picks. Sometimes it’s also necessary to preserve some possible fun high-roll build lines. I can see that Anthony wants the game to be as flat as water, but a game needs waves to be fun. The game should leave room for different players. High Ascension can be difficult, but the normal experience shouldn’t be overly tailored to the win-rate goals of a small number of high-skill players. A good roguelike card game should make players think, “This deck is interesting; I want to try it,” rather than forcing them to ask at every step, “Is this card numerically correct enough?”\nAlso, as a Chinese player, I hope the dev team will pay more attention to feedback from the Chinese community. Chinese players have contributed a lot to StS1’s spread and popularity. Since StS2 already has a larger player base, the game experience shouldn’t be understood only through cold data or the perspective of a small core group of players. And after all this time, the design output is concentrated in the generated cards of a single Rare card for one character (the Tarot card), which completely wastes players’ expectations—I originally assumed such a large workload meant new maps were being developed. On top of that, the sudden update also disrupted StS2 mods, causing many players to leave disappointed.\nIn summary, my disappointment with Slay the Spire 2 is not that it’s hard, but that it’s becoming increasingly “narrow.” Balance shouldn’t be based only on pick rates, and boss design shouldn’t only shrink deckbuilding space. If future updates continue in this direction, I’m worried the game will go from “encouraging creative and fun decks” to “forcing players to find a few correct answers.” In short, StS2 is not a good game right now.",
+      "date": "2026-12-02T13:20:29.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198684704753/recommended/2868840/",
+      "helpful": 322
+    },
+    {
+      "id": "240904768",
+      "score": 5,
+      "text": "[b]Slay the Spire 2[/b], even in Early Access, is outstanding. This is how Early Access games should be. \nI nominated this for multiple 2026 Nov Steam Awards.\n\nMost of my playing has been online, with Jerodian, but it's also great offline in singleplayer.",
+      "date": "2026-11-23T19:07:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198023555368/recommended/2868840/",
+      "helpful": 35
+    },
+    {
+      "id": "243504436",
+      "score": 5,
+      "text": "An abusive relationship is healthier than the grueling addiction I have since buying it just a couple of days ago.",
+      "date": "2026-12-10T19:44:59.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198596020620/recommended/2868840/",
+      "helpful": 16
+    },
+    {
+      "id": "242879206",
+      "score": 1,
+      "text": "As it stands, the difficulty is way overtuned compared to STS1. And i don't mean it in a \"you made a mistake\" kind of way - the game just screws you over constantly. Besides that, the hard-counter bosses are extremely unfun. Why on earth would i ever run a shiv build, when I have a non-trivial chance to encounter an asshole who kills me instantly for playing lots of cards?",
+      "date": "2026-12-01T22:38:17.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199007370408/recommended/2868840/",
+      "helpful": 38
+    },
+    {
+      "id": "241184458",
+      "score": 5,
+      "text": "A truly awesome game with good soundtracks and fun gameplay. The extended lore added to that of the first game adds to the interesting world-building, just like the new cards make for even stronger strategies, overpowered or not. Some of the newer characters take a while to get familiar with and I still suck playing some of them, but I play them nonetheless. \nOnly real critique I have so far is that, at the time I'm writing this, the multiplayer-system could use an update to allow matchmaking if possible. Playing together with friends may be fun, though if none of them are online (or if you simply don't have friends), then an alternative way to play with strangers online would make it more accessible. That and that the multiplayer could need a textchat for easier communication. Other than that, however, I can really reccomend this game if you like deckbuilders (and, of course, if you have the patience to climb the spire again and again after every failure).",
+      "date": "2026-11-24T07:20:41.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199098088708/recommended/2868840/",
+      "helpful": 8
+    },
+    {
+      "id": "242895072",
+      "score": 1,
+      "text": "Honestly, I think I need to leave a \"No\" review here. I've played this game a bunch. I do find it fun, but I find it frustrating more often than fun. I find my self feeling irritated more than I feel enjoyment. With it being a card game, there's an amount of luck that I find frustrating a lot of the time. Yes, I misplay on occasion, but beyond that, I feel like I'm put into situations a lot of the time where there's nothing I can do. Like, you just lose, that's it. No outplay, no outsmarting, the enemy is just simply better than you. I've had a love hate relationship while playing this game, I'll still likely play it on occasion, but I overall again just find myself feeling frustrated rather than feeling enjoyment.",
+      "date": "2026-12-02T05:01:04.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198353402793/recommended/2868840/",
+      "helpful": 32
+    },
+    {
+      "id": "243589168",
+      "score": 5,
+      "text": "Slay the Spire 2 has an enormous legacy to live up to, and while it's still a work in progress, I think it's already demonstrating why Mega Crit deserves the benefit of the doubt.\r\n\r\nIt's addictive, engaging, full of interesting possibilities, and built on one of the strongest gameplay foundations in the genre. It captures the magic of the original while giving players plenty of reasons to come back and explore what's new.\r\n\r\nIs it perfect? No. Does it have things that need balancing, improving, and expanding? Absolutely. But that's precisely the point: this isn't the finished game yet.\r\n\r\nI think people sometimes get so caught up in evaluating what a game is missing that they forget to appreciate what is already there, especially when it's something that's actively being developed and improved.\r\n\r\nFor me, Slay the Spire 2 is already a fantastic experience with an incredible amount of potential. I'm not just interested in judging it based on what it is today. I'm interested in seeing what it becomes over the course of Early Access and beyond.\r\n\r\nMega Crit has a very difficult legacy to follow, but if this is the foundation they're building on, I have every reason to be excited.\r\n\r\nIf you enjoyed the first Slay the Spire, this is absolutely worth your attention. Just remember that you're jumping into an evolving game, not a finished product. And honestly, watching it grow might end up being part of the fun.",
+      "date": "2026-12-11T21:29:10.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198593640840/recommended/2868840/",
+      "helpful": 3
+    },
+    {
+      "id": "243377462",
+      "score": 1,
+      "text": "**I WILL change this review if the game is balanced in the right direction but this is my December 2026 impressions after 70 hours**\n\nI loved STS1 so when I saw the sequel with multiplayer and new classes and everything, I was so thrilled. I definitely had some fun unlocking the new characters and items initially, but at this point, I feel like I've seen most of what the game has to offer and am feeling a little meh on it. \n\nThe MAIN issue to me is the constant forced monkeys paw rewards (items with a significant drawback attached to them). In games like Risk of Rain 2 or other roguelikes, these items are typically optional, with ROR2 even requiring an entirely separate currency to acquire them. There are many relics, especially the floor rewards, which feel like actual deathblows to an otherwise good run, and NO way to opt out of some of them. Don't even get me started on the event rooms; you can easily lose to those alone. \n\n I'm at ascension 4 on Silent, and I can't quite place it, but something about the game loop just feels kinda...hollow to me. Either I build something totally broken and mindlessly roll every room until one of the bosses kills me in some not very good-feeling way, or I am COMPLETELY unable to build something and don't even get past floor 1. It's been a long time since I played STS1, but I do not remember having this feeling (or lack thereof) even remotely while playing it. Then, you get to the end of an insanely powerful run and it just....ends. No endless mode (I'm sure it's being developed but for now, nothing) no real reward or satisfying conclusion to the run, you just get to the architect and smack her and it does nothing. \n\nOddly enough, the new characters, although super underwhelming, are not what make the game feel lacklustser to me. That being said, there are certain things about their kits that feel absolutely terrible (doom is just poison but WAY worse, the Regent's unique resource is a bothersome headache, neither of their kits work well with others when selecting rewards from another class) and I honestly just miss watcher so much; they were better than the Regent and the stupid skull lady combined. \n\nYeah IDK man, the FEEL just isn't there with this one...I'll give it time to improve, but it feels very underdefined and not really providing enough to make it a worthy successor to the first one. Not bad or anything though. I've played plenty of early access games before and I know I shouldn't expect perfect polish or balance, but I'm kinda bummed to see that this one is not living up as a sequel the way Risk of Rain 2 totally flipped the script on its predecessor. In my eyes, nothing here had to be anything but a DLC for the first game and it would be a half baked one at that.",
+      "date": "2026-12-09T02:11:43.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198123377505/recommended/2868840/",
+      "helpful": 6
+    },
+    {
+      "id": "241155094",
+      "score": 5,
+      "text": "Шикарное и поддерживаемое продолжение легендарной первой части, ставшей началом эры карточных игр",
+      "date": "2026-11-24T05:33:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199060423323/recommended/2868840/",
+      "helpful": 7
+    },
+    {
+      "id": "242881633",
+      "score": 5,
+      "text": "Me and my pookie, sharing just one branecell between the two of us, had our fun surviving ascension 9 \nHoly Balze and Vakuu first turn mastermind out of 10",
+      "date": "2026-12-01T23:28:31.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198135624051/recommended/2868840/",
+      "helpful": 4
+    },
+    {
+      "id": "242688686",
+      "score": 5,
+      "text": "Me: 'just one more run.' Also me, three hours later: 'okay, ONE more run.'  Slay the Spire 2 is the same deckbuilding magic I love, with new tricks that make every climb feel fresh. Some runs are pure chaos and some feel like a perfectly built machine, and I love both kinds. 10/10, would lose sleep again. Pro-noob approved 💜",
+      "date": "2026-11-30T00:45:05.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199146871541/recommended/2868840/",
+      "helpful": 5
+    },
+    {
+      "id": "241204085",
+      "score": 5,
+      "text": "FIrst roguelike deckbuilder that clicked with me. Characters are very unique and have their own gimmicks (i love Regent and his card creation decks).",
+      "date": "2026-11-24T08:25:18.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198099310143/recommended/2868840/",
+      "helpful": 3
+    },
+    {
+      "id": "243449234",
+      "score": 5,
+      "text": "All the Slay The Spire you ever wanted in its 2nd form. Now with multiplayer for multiple slaying of the spire",
+      "date": "2026-12-10T01:59:08.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198122023640/recommended/2868840/",
+      "helpful": 3
+    },
+    {
+      "id": "242325497",
+      "score": 5,
+      "text": "A sequel to an amazing game, with lots of new content and multiplayer. What more is there to say?",
+      "date": "2026-11-28T05:33:38.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197965445026/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "242034082",
+      "score": 5,
+      "text": "enjoyed the first one. enjoying this one more, especially the new game modes in the current beta. The multiplayer is a lot of fun, especially the daily.  am i good at it, nope. do i always end up buying another card even though the synergy with my other cards is negligible, fuck yea. Do we always get snekko, of course. also BALL!!!",
+      "date": "2026-11-26T18:16:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197968576433/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "241594105",
+      "score": 5,
+      "text": "I can't play this game to save my life, but it's a really good time, both solo and in co-op.\n\nSo anyway I'd say it's a good 7 out of Outer Wilds. Looking forward to the 1.0.",
+      "date": "2026-11-25T04:30:39.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198040002223/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "241352375",
+      "score": 5,
+      "text": "ive never been a card game gamer but slay the spire has reeled me in. the challenge. the game is challenging, thoughtful, and has so much flavor that i cant help but recommend it to others. whether youre a solo player, or maybe youll only play multiplayer with your friends, youre gonna have a great time.",
+      "date": "2026-11-24T14:38:08.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198077518604/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "242272994",
+      "score": 5,
+      "text": "A worth continuation of the first title. If you're looking for a roguelike deck builder this is THE game for the genre. Fun by yourself or with friends, can't go wrong with picking this game up.",
+      "date": "2026-11-27T22:19:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198073079990/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "241633438",
+      "score": 5,
+      "text": "It's just like the first game except 10000% more puzzle-based. How is that possible? Well, now everything revolves around status, the cards are a lot more specific, and each enemy has a flow to it. A thing. A little bit of pattern. You have to be greedy, but not too greedy. You have to take risks, but not too many risks. I frickin' love it.",
+      "date": "2026-11-25T08:43:01.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197985209709/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "241910405",
+      "score": 5,
+      "text": "Great game, even better with friends! It's more Slay the Spire but even better.",
+      "date": "2026-11-26T07:04:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198013807957/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "240933419",
+      "score": 5,
+      "text": "You can really tell that the devs listened to community feedback. They've made some subtle changes in Slay the Spire II compared to the first game that make it feel both more fun and more challenging. At the same time, they've stayed true to the well-crafted formula, so the game still feels familiar despite all the changes.\n\nThe new characters are so much fun, and all the new cards feel better balanced as well. To me, the game feels more flexible when it comes to tactics and strategies. You don't have to stick to one specific build. Instead, you can mix and match different mechanics and sometimes create a monstrous engine that's just ridiculously fun to watch in action.\n\n**TL;DR:** If you enjoy a relaxing yet challenging deck/engine builder with quirky, cool characters and a clean, pleasant visual design and UI, then Slay the Spire II sets a new standard, IMHO.\n\nGreat game and seriously addictive! It's become my personal go-to \"just one (more) run\" game. ♥",
+      "date": "2026-11-23T19:52:21.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198029508477/recommended/2868840/",
+      "helpful": 3
+    },
+    {
+      "id": "241703454",
+      "score": 5,
+      "text": "Worthy successor. If I am having this amount of fun in a 0.1 beta build, I can only imagine how much this game will deliver in its final version. Looking forward for more.",
+      "date": "2026-11-25T13:29:58.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197984505539/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "240575798",
+      "score": 5,
+      "text": "This is the most complete Early Access game you'll ever encounter. It already feels like a complete game and everything they'll add over the next months and years is like free DLC content. Starting with the recent addition of a new character to the beta-branch, who brings in completely new mechanics (and feels a bit broken atm, but they will balance it out).\n\nIn terms of gameplay, this is your classic roguelike deckbuilder. \nBut with 6 Characters (who each have 3 core mechanics to play around), 3 game modes and heaps of cards and relics, there is almost endless replayability. \nAnd there is also a great online multiplayer for up to 4 friends. \nOh, and have a mentioned the mods yet, which can add even more fun and crazy changes? \n\nAll in all, the game is awesome and rightly earned it's place as one of the best games in the genre.",
+      "date": "2026-11-19T15:13:03.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198031816553/recommended/2868840/",
+      "helpful": 4
+    },
+    {
+      "id": "241028947",
+      "score": 5,
+      "text": "I played way too many hours of Slay the spire 1. \n\nAnd this game is almost a home run like the first one was. \n\nBut. They haven't explored certain aspects that the first game did. Having curse's being a benfit with the downsides that used to have in Slay the spire 1. Like getting more max HP or benfitting the player in smaller ways. \n\nThere is some returning Relic's and returning cards from slay the spire 1. Not all of them. But some old strategy's are vialable. But there is so many new cards/relic's that opens up so much more ways to play the game. \n\nI have finished to secound tier. and the difficulty increase. isen't that much as it's just less healing. so you have to play more defensive. \n\nThere is more of a storyline with images that you unlock when you have played to a certain amount, and you unlock more relic's/cards. Its a nice bonus compared to the previous title. but it's just a image and a little bit lore. \nGreat for those wanting more story. But for most pepole. it's not something everyone will be discussing. \n\nI haven't tried co-op yet.\n\nFor a sale.\nIt's a easy buy.\nIf you played too many hours on the first game. \nWhy haven't you bought it yet?",
+      "date": "2026-11-23T23:01:28.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198024259517/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "242295757",
+      "score": 5,
+      "text": "Didn't expect a card game to have such fun co-op experience. It adds a whole new layer to ge gameplay\n\nDefinitely worth playing",
+      "date": "2026-11-28T01:43:32.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199504504835/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "242740732",
+      "score": 5,
+      "text": "Best Handheld GOTY 2026 spot for me, even in its early access state.\n\nThe (official) multiplayer mode is tons of fun, and it's more of the same impactful deckbuilder design as is predecessor.",
+      "date": "2026-11-30T11:34:35.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197967815220/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "241476222",
+      "score": 5,
+      "text": "I did not believe it possible to best Slay the Spire 1, but Mega Crit has managed to take an already seemingly perfect game and idea and turn it into an truly remarkable experience. From the music and sound design, to the characters art and animations, to the many tidbits and diverse manners of playing the game, STS2 is a genre-setting game. I look forward to future updates and what else is to come from Mega Crit studios.",
+      "date": "2026-11-24T19:26:37.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198229936744/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "242288690",
+      "score": 5,
+      "text": "『Slay the Spire』の魅力をしっかりと受け継ぎながら、新たな要素を加えて丁寧に進化させた作品。基本的なゲームプレイは前作に非常によく似ていますが、それがむしろ嬉しいところです。新キャラクターたちも、それぞれ個性的な戦略やデッキ構築の可能性をもたらしており、前作とはまた違った楽しみ方ができます。\n\nカードのアートワークやアニメーションは相変わらず素晴らしく、音楽も控えめながらゲームの雰囲気によく合っています。難易度については、前作ほど厳しく感じないこともありますが、これは自分が前作を十分にプレイした経験によるものかもしれません。もちろん、エリートやボスとの戦いでは、デッキとの相性次第で思わぬ苦戦を強いられ、あっという間に敗北することも。その悔しさも含めて、このゲームの醍醐味だと思います。\n\nまだ早期アクセス段階ということもあり、バランス調整など改善の余地はありますが、全体として非常に好印象です。革新的な続編というよりは、前作の完成度を土台にした自然な拡張と洗練といった印象。今後のアップデートでどのように進化していくのか、そして正式リリースを迎える日が今から楽しみです。",
+      "date": "2026-11-28T00:38:39.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198052340371/recommended/2868840/",
+      "helpful": 11
+    },
+    {
+      "id": "242344827",
+      "score": 5,
+      "text": "I've played over 100 hours and still feel I have so much yet to try or perfect. The learning curve is good, not too easy but not extremely demanding. The variety of possibilities inside each class and choices in each run is real. I loved the first slay the spire and have played a few deck builders and roguelites before and after and I absolutely recommend this one for both first timers and regulars at these game mechanics.",
+      "date": "2026-11-28T08:09:51.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198076315467/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "242703900",
+      "score": 5,
+      "text": "A great game that gives you every tool you need to solve every problem it presents. If you truly know what you're doing, every run will be a victory.",
+      "date": "2026-11-30T03:38:28.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198212072400/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "240484029",
+      "score": 5,
+      "text": "A game so good it got a game awards nomination without being released. Its just the first game but better, still missing some content but the devs are hard at work improving everything. Mod support is great and the community has made anything you can think of already.",
+      "date": "2026-11-18T05:30:48.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198104331641/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "240767412",
+      "score": 5,
+      "text": "Slay the Spire 2 is amazing. I honestly wasn't expecting much of a difference from the original, but with the addition of so many new cards, builds, events, enemies, bosses, and so much more, the game feels like its own stand-alone title rather than just another sequel. My friends and I have been sinking so many hours into the game with the new multiplayer mode, and I have to say that this is what I love the most about the game. Playing with your friends not only adds a lot more fun, but also a lot more strategy, chaos, and combination builds that make the multiplayer mode feel like its own game. I highly recommend Slay the Spire 2 to anyone looking to get into roguelite deck builders or for anyone who enjoyed the original.",
+      "date": "2026-11-22T08:15:59.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199744900593/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "242087034",
+      "score": 1,
+      "text": "I want to like the game but with the last few updates it's become way too difficult and unbalanced. The bosses are far too powerful, you feel like a limp noodle most of the time and with the change to modifiers no longer being allowed in standard runs it feels far too brutal and not really fun anymore. Also, if you're playing solo good luck on making any progress. It's practically imposable to play the game alone now. They need to fix so many issues with the game play overall before it feels good to play again.",
+      "date": "2026-11-27T00:52:55.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198043992603/recommended/2868840/",
+      "helpful": 8
+    },
+    {
+      "id": "241186722",
+      "score": 5,
+      "text": "game good for early access, devs got bullied for updating and experimenting. Hope the crybabies can just wait till full release and not cry about balance changes, so that devs can experiment again and not slave away for mediocrity",
+      "date": "2026-11-24T07:28:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198104969570/recommended/2868840/",
+      "helpful": 2
+    },
+    {
+      "id": "243978935",
+      "score": 1,
+      "text": "Let me be clear. I recommend this game. I am just TILTED because after playing this game for 100 hours, you tend to remember and know what \"the best deck you've ever had is.\" I just had that. How did I know? Well, for one, getting through nearly every room in 1-3 turns, essentially steamrolling everything, until F******AEONGLASS decides to show up and ruin my run. HE IS NOT BALANCED. Doormaker was much more interesting, had a cooler design, and felt more balanced. AEONGLASS might be the lamest final boss in this entire game. If I can steamroll the kaiser crabs, THEN I SHOULD BE ABLE TO STEAMROLL AEONGLASS. 20-30dmg per attack, 550 health, withers that are UNPLAYABLE AND DO 6 OR 9 DAMAGE PER HAND, oh, but you only get one every 6 cards you play! I HAVE TO DEFEND HIS STUPID *** ATTACKS. HE IS BROKEN AND PISSES ME OFF. Mind you, I was putting out 100+ damage over 2 turns, and EVERY CARD IN MY DECK WAS UPGRADED. Regardless, this game is pretty f******* great, but it is so unbelievably frustrating to have what seems like the best deck of your life, only for a BROKEN boss to rob you of the win. I understand that this game is supposed to be hard, but I cannot grasp what it wants me to do better/differently, what it's trying to tell me that I am missing. And at this point, the most minor of changes in balancing is win or lose. It eventually feels like every outcome is predetermined, and losing at the final boss after getting the whole way there is simply not fun nor rewarding.",
+      "date": "2026-12-17T06:41:06.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198086898965/recommended/2868840/",
+      "helpful": 3
+    },
+    {
+      "id": "242429784",
+      "score": 5,
+      "text": "Fantastic & improves or expands on everything from the first game. I agree with the complaints that higher ascents can become straight up unfair, but I am comfortable simply playing on lower ascents.",
+      "date": "2026-11-28T15:01:53.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198137241159/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "242967372",
+      "score": 5,
+      "text": "I love this game, an improvement to the first for sure. I am excited to continue seeing where it goes!",
+      "date": "2026-12-03T08:16:33.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198000508689/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "242243305",
+      "score": 5,
+      "text": "Single player is challenging and fun with replay ability making every run different. Co-op is honestly one of the most fun and creative ideas they could have brought to the slay the spire formula. Most of my hours played are on coop with friends and new updates are common so it never gets boring.",
+      "date": "2026-11-27T19:23:45.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198085943550/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "243039813",
+      "score": 1,
+      "text": "Great but really flawed. \nComing from Slay The Spire 1 after 100%, I find this game to be more frustrating and unfair feeling than the first. Its supposed to be difficult, no doubt, but the balancing, RNG , enemy health, enemy attacks, damage outputs and overall card pool seem crazily out of whack. Most the time when you win its because you had an insane build and still you barely won by the skin on your teeth. The game seems to punish the player rather than challenge for mistakes made. Its also pretty lame that they reused enemies from the first game then completely changed the models for no reason. I get it, there's only so much you can do, but c'mon at least remake the OG model faithfully. Its early access so I hope all this eventually gets fixed because Slay The Spire 1 is such a great card games but only time will tell. Just go play the first game till this ones at 1.0.",
+      "date": "2026-12-04T11:24:40.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198799705771/recommended/2868840/",
+      "helpful": 3
+    },
+    {
+      "id": "241574966",
+      "score": 5,
+      "text": "Slay the Spire boardgame but you don't have to clean up afterwards!\n\nVery fun so far and the devs are continuously updating to balance and add new things.\n\nSteam workshop support lets the game get even wackier 😈",
+      "date": "2026-11-25T02:38:39.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198036069705/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "241202800",
+      "score": 5,
+      "text": "Actually such a fun addictive game, also a great game to play on Steamdeck!",
+      "date": "2026-11-24T08:21:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198056580568/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "243608024",
+      "score": 5,
+      "text": "I love this game so much, its fun, its interactive, and its challenging. Its AMAZING",
+      "date": "2026-12-12T03:37:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199141398506/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "242493532",
+      "score": 5,
+      "text": "Still one of my alltime favorite games, sts1 was alreadz good and this, this is a masterpiece.\nincredible artworks, from characters to card and overall visual details.\nit something so simple yet so fun to play, id verz much saz that this is a game that is worth the few bucks, for that amout of game you get from it. it is so worth it",
+      "date": "2026-11-28T22:08:18.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199304844601/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "241869104",
+      "score": 5,
+      "text": "Played 20 or so hours when it released, another 20 or so in latter half of October. Friend who has never played got crack addicted and my hours now reflect that in late November...",
+      "date": "2026-11-26T01:43:37.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198043910002/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "241582442",
+      "score": 5,
+      "text": "As good as the first game. Plays a little smoother, looks a little cleaner, and it has COOP\nOne of the best card games available",
+      "date": "2026-11-25T03:22:43.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198060878854/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "241337380",
+      "score": 5,
+      "text": "I bought the game the moment it was released in Early Access. It was one of those rare games where I was sure it was worth buying right away. That day, we almost \"crashed Steam\" )",
+      "date": "2026-11-24T14:05:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198093301073/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "241091861",
+      "score": 5,
+      "text": "You don't need to play slay the spire 1. This game is fantastic, if you like deck builders or roguelikes this game is absolutely worth the time.",
+      "date": "2026-11-24T02:05:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198043024310/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "240984936",
+      "score": 5,
+      "text": "The real game of the year. I think I still prefer the first game balance wise and overall gameplay loop more for now but this game just keeps getting better and better, and I am excited for what comes next.",
+      "date": "2026-11-23T21:22:32.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198126924878/recommended/2868840/",
+      "helpful": 1
+    },
+    {
+      "id": "241828751",
+      "score": 5,
+      "text": "Over 100 Hours In and Still Great Fun\n\nAfter spending more than 100 hours with Slay the Spire 2, it’s clear that it delivers a very solid and enjoyable deckbuilding experience.\n\nOne of the best things about the game is how well it adapts to how you want to play. It feels just as smooth and intuitive with a mouse and keyboard at a desk as it does kicking back on the couch with a controller.\n\nWhat really keeps it engaging is the core loop itself. I definitely don't manage to put together an optimal deck every single run, but the fun is really in trying anyway, making the best of the cards you get and fighting your way through the chapters step by step.\n\nOverall, it’s a great sequel that stays entertaining well past the 100-hour mark.",
+      "date": "2026-11-25T21:24:47.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198116095778/recommended/2868840/",
+      "helpful": 1
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/2868840/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=2868840&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

@@ -1,0 +1,447 @@
+{
+  "key": "android-com.nianticlabs.pokemongo",
+  "platform": "android",
+  "id": "com.nianticlabs.pokemongo",
+  "rank": 14,
+  "title": "Pokémon GO",
+  "developer": "Scopely Explore, Inc.",
+  "genre": [
+    "Adventure"
+  ],
+  "store_url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=en&gl=us",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha52voW5L6gOvpBj6Ab_CAa_Z7rmRJ7deony0livs4LBmWbOInhTwkj69Mbsq0puv5lYWnwE-RqBuEQ3XaxSwZArJqE0kc",
+  "images": [
+    "https://play-lh.googleusercontent.com/82QE1n1WyofzB6jemaLTaUxBnKS9l0_WT0sCAbr_nkTDP6idul88H42ua_vWYS4ToLviw3md_Ij49RXtE7E9eA",
+    "https://play-lh.googleusercontent.com/PVVhm8kvyU_ezLTxB88fk1PNhFXUZlR5jMokpelts5NVXsnYXJ6x3aqpURXr_ZFpPGU1z4fO8iuwyDuWdc7V9A",
+    "https://play-lh.googleusercontent.com/F84lNbNiBpj5zuatqHCgl2fJ99EgSmFrlVIKPbPgLTzWoTJl7i-CZqK1KKm4dPdHv-T7Cq5ZHvyCimqz4n2VJQ",
+    "https://play-lh.googleusercontent.com/Suy0OYU69BsHoZEWwWxt1ScIVunSR1meCqaAu8so5f4mYyEvjq8hG2y54m4DVy3APb39dUNoKch3PdsxAuwY"
+  ],
+  "description": "Join Trainers across the globe who are discovering Pokémon as they explore the world around them. Pokémon GO is the global gaming sensation that has been downloaded over 1 billion times and named “Best Mobile Game” by the Game Developers Choice Awards and “Best App of the Year” by TechCrunch.\n_______________\n\nUncover the world of Pokémon: Explore and discover Pokémon wherever you are!\n \nCatch more Pokémon to complete your Pokédex!\n \nJourney alongside your Buddy Pokémon to help make your Pokémon stronger and earn rewards!\n\nCompete in epic Gym battles and...Team up with other Trainers to catch powerful Pokémon during Raid Battles!\n \nIt’s time to get moving—your real-life adventures await! Let’s GO!\n_______________\n\nNotes: \n- This app is free-to-play and offers in-game purchases. It is optimized for smartphones, not tablets.\n- Compatible with Android devices that have 2GB RAM or more and have Android Version 6.0–10.0+ installed.\n- Compatibility is not guaranteed for devices without GPS capabilities or devices that are connected only to Wi-Fi networks.\n- Application may not run on certain devices even if they have compatible OS versions installed.\n- It is recommended to play while connected to a network in order to obtain accurate location information.\n- Compatibility information may be changed at any time.\n- Please visit PokemonGO.com for additional compatibility information. \n- Information current as of October 20, 2020.",
+  "version": "0.441.2",
+  "updated": "2026-12-11T22:40:42.000Z",
+  "release_date": "Jul 6, 2016",
+  "rating": 3.4457004,
+  "rating_count": 15353480,
+  "price": 0,
+  "currency": "USD",
+  "installs": "500,000,000+",
+  "offers_iap": true,
+  "iap_range": "$0.99 - $99.99 per item",
+  "contains_ads": false,
+  "content_rating": "Everyone",
+  "review_method": "Google Play 英文/美国请求参数，按最新排序最多 50 条；语言、地区和服务端筛选影响样本。",
+  "reviews": [
+    {
+      "id": "1b579427-50d5-402b-b9fb-da0baddb02bc",
+      "score": 5,
+      "text": "Can't stop playing!!",
+      "date": "2026-12-17T00:12:17.913Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=1b579427-50d5-402b-b9fb-da0baddb02bc",
+      "helpful": 0
+    },
+    {
+      "id": "efff50cc-1988-4459-9707-b0236b054095",
+      "score": 2,
+      "text": "i really love this game but lately i canr even play it because it lags so hard and i dont have a cheap phone. it just dont make sense! please fix",
+      "date": "2026-12-16T23:46:35.567Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=efff50cc-1988-4459-9707-b0236b054095",
+      "helpful": 0
+    },
+    {
+      "id": "8ef35e6a-2ddd-495e-9a50-9299297aa2d5",
+      "score": 1,
+      "text": "game stopping and freezing after ad plays have to completely uninstall to get game to work",
+      "date": "2026-12-16T23:36:13.395Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=8ef35e6a-2ddd-495e-9a50-9299297aa2d5",
+      "helpful": 2
+    },
+    {
+      "id": "55a5fa38-2583-494b-a638-d1cc50f67a0b",
+      "score": 4,
+      "text": "Constantly get kicked out of my account and have to wait a day to get back in",
+      "date": "2026-12-16T23:27:35.975Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=55a5fa38-2583-494b-a638-d1cc50f67a0b",
+      "helpful": 0
+    },
+    {
+      "id": "4c7a040c-910f-472d-b478-1e0a63d461e2",
+      "score": 5,
+      "text": "It took me like an hour to make my acount but it was worth it",
+      "date": "2026-12-16T23:20:33.447Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=4c7a040c-910f-472d-b478-1e0a63d461e2",
+      "helpful": 0
+    },
+    {
+      "id": "18ebeb46-4af3-4373-8c3c-0852316ff4bd",
+      "score": 1,
+      "text": "The game is seriously lagging lately",
+      "date": "2026-12-16T22:40:11.318Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=18ebeb46-4af3-4373-8c3c-0852316ff4bd",
+      "helpful": 0
+    },
+    {
+      "id": "5eb13259-30c9-4b24-8870-4593ab072107",
+      "score": 5,
+      "text": "This is what i game i like when playing pokemon games its like OMG its insanely beautiful",
+      "date": "2026-12-16T22:19:52.961Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=5eb13259-30c9-4b24-8870-4593ab072107",
+      "helpful": 0
+    },
+    {
+      "id": "4c0865a2-f448-4fa4-810e-2d8d594f7cbf",
+      "score": 5,
+      "text": "absolute love",
+      "date": "2026-12-16T21:57:50.285Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=4c0865a2-f448-4fa4-810e-2d8d594f7cbf",
+      "helpful": 0
+    },
+    {
+      "id": "2c43dd97-c11d-4cfc-9e02-a93bde8aa580",
+      "score": 5,
+      "text": "Been playing since 2016.",
+      "date": "2026-12-16T21:48:41.164Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=2c43dd97-c11d-4cfc-9e02-a93bde8aa580",
+      "helpful": 0
+    },
+    {
+      "id": "8d12ed01-3627-41f0-91fb-0e76cd0e0fd0",
+      "score": 1,
+      "text": "Too many permissions regarding health that can't be turned off. Can't play without updating, which I won't do because of the new permissions. Thanks for years of fun, but now it's over! Regards from a level 40+ player.",
+      "date": "2026-12-16T21:21:00.766Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=8d12ed01-3627-41f0-91fb-0e76cd0e0fd0",
+      "helpful": 1
+    },
+    {
+      "id": "4dcc8cca-1d3f-4b85-9a76-6ec8dcaa98f4",
+      "score": 5,
+      "text": "El juego es Bueno al principio pero no ai nada no ai pokemon no ai pokeparadas en ningún lado en pr",
+      "date": "2026-12-16T21:12:36.274Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=4dcc8cca-1d3f-4b85-9a76-6ec8dcaa98f4",
+      "helpful": 0
+    },
+    {
+      "id": "2789ddfb-1d78-47fe-9f23-506e8ae22978",
+      "score": 5,
+      "text": "I always go to the park for a walk, with my phone of course.",
+      "date": "2026-12-16T21:01:03.546Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=2789ddfb-1d78-47fe-9f23-506e8ae22978",
+      "helpful": 0
+    },
+    {
+      "id": "b584d191-0660-4d7a-8837-cc90bbd3793b",
+      "score": 1,
+      "text": "You come out with update far too often just to fix minor bugs even i didn't notice much different than previous edition.It 100mb update every 2-3 week.If you want put a update please make it meaningful otherwise it feel like you guys try to install something other than update",
+      "date": "2026-12-16T20:55:19.519Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=b584d191-0660-4d7a-8837-cc90bbd3793b",
+      "helpful": 0
+    },
+    {
+      "id": "de60b529-5c6f-426a-9af7-0bb307c63f9d",
+      "score": 5,
+      "text": "spent many hours,love it",
+      "date": "2026-12-16T20:33:20.915Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=de60b529-5c6f-426a-9af7-0bb307c63f9d",
+      "helpful": 0
+    },
+    {
+      "id": "d6e39962-83d0-4749-9f24-69cd34303613",
+      "score": 3,
+      "text": "soooo many updates. it's like every other day with this game, taking up more and more of my storage. the game is fun it's just annoying when I can't even open the app because there is yet another mandatory update.",
+      "date": "2026-12-16T20:31:57.655Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=d6e39962-83d0-4749-9f24-69cd34303613",
+      "helpful": 0
+    },
+    {
+      "id": "edc22217-8445-4428-9464-94bbc819e0ca",
+      "score": 1,
+      "text": "Greed... I uninstalled. Will never play again. over 500 ultra balls disappeared from my account and they don't care. Spent too much on this game for a simple request to be ignored. even if it was accidentally deleted... and I didn't. Used us as guinea pigs to walk around to develop their programs and took our money. it was a good run, I'm done",
+      "date": "2026-12-16T20:27:18.955Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=edc22217-8445-4428-9464-94bbc819e0ca",
+      "helpful": 12
+    },
+    {
+      "id": "e0844517-49ce-4b36-a32e-eff7a43d747d",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-16T20:13:39.436Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=e0844517-49ce-4b36-a32e-eff7a43d747d",
+      "helpful": 0
+    },
+    {
+      "id": "2422fd7e-ea5a-4149-b42f-3544e24c502c",
+      "score": 1,
+      "text": "bad",
+      "date": "2026-12-16T20:11:11.726Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=2422fd7e-ea5a-4149-b42f-3544e24c502c",
+      "helpful": 0
+    },
+    {
+      "id": "9e7208b0-89d9-497f-8e19-e57ba9eefd34",
+      "score": 3,
+      "text": "Gyms need an overhaul, what is the point besides 50 coins per day? and get blocked by raids. Raid passes should be universal and shouldn't be needed for dynamax battles. why isn't dynamax in pvp? Achievements for badges should reward you with coins, theres no excitement behind achievement badges. I expected more cosmetics. no gacha system but one major pay wall is item/poke storage. which is a slow grind if your f2p and doing gyms daily for 50 coins... still no skip button for evolving pokemon..",
+      "date": "2026-12-16T20:03:53.237Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=9e7208b0-89d9-497f-8e19-e57ba9eefd34",
+      "helpful": 0
+    },
+    {
+      "id": "dfcaaae0-087f-47f0-a812-17a3a0ae71d4",
+      "score": 5,
+      "text": "fun games, gets us out the house, has a bunch of recognizable mons and just overall a great game with great updates",
+      "date": "2026-12-16T19:40:06.285Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=dfcaaae0-087f-47f0-a812-17a3a0ae71d4",
+      "helpful": 0
+    },
+    {
+      "id": "c7f24b5b-2bcc-48c1-a133-524f3d93c313",
+      "score": 1,
+      "text": "PLAYER BEWARE This is a fun game that is being mishandled by the wrong company. Terrible customer service with buggy patches destroying the game. The constant unannounced forced updates break their own auto catcher. Super Mega raids suck. There are too many events and different ways to do the dame thing over and over. Complete waste of your life!",
+      "date": "2026-12-16T19:15:44.610Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=c7f24b5b-2bcc-48c1-a133-524f3d93c313",
+      "helpful": 24
+    },
+    {
+      "id": "5edfc25e-104d-4abc-9da4-20ff8e2de356",
+      "score": 1,
+      "text": "Since Scopley took over its nolonger fun. I downloaded all assets, and it still blackscreens,This truly must be a C.I.A. data ap.",
+      "date": "2026-12-16T18:05:47.186Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=5edfc25e-104d-4abc-9da4-20ff8e2de356",
+      "helpful": 0
+    },
+    {
+      "id": "7d24d6c7-3927-43fc-978a-c15e8fe66d83",
+      "score": 3,
+      "text": "The new update does not leave to Pokémon on the screen long enough to catch them. screen can be full click on one to catch go back to screen and poof nothing its stupid.",
+      "date": "2026-12-16T18:05:01.796Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=7d24d6c7-3927-43fc-978a-c15e8fe66d83",
+      "helpful": 0
+    },
+    {
+      "id": "c4b495d8-9936-426e-a0a6-6526fe9aa601",
+      "score": 5,
+      "text": "I'am only giving three star because the greninja is not in the game many pokemon go users want greninja.",
+      "date": "2026-12-16T17:01:27.320Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=c4b495d8-9936-426e-a0a6-6526fe9aa601",
+      "helpful": 0
+    },
+    {
+      "id": "8d9139a1-f7bf-4b0c-baac-d847ae287765",
+      "score": 1,
+      "text": "Buggy game",
+      "date": "2026-12-16T16:38:25.342Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=8d9139a1-f7bf-4b0c-baac-d847ae287765",
+      "helpful": 0
+    },
+    {
+      "id": "8ef09091-590c-4c80-a2e5-9981d43446a4",
+      "score": 1,
+      "text": "EA. rip.",
+      "date": "2026-12-16T15:47:55.938Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=8ef09091-590c-4c80-a2e5-9981d43446a4",
+      "helpful": 0
+    },
+    {
+      "id": "0d74201e-48ad-4c45-9739-333cc7446e26",
+      "score": 1,
+      "text": "I would have gotten to the forever friendahip level with one person tomorrow. Because of the event I would have gotten 225.000 xp, 450.000 xp with the lucky egg and a remote trade. But because of a bug it just dropped the number of hearts. We need 61 more hearts. It's going to take another 2 months for the extra xp and the event will be over by then so i will get a maximum of 300.000 xp with a lucky egg. Thanks for the scam.",
+      "date": "2026-12-16T14:32:24.642Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=0d74201e-48ad-4c45-9739-333cc7446e26",
+      "helpful": 0
+    },
+    {
+      "id": "796db5ea-aaa0-4209-b97b-c1d87b9c9342",
+      "score": 1,
+      "text": "...glitchy",
+      "date": "2026-12-16T13:58:02.396Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=796db5ea-aaa0-4209-b97b-c1d87b9c9342",
+      "helpful": 0
+    },
+    {
+      "id": "118fd78b-0f8d-42f9-97b8-81dabce3f250",
+      "score": 5,
+      "text": "Very interesting",
+      "date": "2026-12-16T13:52:16.347Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=118fd78b-0f8d-42f9-97b8-81dabce3f250",
+      "helpful": 0
+    },
+    {
+      "id": "8ab5175a-1467-489c-baf5-e3a818d34dd5",
+      "score": 5,
+      "text": "So much fun",
+      "date": "2026-12-16T13:09:04.670Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=8ab5175a-1467-489c-baf5-e3a818d34dd5",
+      "helpful": 0
+    },
+    {
+      "id": "7e36465b-0f66-4794-bc1c-5f476c4ef116",
+      "score": 1,
+      "text": "stupid game ever.. galarian bird very hard to spawn on insence.. but when found one.. hard to catch .. don't waste your time to playing this game",
+      "date": "2026-12-16T12:58:16.400Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=7e36465b-0f66-4794-bc1c-5f476c4ef116",
+      "helpful": 1
+    },
+    {
+      "id": "aeedc603-f2d6-4f60-a6c6-60e25fc3d81a",
+      "score": 1,
+      "text": "Lag, better offload from phone",
+      "date": "2026-12-16T12:56:18.985Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=aeedc603-f2d6-4f60-a6c6-60e25fc3d81a",
+      "helpful": 0
+    },
+    {
+      "id": "cf66a75d-4969-4915-a8c3-04d205986e04",
+      "score": 5,
+      "text": "like dreams game",
+      "date": "2026-12-16T12:21:03.515Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=cf66a75d-4969-4915-a8c3-04d205986e04",
+      "helpful": 0
+    },
+    {
+      "id": "0f8a04e3-6513-4e06-902c-c8167e2aaba4",
+      "score": 4,
+      "text": "the games lages to often and routes don't work properly.other than that it is good.",
+      "date": "2026-12-16T12:09:38.281Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=0f8a04e3-6513-4e06-902c-c8167e2aaba4",
+      "helpful": 0
+    },
+    {
+      "id": "dc196996-b278-4b1c-8f2b-a757bb390aad",
+      "score": 1,
+      "text": "Please remove Gmail login and add guest ID login because with guest ID login there will be no sunset. Please.",
+      "date": "2026-12-16T11:19:45.742Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=dc196996-b278-4b1c-8f2b-a757bb390aad",
+      "helpful": 0
+    },
+    {
+      "id": "5ded50e8-4c28-4def-9602-fb8b308f6065",
+      "score": 1,
+      "text": "Fix the lag when the starfall event happens please. I've had so many legendaries ran away because you CAN'T throw pokeballs properly because of the lag. Please fix it because its so frustrating",
+      "date": "2026-12-16T11:17:22.800Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=5ded50e8-4c28-4def-9602-fb8b308f6065",
+      "helpful": 1
+    },
+    {
+      "id": "5544eec0-f7ce-4169-8d45-b20dbc5f3e44",
+      "score": 3,
+      "text": "max battle is not working keeps freezing when i enter",
+      "date": "2026-12-16T11:05:43.575Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=5544eec0-f7ce-4169-8d45-b20dbc5f3e44",
+      "helpful": 0
+    },
+    {
+      "id": "a8f6622f-1a2a-4417-bdf4-1b68853f3342",
+      "score": 4,
+      "text": "I love the game. However, I don't know how hard it would be to add send all gifts and clam all gifts as I find the gift system tedious but overrule a wonderful game.",
+      "date": "2026-12-16T10:56:52.652Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=a8f6622f-1a2a-4417-bdf4-1b68853f3342",
+      "helpful": 1
+    },
+    {
+      "id": "f568a084-93e4-4034-ab89-9c82306b4460",
+      "score": 1,
+      "text": "Adventure Sync was working perfectly fine until the latest update. It's now requiring permission for all things related to health, which is fine if everyone's phone has a permission group that includes multiple things health-related. Mine only has one permission named physical activity, and because it doesn't match what PoGo is looking for, it's now not working as it has been. please revert to whatever was working.",
+      "date": "2026-12-16T10:47:41.857Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=f568a084-93e4-4034-ab89-9c82306b4460",
+      "helpful": 2
+    },
+    {
+      "id": "d39f22cf-7e9e-475e-a61e-36693cf6289c",
+      "score": 5,
+      "text": "more battle universe factory gather alone earned children earnings easy 4000",
+      "date": "2026-12-16T10:33:44.610Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=d39f22cf-7e9e-475e-a61e-36693cf6289c",
+      "helpful": 0
+    },
+    {
+      "id": "0f37b463-029d-4082-9dd0-d66b00efe9ee",
+      "score": 1,
+      "text": "Lag makes the game unplayable",
+      "date": "2026-12-16T10:14:18.582Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=0f37b463-029d-4082-9dd0-d66b00efe9ee",
+      "helpful": 0
+    },
+    {
+      "id": "a0d1003f-4012-4f31-959f-10f5405cdb32",
+      "score": 5,
+      "text": "this game has been phenomenal I love it if you like Pokemon then you should get this game if you like going out or going on walks",
+      "date": "2026-12-16T09:53:30.186Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=a0d1003f-4012-4f31-959f-10f5405cdb32",
+      "helpful": 1
+    },
+    {
+      "id": "abd35410-4d3e-4d4d-b560-4e7baa51e50e",
+      "score": 1,
+      "text": "ever since the meteor shower event was added to th game, have been unplayable for the whole period of that event. Just as other user comment, we need an option to turn off the background. Too lag to catch ,create raid room and raid fight. Been doing nothing for days when evening.",
+      "date": "2026-12-16T09:36:47.775Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=abd35410-4d3e-4d4d-b560-4e7baa51e50e",
+      "helpful": 1
+    },
+    {
+      "id": "7222e511-0c0c-4442-a39c-fc7f9433cd2e",
+      "score": 1,
+      "text": "Don't purchase coins in shop or Pokémon webstore, Is a Scam!!!! Especially if you are using to buy Remote raids, 2/3 of the Pokémon using remote raids that purchase will not get caught 😕😔 Money Scammers",
+      "date": "2026-12-16T09:36:46.508Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=7222e511-0c0c-4442-a39c-fc7f9433cd2e",
+      "helpful": 0
+    },
+    {
+      "id": "ed124892-efdb-4ce5-aca9-f1515940f14b",
+      "score": 5,
+      "text": "I don't really know how to build a team and I just use my fav pokemon! it's a great app because I walk a lot!",
+      "date": "2026-12-16T09:32:05.692Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=ed124892-efdb-4ce5-aca9-f1515940f14b",
+      "helpful": 0
+    },
+    {
+      "id": "d53a3047-6717-427a-8d09-e793893b7333",
+      "score": 1,
+      "text": "when battle begin this game auto maticly cut and we loss the battle a",
+      "date": "2026-12-16T08:46:29.511Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=d53a3047-6717-427a-8d09-e793893b7333",
+      "helpful": 0
+    },
+    {
+      "id": "ceb795f3-4f60-4a61-821a-110fc5dc4beb",
+      "score": 2,
+      "text": "won a raid, lags suddenly, no catch prompt available. well played",
+      "date": "2026-12-16T04:54:03.770Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=ceb795f3-4f60-4a61-821a-110fc5dc4beb",
+      "helpful": 1
+    },
+    {
+      "id": "abba9a4a-1380-47a0-a4fc-989e7c95ea6a",
+      "score": 1,
+      "text": "Scopely you gotta fix the shadow pokemon attacking animation. It consistently happens and makes it extremely difficult to catch the pokemon when they're hard enough to catch. Seriously stop sitting on your hands and actually make the game better it's not rocket science even a 3 year old could fix the game better than you could ever do in a lifetime",
+      "date": "2026-12-16T02:33:04.531Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=abba9a4a-1380-47a0-a4fc-989e7c95ea6a",
+      "helpful": 6
+    },
+    {
+      "id": "110ccc2b-1454-4a32-94c4-ae838e81b4eb",
+      "score": 1,
+      "text": "glitchy. messes up more than it works",
+      "date": "2026-12-16T02:10:36.473Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=110ccc2b-1454-4a32-94c4-ae838e81b4eb",
+      "helpful": 1
+    },
+    {
+      "id": "c5d5e023-ccfa-41a8-8e0c-fd89dce20bc4",
+      "score": 1,
+      "text": "fix the game's infernal gps system. it's impossible to complete routes when it keeps bouncing everywhere and insist you moved off the route. and you force people to complete 7 days in a row to level up. shame on you scopely",
+      "date": "2026-12-16T01:01:39.636Z",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&reviewId=c5d5e023-ccfa-41a8-8e0c-fd89dce20bc4",
+      "helpful": 2
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "AppBrain 美国游戏畅销榜（第三方）",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_grossing/game/us"
+    },
+    {
+      "label": "Google Play 官方商店与评论",
+      "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=en&gl=us"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

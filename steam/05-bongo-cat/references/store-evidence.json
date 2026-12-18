@@ -1,0 +1,68 @@
+{
+  "key": "steam-3419430",
+  "platform": "steam",
+  "id": "3419430",
+  "rank": 5,
+  "raw_rank": 5,
+  "title": "Bongo Cat",
+  "developer": "Irox Games",
+  "genre": [
+    "Casual",
+    "Indie",
+    "Massively Multiplayer",
+    "Simulation",
+    "Free To Play"
+  ],
+  "store_url": "https://store.steampowered.com/app/3419430/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/086adf69c18cb8094ad0a7e5ddf0e88548d04aa2/header_alt_assets_2.jpg?t=1796896761",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/7b3bfd0137fad5c361b2d8d786208684ee202ee6/ss_7b3bfd0137fad5c361b2d8d786208684ee202ee6.1920x1080.jpg?t=1796896761",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/411adf303275850e82194a52dce29eb2716ab14d/ss_411adf303275850e82194a52dce29eb2716ab14d.1920x1080.jpg?t=1796896761",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/d86783952fbe9bd29c9c1dfe5b6f44d858aa5cfb/ss_d86783952fbe9bd29c9c1dfe5b6f44d858aa5cfb.1920x1080.jpg?t=1796896761",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/df803dc84cff2a7e8321a152818ad406dfc66b0f/ss_df803dc84cff2a7e8321a152818ad406dfc66b0f.1920x1080.jpg?t=1796896761"
+  ],
+  "description": "Bongo cat needs your help. Bongo cat needz more hatz!!! Every time you press a key, Bongo cat will punch your taskbar. Type, click, play, work to collect more points. Which hats will you find?Item drop pool chances*:Common - 90%Uncommon - 9.5%Rare - 0.49%Epic - 0.01%Legendary - 1 in 500000*Subject to changeFeatures:Your own bongo catMany customization optionsA friend while working hardBased on the artwork and meme of @StrayRogue and @DitzyFlama",
+  "short_description": "Bongo cat needs your help. Bongo cat needz more hatz!!! Every time you press a key, Bongo cat will punch your taskbar. Type, click, play, work to collect more points. Which hats will you find?",
+  "updated": null,
+  "release_date": "Mar 5, 2025",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 180967,
+  "peak_players": 211267,
+  "rating_summary": {
+    "num_reviews": 1,
+    "review_score": 0,
+    "review_score_desc": "2 user reviews",
+    "total_positive": 2,
+    "total_negative": 0,
+    "total_reviews": 2
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "236560639",
+      "score": 5,
+      "text": "i like clicking on my friends :-)",
+      "date": "2026-09-30T17:19:54.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198329755658/recommended/3419430/",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/3419430/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=3419430&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

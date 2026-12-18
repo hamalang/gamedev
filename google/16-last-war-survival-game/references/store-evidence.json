@@ -1,0 +1,447 @@
+{
+  "key": "android-com.fun.lastwar.gp",
+  "platform": "android",
+  "id": "com.fun.lastwar.gp",
+  "rank": 16,
+  "title": "Last War:Survival Game",
+  "developer": "FUNFLY PTE. LTD.",
+  "genre": [
+    "Strategy"
+  ],
+  "store_url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&hl=en&gl=us",
+  "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc",
+  "images": [
+    "https://play-lh.googleusercontent.com/Kjwp9hWkudgaN0HSlaWeAJbv-y57IaGYBccJe5yqt_NYbGCql_fnfv_CRE_8dBz3dAI_yZRu7XL4bWq2iHqWFQs",
+    "https://play-lh.googleusercontent.com/bQadELmUY6J-hRQGbEPy1ysXhQYD3B2P3j8aR08Y2VpOpo_Pe7DfL8a0Q2TzFGGWUvKmdduE2iXjHu2CBrB3",
+    "https://play-lh.googleusercontent.com/a0KQs4Hsw9626XFGvocnQm02c1fcUDne9Yc_kq3T9Ryto4dsx_t0MOCGW5Qkfnyo4fSwj0n8v5vGGfkJQxFJNw",
+    "https://play-lh.googleusercontent.com/HspjuetdsEjLdAI_-5Zi4-HMYUzMfAqNkSc8arFRWHpCW1XAROF5LXBifmo0TDeJ6BOpSOW9a012fzJiHE73nIA"
+  ],
+  "description": "[Last War:Survival Game] is free-to-play, however, some game items can also be purchased for real money (including random items).\nA global zombie infestation has converted many into zombies. As a survivor, your primary goal is to retain your humanity and survive.\n\n- Think Fast, Move Faster!\nBegin your journey with an intense survival challenge. Dodge and combat waves of zombies. It's not just about survival; it's about quick reflexes and strategic thinking, as each lane presents unique obstacles and zombies!\n\n- Create Your Zombie-Free Shelter\nCustomize your base and expand your army - you are the light in this shelter, leading people towards a glimmer of hope. In this strategic game, your choices in building and developing your base will shape the future of your survivors in a world overrun by zombies.\n\n- Assemble Your Dream Team\nAssemble your ultimate team by recruiting heroes. With a choice of three military branches, each hero comes with their own unique skills. Combine different heroes to easily achieve victory against the zombies.\n\n- Unite for the Greater Good\nIn the challenging world of zombies, survival is a team effort. Partner with players from all over the globe to battle the zombies. Stay alert – alliances are complex, and not every survivor you encounter is friendly.\n\nHow long can you last in this apocalypse? Join Last War: Survival Game and embark on a thrilling journey of survival and strategy!",
+  "version": "VARY",
+  "updated": "2026-12-15T13:11:00.000Z",
+  "release_date": "Jun 8, 2023",
+  "rating": 4.6236043,
+  "rating_count": 2056157,
+  "price": 0,
+  "currency": "USD",
+  "installs": "100,000,000+",
+  "offers_iap": true,
+  "iap_range": "$0.99 - $99.99 per item",
+  "contains_ads": false,
+  "content_rating": "Teen",
+  "review_method": "Google Play 英文/美国请求参数，按最新排序最多 50 条；语言、地区和服务端筛选影响样本。",
+  "reviews": [
+    {
+      "id": "afbb41ab-0f80-4086-baee-86cd369bfd81",
+      "score": 5,
+      "text": "best game ever 😎",
+      "date": "2026-12-16T18:25:31.536Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=afbb41ab-0f80-4086-baee-86cd369bfd81",
+      "helpful": 0
+    },
+    {
+      "id": "7fd19d21-b734-4149-9e2c-8778920710d8",
+      "score": 1,
+      "text": "gu ha yh",
+      "date": "2026-12-16T17:21:59.203Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=7fd19d21-b734-4149-9e2c-8778920710d8",
+      "helpful": 0
+    },
+    {
+      "id": "07f9d4c8-8a69-43b6-a946-e4c5740fc3a7",
+      "score": 5,
+      "text": "good game",
+      "date": "2026-12-16T14:56:13.638Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=07f9d4c8-8a69-43b6-a946-e4c5740fc3a7",
+      "helpful": 0
+    },
+    {
+      "id": "5773f205-172f-4f49-88b2-72feaa2dd231",
+      "score": 5,
+      "text": "amazing game",
+      "date": "2026-12-16T12:20:06.905Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=5773f205-172f-4f49-88b2-72feaa2dd231",
+      "helpful": 0
+    },
+    {
+      "id": "a483fff0-f9f7-4117-a33c-a6f4695264ec",
+      "score": 5,
+      "text": "best game",
+      "date": "2026-12-16T07:45:26.400Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=a483fff0-f9f7-4117-a33c-a6f4695264ec",
+      "helpful": 0
+    },
+    {
+      "id": "cd6fc18b-9ae9-4fe0-a2d8-110de5cb930b",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-16T02:30:52.580Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=cd6fc18b-9ae9-4fe0-a2d8-110de5cb930b",
+      "helpful": 0
+    },
+    {
+      "id": "1ae576e8-9df2-49a5-aea8-ac7341cd5e1f",
+      "score": 5,
+      "text": "so far so good",
+      "date": "2026-12-16T00:48:11.912Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=1ae576e8-9df2-49a5-aea8-ac7341cd5e1f",
+      "helpful": 0
+    },
+    {
+      "id": "ec4b495b-915e-4a71-9180-887cc44bee18",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-15T21:08:10.460Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=ec4b495b-915e-4a71-9180-887cc44bee18",
+      "helpful": 0
+    },
+    {
+      "id": "5618889a-5bf5-4eff-ace8-0f0cff9d6470",
+      "score": 5,
+      "text": "Great",
+      "date": "2026-12-15T17:16:25.510Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=5618889a-5bf5-4eff-ace8-0f0cff9d6470",
+      "helpful": 0
+    },
+    {
+      "id": "13cffb05-0808-4e4d-8180-865a8b5f8aba",
+      "score": 5,
+      "text": "hijahsh",
+      "date": "2026-12-15T15:41:12.885Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=13cffb05-0808-4e4d-8180-865a8b5f8aba",
+      "helpful": 0
+    },
+    {
+      "id": "1dba788b-8b9e-4f1b-8cba-54279b2486ed",
+      "score": 5,
+      "text": "Teacher",
+      "date": "2026-12-15T14:09:40.634Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=1dba788b-8b9e-4f1b-8cba-54279b2486ed",
+      "helpful": 0
+    },
+    {
+      "id": "98e26256-2c4c-4015-8844-9c0b54eb6bb5",
+      "score": 1,
+      "text": "It could be an ok game but being attacked 8 or 9 times in a row, day after day by upper levels and the same ones over and over make trying to play pointless. you can never level up and just spend all your time trying to recover and heal. don't waste your time or attention on this app .",
+      "date": "2026-12-15T09:14:01.950Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=98e26256-2c4c-4015-8844-9c0b54eb6bb5",
+      "helpful": 0
+    },
+    {
+      "id": "8e7babd2-b000-4ad8-90b9-6cf51ed47e7f",
+      "score": 2,
+      "text": "Nearly 1 gigabyte update upon reopening the game just to play?? Lame and insane. Starts you over too.",
+      "date": "2026-12-15T03:59:08.844Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=8e7babd2-b000-4ad8-90b9-6cf51ed47e7f",
+      "helpful": 0
+    },
+    {
+      "id": "f1e16dd2-bc96-41cc-8cde-1f299161bbf2",
+      "score": 1,
+      "text": "If you get screwed on a purchase, i.e. you don't get the items you paid for, good luck with customer service. I know for a fact I didn't receive the items I paid for using their lame brick payment option...TWICE! Yet they try to tell me it's my mistake and all my transactions were completed, as if I'm a moron that can actually see I didn't receive the items. A smart developer would just refund the items to keep the customer happy. Not these greedy clowns. Uninstalled!",
+      "date": "2026-12-15T01:29:12.210Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=f1e16dd2-bc96-41cc-8cde-1f299161bbf2",
+      "helpful": 12
+    },
+    {
+      "id": "a4e35ec3-6dbf-43f6-98c9-8fae4bcdb610",
+      "score": 1,
+      "text": "i don't like",
+      "date": "2026-12-14T21:39:35.832Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=a4e35ec3-6dbf-43f6-98c9-8fae4bcdb610",
+      "helpful": 0
+    },
+    {
+      "id": "2f985218-e251-4f41-a5fc-ee2ab0ebe566",
+      "score": 1,
+      "text": "اللعبة جميلة لكن يحدث فيها اخطاء وحين يتم التواصل مع خدمة العملاء يتأخرون بلرد ولا يحلون المشكلة ولا يتم تعويضك",
+      "date": "2026-12-14T09:15:32.287Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=2f985218-e251-4f41-a5fc-ee2ab0ebe566",
+      "helpful": 1
+    },
+    {
+      "id": "79170538-a262-49a0-acff-35bf9624c961",
+      "score": 2,
+      "text": "only care if u spend money. also they say they dont like sexual talk or bullying i share pics or jokes get reported but my r4s and r5 say they are naked and want people to join them and how they want sex and its fine this game is a joke. and only caters to those who spend. they allow people to fat shame u and treat u poorly as long as they spend money they can do no wrong.",
+      "date": "2026-12-14T05:29:33.387Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=79170538-a262-49a0-acff-35bf9624c961",
+      "helpful": 0
+    },
+    {
+      "id": "9a09ca61-74da-495c-8156-79e864f7f8aa",
+      "score": 5,
+      "text": "شكرا لكم على سرعة استجابتكم في حل المشكله",
+      "date": "2026-12-14T04:09:55.336Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=9a09ca61-74da-495c-8156-79e864f7f8aa",
+      "helpful": 0
+    },
+    {
+      "id": "f722e775-27b1-4b61-a643-1a8bc71d1c6c",
+      "score": 5,
+      "text": "This game is a ton of fun for every player type! Ive been playing the game for about a year now and it always feels like there's something fresh to do in the game!",
+      "date": "2026-12-14T03:20:05.589Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=f722e775-27b1-4b61-a643-1a8bc71d1c6c",
+      "helpful": 0
+    },
+    {
+      "id": "aede4d35-a14f-4d82-9266-c8a0adc9df04",
+      "score": 5,
+      "text": "If you are highly detailed/organized and do all the minimums for the daily tasks and events you can actually beat out people who spend $1000 to 5000 dollars in 1yr. The thing is most people don't do them which can even the playing field to catch up to those addicted to gaining power. It's true you won't beat out people who spent over $10,000-25k but if you focus on your first squad then you can beat out their subsequent squads. Join the top Alliance to get more daily rewards due to participation",
+      "date": "2026-12-13T23:32:46.568Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=aede4d35-a14f-4d82-9266-c8a0adc9df04",
+      "helpful": 0
+    },
+    {
+      "id": "49891f21-790a-4f90-afef-595f578df38f",
+      "score": 1,
+      "text": "Time Waste",
+      "date": "2026-12-13T19:13:43.900Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=49891f21-790a-4f90-afef-595f578df38f",
+      "helpful": 0
+    },
+    {
+      "id": "593e082f-b9bc-4ec9-999e-5b320ef5dba6",
+      "score": 5,
+      "text": "pretty good game. better than any other game I've played. why is everything so expensive though? give us more free stuff!!! ♥︎",
+      "date": "2026-12-13T18:06:41.414Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=593e082f-b9bc-4ec9-999e-5b320ef5dba6",
+      "helpful": 0
+    },
+    {
+      "id": "ee9097c7-1559-46a6-8bbd-2f68b2780878",
+      "score": 5,
+      "text": "amazing 😍 game 🎯",
+      "date": "2026-12-13T16:22:12.346Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=ee9097c7-1559-46a6-8bbd-2f68b2780878",
+      "helpful": 0
+    },
+    {
+      "id": "439fdba0-f71e-4680-8fd8-d72562ffed9a",
+      "score": 5,
+      "text": "more ad watse app for gamers and human",
+      "date": "2026-12-13T10:30:26.535Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=439fdba0-f71e-4680-8fd8-d72562ffed9a",
+      "helpful": 0
+    },
+    {
+      "id": "bcf74569-c21c-4b64-a287-ab58cc92074f",
+      "score": 5,
+      "text": "acchi hai",
+      "date": "2026-12-13T10:29:52.511Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=bcf74569-c21c-4b64-a287-ab58cc92074f",
+      "helpful": 0
+    },
+    {
+      "id": "e9d4c8bc-a594-417e-b4ee-8996e54506d8",
+      "score": 5,
+      "text": "Strategy games usually get boring over time because building upgrades take days, and getting extra builders often requires real money. But here, the longer you play, the more Gold Bricks you can earn for free and use to buy in-game items like builders and weekly passes. This makes free-to-play players feel less left behind by those who spend money. Hope SSR heroes upgraded to UR also get exclusive weaponsshards and overload upgrade items",
+      "date": "2026-12-13T09:51:08.768Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=e9d4c8bc-a594-417e-b4ee-8996e54506d8",
+      "helpful": 8
+    },
+    {
+      "id": "d47601c6-3a44-42a9-8745-7f4ba57dea40",
+      "score": 1,
+      "text": "very bad experience they give priority only to players who paid so much not as they're sharing in ads , to much saricm and stress not secured for age which they marked , problem creator not fair no safe",
+      "date": "2026-12-13T08:24:01.780Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=d47601c6-3a44-42a9-8745-7f4ba57dea40",
+      "helpful": 0
+    },
+    {
+      "id": "25e2f5eb-479b-4f51-a505-9c9e161cb91e",
+      "score": 5,
+      "text": "nice game",
+      "date": "2026-12-13T06:41:29.310Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=25e2f5eb-479b-4f51-a505-9c9e161cb91e",
+      "helpful": 1
+    },
+    {
+      "id": "f6cd5e69-4a0a-4191-bcc2-3350d2f8aa30",
+      "score": 1,
+      "text": "terrible",
+      "date": "2026-12-13T03:27:12.459Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=f6cd5e69-4a0a-4191-bcc2-3350d2f8aa30",
+      "helpful": 0
+    },
+    {
+      "id": "64a171b6-86ef-4a59-8d8b-70a708b5aec6",
+      "score": 4,
+      "text": "good",
+      "date": "2026-12-12T17:15:01.189Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=64a171b6-86ef-4a59-8d8b-70a708b5aec6",
+      "helpful": 0
+    },
+    {
+      "id": "c37b34e7-940c-4254-a01e-a834091b051f",
+      "score": 5,
+      "text": "nice for children's ....",
+      "date": "2026-12-12T13:46:04.742Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=c37b34e7-940c-4254-a01e-a834091b051f",
+      "helpful": 1
+    },
+    {
+      "id": "c884a1dd-2a8a-4108-a1b8-ed4f9c556a6a",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-12T10:32:53.743Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=c884a1dd-2a8a-4108-a1b8-ed4f9c556a6a",
+      "helpful": 0
+    },
+    {
+      "id": "8cc302a5-88b7-464f-9afa-c4a5434490f6",
+      "score": 5,
+      "text": "we need more crystal gift when you give us free gold brick",
+      "date": "2026-12-12T08:33:22.401Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=8cc302a5-88b7-464f-9afa-c4a5434490f6",
+      "helpful": 0
+    },
+    {
+      "id": "285b7b1f-04b1-458e-bbe5-9beb90c92019",
+      "score": 1,
+      "text": "Bekar",
+      "date": "2026-12-12T03:24:25.293Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=285b7b1f-04b1-458e-bbe5-9beb90c92019",
+      "helpful": 0
+    },
+    {
+      "id": "41da3359-351d-45d3-bf90-28cd5b7c7018",
+      "score": 5,
+      "text": "log in problem, errors, login issue, bad conection, network issue,",
+      "date": "2026-12-11T21:54:18.659Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=41da3359-351d-45d3-bf90-28cd5b7c7018",
+      "helpful": 0
+    },
+    {
+      "id": "b46e9773-2b7c-413d-8b92-55c6aec585f3",
+      "score": 5,
+      "text": "👍👍👍👍",
+      "date": "2026-12-11T21:29:55.942Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=b46e9773-2b7c-413d-8b92-55c6aec585f3",
+      "helpful": 0
+    },
+    {
+      "id": "f3e736ab-43b7-4214-baf2-5a1b2643ae2c",
+      "score": 5,
+      "text": "Very addictive war game. Rather complicated. Obviously it's not game if you really want to play for free! I'd recommend it, if you have plenty of spare time!!",
+      "date": "2026-12-11T17:01:32.430Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=f3e736ab-43b7-4214-baf2-5a1b2643ae2c",
+      "helpful": 0
+    },
+    {
+      "id": "d0f080ee-fd01-4ca6-9818-108106025e27",
+      "score": 5,
+      "text": "good good game",
+      "date": "2026-12-10T17:42:17.562Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=d0f080ee-fd01-4ca6-9818-108106025e27",
+      "helpful": 0
+    },
+    {
+      "id": "967012f3-a4be-44e3-be3e-2319a5c0bca0",
+      "score": 1,
+      "text": "there should be scolling option in private chat, and there should an option to go to starting point of chat, where both people started.",
+      "date": "2026-12-10T15:33:16.480Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=967012f3-a4be-44e3-be3e-2319a5c0bca0",
+      "helpful": 0
+    },
+    {
+      "id": "8474c6e3-a616-43e2-af36-2297672b181b",
+      "score": 5,
+      "text": "good and bad long hard battles if you can handle lots of fun ,with the long-term experience of wanting to go through thick and thin as an individual, \"yeah\"",
+      "date": "2026-12-10T09:25:49.930Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=8474c6e3-a616-43e2-af36-2297672b181b",
+      "helpful": 0
+    },
+    {
+      "id": "5d5f05ad-f68d-4b82-932b-a710226d8828",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-10T07:46:35.589Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=5d5f05ad-f68d-4b82-932b-a710226d8828",
+      "helpful": 1
+    },
+    {
+      "id": "69cf7d73-41b5-4502-9f97-fb76c0c968b8",
+      "score": 1,
+      "text": "ads ads",
+      "date": "2026-12-10T03:42:39.503Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=69cf7d73-41b5-4502-9f97-fb76c0c968b8",
+      "helpful": 0
+    },
+    {
+      "id": "a4e4c7af-a43a-4195-b1a1-a0de282d49bb",
+      "score": 5,
+      "text": "👍",
+      "date": "2026-12-09T15:52:13.963Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=a4e4c7af-a43a-4195-b1a1-a0de282d49bb",
+      "helpful": 2
+    },
+    {
+      "id": "97a4b925-5b4b-4bb8-b0e3-b41eb6dd540d",
+      "score": 1,
+      "text": "The game is pretty cool and I've made really good friends on it. However, I dislike the limits of hearting/liking bases and messages. 🧍‍♀️That's why I'm putting 1 star. (And also the images are AI-generated which is not cool)",
+      "date": "2026-12-09T15:26:03.629Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=97a4b925-5b4b-4bb8-b0e3-b41eb6dd540d",
+      "helpful": 0
+    },
+    {
+      "id": "93ccab15-43fc-44dc-aa31-1488abff6b4d",
+      "score": 5,
+      "text": "wow",
+      "date": "2026-12-08T12:35:49.906Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=93ccab15-43fc-44dc-aa31-1488abff6b4d",
+      "helpful": 0
+    },
+    {
+      "id": "0844c617-c8fc-44f0-8bf5-5e2327a941ce",
+      "score": 5,
+      "text": "I downloaded it after seeing the ad at facebook, thought it is just a Zombie shooter game. But it is much more than that. It is a fun strategy game and you will play with and against real people. Our server just passed season 2 a few days ago. Also they are continuously upgrading the game to allow free players to progress more smoothly in the game. Just one thing, it may take most of your time when you get hooked!",
+      "date": "2026-12-08T12:29:13.300Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=0844c617-c8fc-44f0-8bf5-5e2327a941ce",
+      "helpful": 39
+    },
+    {
+      "id": "486d0431-2bfa-4f52-8fdb-08f05ad7d376",
+      "score": 5,
+      "text": "Is very excited",
+      "date": "2026-12-08T11:32:52.508Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=486d0431-2bfa-4f52-8fdb-08f05ad7d376",
+      "helpful": 0
+    },
+    {
+      "id": "55108ea7-bf44-49a1-a9e4-38e33585b710",
+      "score": 3,
+      "text": "good but slow",
+      "date": "2026-12-08T11:28:06.748Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=55108ea7-bf44-49a1-a9e4-38e33585b710",
+      "helpful": 0
+    },
+    {
+      "id": "f2ce4aff-daaf-40dc-ad22-9b9e7057c170",
+      "score": 3,
+      "text": "This game simply put is decent at best. Wat cannot be helped is the repeeted level grinding, U can send your squad into the same battle many times, but the outcome remains unchanged. It was fun the first few battles and strategic decisions, but unfortunately, that is where it stops. The rest of the gameplay forces the player to establish more when newer units accumulate. In all sincerity, I gave up after a year and forgot where I left off. 5/10 C-",
+      "date": "2026-12-08T09:33:50.483Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=f2ce4aff-daaf-40dc-ad22-9b9e7057c170",
+      "helpful": 0
+    },
+    {
+      "id": "55323b27-bce0-484f-a139-d26d6e4d3d9e",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-08T06:02:42.616Z",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&reviewId=55323b27-bce0-484f-a139-d26d6e4d3d9e",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "AppBrain 美国游戏畅销榜（第三方）",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_grossing/game/us"
+    },
+    {
+      "label": "Google Play 官方商店与评论",
+      "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&hl=en&gl=us"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

@@ -1,0 +1,457 @@
+{
+  "key": "steam-440",
+  "platform": "steam",
+  "id": "440",
+  "rank": 7,
+  "raw_rank": 7,
+  "title": "Team Fortress 2",
+  "developer": "Valve",
+  "genre": [
+    "Action",
+    "Free To Play"
+  ],
+  "store_url": "https://store.steampowered.com/app/440/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_ea21f7bbf4f79bada4554df5108d04b6889d3453.1920x1080.jpg?t=1757348372",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_e3aedb2ab36bba8cfe611b1e0eaa807e4bb2d742.1920x1080.jpg?t=1757348372",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_ee24a769dc1d81dcbd7b250d16530394adee4264.1920x1080.jpg?t=1757348372",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_9faaa506d91bf19dbb398e0c06a684b337f85f91.1920x1080.jpg?t=1757348372"
+  ],
+  "description": "\"The most fun you can have online\" - PC Gamer\t\t\t\t\t\t\t\t\t Is now FREE!\t\t\t\t\t\t\t\t\t There’s no catch! Play as much as you want, as long as you like!\t\t\t\t\t\t\t\t\t The most highly-rated free game of all time!\t\t\t\t\t\t\t\t\t One of the most popular online action games of all time, Team Fortress 2 delivers constant free updates—new game modes, maps, equipment and, most importantly, hats. Nine distinct classes provide a broad range of tactical abilities and personalities, and lend themselves to a variety of player skills.\t\t\t\t\t\t\t\t\t New to TF? Don’t sweat it!\t\t\t\t\t\t\t\t\t No matter what your style and experience, we’ve got a character for you. Detailed training and offline practice modes will help you hone your skills before jumping into one of TF2’s many game modes, including Capture the Flag, Control Point, Payload, Arena, King of the Hill and more.\t\t\t\t\t\t\t\t\t Make a character your own!\t\t\t\t\t\t\t\t\t There are hundreds of weapons, hats and more to collect, craft, buy and trade. Tweak your favorite class to suit your gameplay style and personal taste. You don’t need to pay to win—virtually all of the items in the Mann Co. Store can also be found in-game.\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+  "short_description": "Nine distinct classes provide a broad range of tactical abilities and personalities. Constantly updated with new game modes, maps, equipment and, most importantly, hats!",
+  "updated": null,
+  "release_date": "Oct 10, 2007",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 108305,
+  "peak_players": 119528,
+  "rating_summary": {
+    "num_reviews": 50,
+    "review_score": 6,
+    "review_score_desc": "Mostly Positive",
+    "total_positive": 21557,
+    "total_negative": 6397,
+    "total_reviews": 27954
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "242901344",
+      "score": 5,
+      "text": "Ahhh Team Fortress 2, one of the best and most fun games I've played.\nThe gameplay is fun and engaging, and the community... ehhhh... it's okie-ish\nI would highly recommend anyone to play this masterpiece of a game, it holds up well today and still provides fun and interesting gameplay for everyone :3\n11/10\nA masterpiece of a game <3",
+      "date": "2026-12-02T08:10:01.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199536368112/recommended/440/",
+      "helpful": 9
+    },
+    {
+      "id": "240997660",
+      "score": 5,
+      "text": "in one hand we have alot of problems with hackers, toxic players, cheaters, bots, hugo chavez, etc.\nat the other hand we have cool and funny people you can came across to most matches.\nif i can give a mid score i would, but i'll just throw a thumbs up because it's still fun.",
+      "date": "2026-11-23T21:48:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199004254248/recommended/440/",
+      "helpful": 1
+    },
+    {
+      "id": "243816507",
+      "score": 1,
+      "text": "A while back, I got a widescreen monitor for my birthday. It was one of the best gifts I could have ever asked for. But when I played TF2 on it for the first time, it was nauseating. I couldn't tell what was going on in front of me at all. Not to mention the FOV slider is maxed out and only 90. Playing this game makes me very sick to my stomach. Don’t get me wrong: I love this game! This game is one of my favorites. I just wish the game's max FOV slider was higher than 90; otherwise I would have given this game a far better review than what I have.",
+      "date": "2026-12-14T20:23:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198883072953/recommended/440/",
+      "helpful": 2
+    },
+    {
+      "id": "243870966",
+      "score": 5,
+      "text": "Probably one of the greatest games ever made. The classes all have niche strengths where you get to feel very powerful but the game overall is incredibly well-balanced and no class feels \"overpowered.\"",
+      "date": "2026-12-15T16:56:42.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198008258772/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "243753552",
+      "score": 5,
+      "text": "Great game even for its age, though there is still the bot issue, it is not as bad as before.",
+      "date": "2026-12-13T21:05:28.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199812271460/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "243538847",
+      "score": 5,
+      "text": "Can't believe I never reviewed TF2 in my account's lifetime. I've been playing it since before I got a Steam account on Orange Box for the PS3.\n\nGood times. Staple of a game for anyone's steam library. The fan content alone is an entire culture of comedy and wack.",
+      "date": "2026-12-11T07:46:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198060146445/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "243438462",
+      "score": 5,
+      "text": "gameplay loop is pretty nice. cohesive.",
+      "date": "2026-12-09T22:16:17.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198420857028/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "243406762",
+      "score": 5,
+      "text": "I bought the Orange pack when  it came out.\nI've had and played this game since.\n\nAnd the ride of experiences its taken me left me feeling violated.. in a good way.",
+      "date": "2026-12-09T13:39:42.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197984645657/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242994719",
+      "score": 5,
+      "text": "TF2 is a game that sometimes really pisses me off. \n\nRandom crits, unbalanced matches,Autobalance moments, toxic players out of nowhere and occasionally worse technical state, all of that can completely ruin the mood. \nSometimes I just feel like quitting and doing something else.\nAnd yet I keep coming back to it. \nBecause when it clicks, it’s still one of the most fun things you can experience in multiplayer. \n\nThe classes still have great identity, the moments are unique, and that specific mix of chaos, skill, and humor still works even after all these years.\nIt’s a game that can be frustrating and brilliantly fun on the same day. \nAnd that’s exactly why I stick with it.\n\n\nFor beginners, having someone experienced who can guide you and teach you how the game works is almost essential. \nWithout that, TF2 can feel overwhelming and confusing at first.\n\n\nGameplay / Fun: 9/10\n\nFrustration / Negative aspects: 6–7/10\n\nOverall: 10/10\nI would recomment it to play it.",
+      "date": "2026-12-03T17:49:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199013230247/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242702151",
+      "score": 1,
+      "text": "top ten most played game for decades and still neglected just kill this game atp",
+      "date": "2026-11-30T03:16:28.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199204003117/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242290335",
+      "score": 5,
+      "text": "What can I say?  Team Fortress 2 is the legendary game that has endured and made its mark on pop culture as we know it.  Long may it continue.",
+      "date": "2026-11-28T00:53:21.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198034104164/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242289777",
+      "score": 5,
+      "text": "Team Fortress 2 is easily the best team-based shooter out there. The gameplay, class variety, and chaotic fun are unmatched. A timeless classic that never gets old. 10/10.",
+      "date": "2026-11-28T00:47:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197970507094/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242215300",
+      "score": 5,
+      "text": "I recommend because of the game is funny but I also don't recommend because of the community is the worst community I've ever seen (in general). Especially if you play at the official servers, there is no moderation. You'll always read horrible things when you look at the chat box. Also whenever you see an objector item at someone's hand, probably you'll see a horrible custom image on it. Maybe the community servers are better if we think as moderation.\r\n\r\nTF2 is a team based game but also it is a skill based game. There are too many high skill players. So you also need to learn weird Source Engine mechanics for more fun while you learn basic game mechanics. There is a mode in the game for the basics but it won't teach you everything. Good luck with that.\r\n\r\nMost of the achivements in this game are really pain. I don't like to see an achievement based on luck or time. Also some of them are broken with bugs. I will complete all in a month except 3 crazy and time based MVM achievements. I feel that I'm done with this game.",
+      "date": "2026-11-27T16:48:45.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199585648977/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242115351",
+      "score": 5,
+      "text": "Will always remember the old tf2 days had alot of great games, still fun and fairly active for sure",
+      "date": "2026-11-27T05:21:49.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197965279973/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242085360",
+      "score": 5,
+      "text": "I've been playing team fortress since the days of TFC, love this game, many memories of crazy matches that were pure unbridled insanity, and that's why i love it so much, the game has a way of turning the insane to the even more insane, just sucks there's a bot problem, again, and valve doesn't seem too concerned, especially since TF2 is a steam staple and STILL has many thousands of players. I hope they show it some love again, it is the grandaddy of team shooters.",
+      "date": "2026-11-27T00:35:20.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197963893309/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242041724",
+      "score": 5,
+      "text": "this game is one of the best casuals Ive ever played, but VALVE just let him rot for years.\n\nIt still deserves a like",
+      "date": "2026-11-26T18:58:51.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199699894431/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241919458",
+      "score": 5,
+      "text": "Game has been around forever cant go wrong with choosing to play it. Amazing game.",
+      "date": "2026-11-26T08:15:35.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198762581446/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241886608",
+      "score": 1,
+      "text": "Look. I love this game, I love the universe, characters and lore. But fuck dude it feels depressing to play now. I just don't find it fun anymore even when playing with friends. Community is eh. Most people you meet in an average match are just regular people but there is always at least one person that is aids. You can find a person in either direction of yelling at you if you don't agree with their gay fanfic of Spy and Medic or they are a slur-slinging slasher. Met some good people that I am still friends with to this day with this game, but I just am tired of it. TF2 had a good run in my eyes for me. But I doubt I will play this game again unless stuff finally gets updated. I mean a real update, not a cosmetic crate update.",
+      "date": "2026-11-26T03:52:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199118331939/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241871764",
+      "score": 5,
+      "text": "after years away from this game it is great that it still plays the same way and is as fun as ever",
+      "date": "2026-11-26T02:03:48.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198104591866/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241853775",
+      "score": 5,
+      "text": "I lost my original steam account with all of my items, but I recently got a brand new pc after all these years. I used to play on a laptop and I played this game almost every day since I discovered it until my laptop stopped working. I couldn't recover my account when I finally got it fixed because I lost my login for both Steam and the email tied to it after years of not playing. But I love this game with all my heart. I'm happy to be back, and I would recommend this game to anyone at all.",
+      "date": "2026-11-25T23:53:35.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198856253987/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241850665",
+      "score": 5,
+      "text": "I love dropping my paycheck on keys and tickets, W game. Port it to source 2 engine valve please",
+      "date": "2026-11-25T23:32:11.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198008593754/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241789158",
+      "score": 5,
+      "text": "Nice game, kinda annoying sometimes but the community is sometimes funny.",
+      "date": "2026-11-25T18:34:13.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199149950594/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241775553",
+      "score": 5,
+      "text": "Better than overwatch 2, and Rainbow 6, and marvel rivals, but you will go insane because of a spy or some random Russian that's has been playing the game since he was born. Also, can run on a potato.",
+      "date": "2026-11-25T17:40:05.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199282831872/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241737058",
+      "score": 5,
+      "text": "Labor of Love Award\nThis game has been out for a while. The team is well past the debut of their creative baby, but being the good parents they are, these devs continue to nurture and support their creation. This game, to this day, is still getting new content after all these years.",
+      "date": "2026-11-25T15:19:50.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199133818789/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241705547",
+      "score": 5,
+      "text": "team fortress 2 has stood the test of time & aged well. it's fun to play and has great graphics and sound.",
+      "date": "2026-11-25T13:36:31.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198035420059/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241431220",
+      "score": 5,
+      "text": "Team Fortress 2 is a fun multiplayer shooter to play with your friends. One thing I particularly like about it is that, compared to most competitive multiplayer games, it's very casual-friendly. Many of the characters' kits can overcome a lack of player skill in a particular area, which lets players who struggle with some skill or another still contribute to the match.",
+      "date": "2026-11-24T17:29:26.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198014635926/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241342786",
+      "score": 5,
+      "text": "A classic game that never gets old with remarkable characters. Can go months, even years without playing and can still jump into a community server and play as if nothing as changed. ( Except the bots but thats not part of the game lol )",
+      "date": "2026-11-24T14:17:13.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198012825408/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241120604",
+      "score": 5,
+      "text": "TF2 is the type of game that you accept you're bad at and will always be bad at but somehow always finds a way to coax you into playing it.",
+      "date": "2026-11-24T03:37:34.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198444164978/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241104679",
+      "score": 5,
+      "text": "Best game ive played, really fun to play with 9 chararters, met a lot of nice friends here and i never get bored playing, i would play if i had the chance to",
+      "date": "2026-11-24T02:45:48.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198746875977/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241031863",
+      "score": 5,
+      "text": "One of the best games I never got to play during its golden years yet, I believe it still holds up til this day. A game you can enjoy but, also get frustrated at; one that can compete with today's games in popularity; and one that doesn't seem to go out of style.",
+      "date": "2026-11-23T23:08:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198274564062/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241020390",
+      "score": 5,
+      "text": "tbh, i got a lot of hours and it's still gorgeous, a game that has become one of my favorites of all time, i' never getting tired of playing this game, so much fun with those ragdolls and people playing it. i love it",
+      "date": "2026-11-23T22:39:59.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198135855966/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "240631940",
+      "score": 5,
+      "text": "Very fun\r\nalways good for a quick casual game\r\nhopefully valve one day learns to count to 3",
+      "date": "2026-11-20T13:08:20.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199077900105/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "240583857",
+      "score": 5,
+      "text": "Student kažeš, a?\n\nZnaš onu zajebanciju, studenti su najveća govna. Pratim i ja te internet fore.\n\nDa su ovo sedamdesete rekao bih ti da si zapalio žito.\n\nPa kao ispit nije baš na 100%, ali slušamo ga, da bude za deset.\n\nNisu Sloba i Vera dali tolike pare da ja donosim kući šestice.\n\nJebo ispit.\n\nDanica.",
+      "date": "2026-11-19T17:39:44.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199536375621/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "240574323",
+      "score": 1,
+      "text": "This game has kind of lost its luster for me. The match making is really mediocre and there isn't a competetive mode in the game natively (that's actually good or gets played). I'm not really interested in navigating annoying third party sites for that expierence and dealing with a far worse queue time then this game should have relative to its player base. It's a good game but the amount of support it gets is pretty much nonexistent at this point.",
+      "date": "2026-11-19T14:47:23.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198418070256/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "240483701",
+      "score": 5,
+      "text": "very fun and steady even on a potato of a laptop, modern games take note",
+      "date": "2026-11-18T05:20:38.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198986269186/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "243844761",
+      "score": 1,
+      "text": "Let me start this review by saying I've been playing TF2 for 15ish years, I love this game to death, and this whole thing is directed at Valve.\n\nThere hasn't been a major update in nearly a DECADE but that's not even an issue I care about anymore. What the actual issue and why this is a negative review despite my love for the game is the amount of Homophobic, Sexist, Racist, and Transphobic stuff I see being spewed out in not just both text and voice chat but in custom weapon/item names and descriptions is unacceptable. Valve just lets this game rot and does absolutely nothing to moderate or deal with problematic players. They just sit back and let the cash flow in. Valve makes money hand over fist on TF2 with each new seasonal \"\"\"\"update\"\"\"\" because all that they do for these \"\"\"\"updates\"\"\"\" are add crates full of community made cosmetics and a few new maps pulled from the workshop that barely get tested. Now to be clear, I'm not mad at or dissing the creators of these maps and cosmetics as they're what's keeping the game alive. \n\nBut Valve? Valve hides under their unlimited pile of money and won't come out and do anything for this game unless the community comes out and makes a thing out of it. I mean for crying out loud it took Valve 2 YEARS to even say something about the bots that made casual mode (which are Valve servers and are supposed to VAC secured and VAC is a whoooooooole other problem but that's besides the point) LITERALLY IMPOSSIBLE to play and the it took ANOTHER 2 YEARS to fix said bot problem. I'm no programmer but you would think that Valve would want to fix an issue as dire as bots cheating, kicking human players from lobbies, and spamming the voice chat with things ranging from loud ear piercing \"music\" to incredibly hateful rhetoric. Alas, they just keep pumping out seasonal \"\"\"\"updates\"\"\"\" with new cosmetic crates and made money off people buying keys for the crates that came out with those \"\"\"\" updates.\"\"\"\"\n\nIt's sad and disheartening to see this happen to one of the best class based shooters ever made. It has some of the best characters, movement tech, art design, and game play of any class based shooter out there, and it's why people still play TF2 nearly 20 years later. This game means so much to so many people and it will forever hold a special place in my heart, but until the racism, homophobia, sexism, transphobia and all of the other problems associated with Valve not giving a shit is fixed, or hell even acknowledged by Valve. I can not in good faith recommend this amazingly wonderful game to anyone.\n\nPlease do better Valve, this game is a landmark title and I and countless others don't want to witness TF2's slow sad death because YOU decided it's not worth doing anything more than seasonal updates while blatant bigotry and hatred that runs rampant on YOUR game on YOUR servers while YOU still profit from a game YOU don't care about.",
+      "date": "2026-12-15T07:31:41.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198359094901/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "243125412",
+      "score": 1,
+      "text": "This game might just have the worst community ever and the game just gets boring after dying to the same russian kids with 2500 hours in the game. Wouldn't recommend",
+      "date": "2026-12-05T14:45:42.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199592247236/recommended/440/",
+      "helpful": 2
+    },
+    {
+      "id": "240927105",
+      "score": 5,
+      "text": "It still holds up two decades later. Could use actually substantial updates though.",
+      "date": "2026-11-23T19:42:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198335743963/recommended/440/",
+      "helpful": 1
+    },
+    {
+      "id": "243756729",
+      "score": 5,
+      "text": "your very unlikely to see a racist in casual. all i know is community servers are equal to chinese water torture",
+      "date": "2026-12-13T21:59:43.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199688737063/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "243175285",
+      "score": 5,
+      "text": "this game is a game anddd im not very good at this game but im very good at this game and very great and good and nice... source: me",
+      "date": "2026-12-06T05:45:14.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199575237538/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242083193",
+      "score": 5,
+      "text": "Fourteen years of playing off and on, getting hit with a frying pan remains a compelling reason to own a PC.\n\nOverwatch will never be this.",
+      "date": "2026-11-27T00:12:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198072485075/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "242017377",
+      "score": 5,
+      "text": "163 hours in TF2 and I've finally found my calling: being a German medical professional with questionable ethics and an even more questionable relationship with the enemy Spy.\r\n\r\nGot a good Quick-Fix Medi Gun, so I can heal my teammates while the Spy rearranges my organs from behind. 💉🍑\r\n\r\n10/10 game. I don't fear death, I fear hearing \"Your eternal reward\" behind me.",
+      "date": "2026-11-26T16:57:37.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198323035584/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "240927080",
+      "score": 5,
+      "text": "Always good going back to your roots after playing Overwatch for a while. Good fun. Bye.",
+      "date": "2026-11-23T19:42:17.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197985794247/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "243257380",
+      "score": 5,
+      "text": "5000 hours of cursing the day the phlog was born. zero regrets",
+      "date": "2026-12-07T10:07:04.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197986975517/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241393062",
+      "score": 5,
+      "text": "stalled near the intelligence capture point on 2fort for 20 minutes while doing the kazotsky kick, core memory unlocked",
+      "date": "2026-11-24T16:04:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199129082287/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241014534",
+      "score": 5,
+      "text": "Leaving a review for game of the year awards, also I'd like to take this moment to say that TF2 has been a pretty big part of my life and I'm happy to see it still going strong after all these years.",
+      "date": "2026-11-23T22:25:53.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198375331994/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "240960699",
+      "score": 5,
+      "text": "Best fps hero shooter ever. I wish that valve will do something with this game after deadlock",
+      "date": "2026-11-23T20:37:22.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199122761266/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241515516",
+      "score": 5,
+      "text": "2026 old but GOLD.\nGabe and Valve are amazing for this game!",
+      "date": "2026-11-24T21:31:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198071113972/recommended/440/",
+      "helpful": 1
+    },
+    {
+      "id": "242785149",
+      "score": 5,
+      "text": "Had many hour in this game and had found memories but I get if it not for everyone.",
+      "date": "2026-11-30T17:26:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198046156195/recommended/440/",
+      "helpful": 0
+    },
+    {
+      "id": "241306368",
+      "score": 5,
+      "text": "Best class shooter game that ever existed and it's \"STILL ALIVE\"",
+      "date": "2026-11-24T12:56:13.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198689174403/recommended/440/",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/440/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=440&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

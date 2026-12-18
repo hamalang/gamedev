@@ -1,0 +1,66 @@
+{
+  "key": "steam-1172470",
+  "platform": "steam",
+  "id": "1172470",
+  "rank": 17,
+  "raw_rank": 18,
+  "title": "Apex Legends™",
+  "developer": "Respawn",
+  "genre": [
+    "Action",
+    "Adventure",
+    "Free To Play"
+  ],
+  "store_url": "https://store.steampowered.com/app/1172470/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/61bab081f3fdc1373da42fa962497ed2ea760890/ss_61bab081f3fdc1373da42fa962497ed2ea760890.1920x1080.jpg?t=1794958367",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/51c8778e7d61d7834436c2e68084b17243711505/ss_51c8778e7d61d7834436c2e68084b17243711505.1920x1080.jpg?t=1794958367",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/f591a8185a61079f0d43ef2a59002f00ef496ffd/ss_f591a8185a61079f0d43ef2a59002f00ef496ffd.1920x1080.jpg?t=1794958367",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d/ss_756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d.1920x1080.jpg?t=1794958367"
+  ],
+  "description": "Apex Legends: CipherAbout the GameConquer with character in Apex Legends, a free-to-play* Hero shooter where legendary characters with powerful abilities team up to battle for fame & fortune on the fringes of the Frontier.Master an ever-growing roster of diverse Legends, deep-tactical squad play, and bold, new innovations that go beyond the Battle Royale experience — all within a rugged world where anything goes. Welcome to the next evolution of Hero Shooter.KEY FEATURESThis game includes optional in-game purchases of virtual currency that can be used to acquire virtual in-game items, including a random selection of virtual in-game items.Note that any unused Apex Coins will expire 180 days after the first date in which they are acquired or purchased. The oldest Apex Coins that are subject to expiration in your balance will always be used first when using them to make in-game purchases.Apex Packs purchase is not available in Belgium.",
+  "short_description": "Apex Legends is the award-winning, free-to-play Hero Shooter from Respawn Entertainment. Master an ever-growing roster of legendary characters with powerful abilities, and experience strategic squad play and innovative gameplay in the next evolution of Hero Shooter and Battle Royale.",
+  "updated": null,
+  "release_date": "Nov 4, 2020",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 42824,
+  "peak_players": 191504,
+  "rating_summary": {
+    "num_reviews": 1,
+    "review_score": 6,
+    "review_score_desc": "Mostly Positive",
+    "total_positive": 826,
+    "total_negative": 226,
+    "total_reviews": 1052
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "240475954",
+      "score": 1,
+      "text": "I've played the crap out if this game. It ended up replacing Overwatch as my go to game.  That's why it is so infuriating that this game is 31 seasons deep and enemy audio is non existent in a BR game. Players will simply kill you from behind because the game didn't feel like telling you about a Horizon Q, or players climbing walls, landing from a dive.",
+      "date": "2026-11-18T02:03:43.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198131909303/recommended/1172470/",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1172470/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=1172470&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

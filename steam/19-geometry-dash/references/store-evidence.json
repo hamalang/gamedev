@@ -1,0 +1,457 @@
+{
+  "key": "steam-322170",
+  "platform": "steam",
+  "id": "322170",
+  "rank": 19,
+  "raw_rank": 20,
+  "title": "Geometry Dash",
+  "developer": "RobTop Games",
+  "genre": [
+    "Action",
+    "Indie"
+  ],
+  "store_url": "https://store.steampowered.com/app/322170/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_05cb182b93131a5faf0516232a7ad27c83f2c0e8.1920x1080.jpg?t=1775300400",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_5aa7c52b6f29b138712c0e89c7f9f2791ec289a9.1920x1080.jpg?t=1775300400",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_267a8eff67ed643e4f1d49054da5102a07b7ffae.1920x1080.jpg?t=1775300400",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_0e841fa6622be28851d8aa9624bb0d727c533029.1920x1080.jpg?t=1775300400"
+  ],
+  "description": "Jump and fly your way through danger in this rhythm-based action platformer!Prepare for a near impossible challenge in the world of Geometry Dash. Push your skills to the limit as you jump, fly and flip your way through dangerous passages and spiky obstacles.Game Features Rhythm-based Action Platforming! Lots of levels with unique soundtracks! Build and share your own levels using the level editor! Thousands of high quality user generated levels! Unlock new icons and colors to customize your character! Fly rockets, flip gravity and much more! Use practice mode to sharpen your skills! Lots of achievements and rewards! Challenge yourself with the near impossible! Steam users get two exclusive unlockable icons!",
+  "short_description": "Jump and fly your way through danger in this rhythm-based action platformer!",
+  "updated": null,
+  "release_date": "Dec 22, 2014",
+  "price": 4.99,
+  "currency": "USD",
+  "is_free": false,
+  "players": 39102,
+  "peak_players": 49767,
+  "rating_summary": {
+    "num_reviews": 50,
+    "review_score": 8,
+    "review_score_desc": "Very Positive",
+    "total_positive": 294940,
+    "total_negative": 20361,
+    "total_reviews": 315301
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "240718882",
+      "score": 5,
+      "text": "Beating an Extreme Demon is one of the best feelings ever achievable in gaming, 10/10 Game.",
+      "date": "2026-11-21T16:35:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199394168103/recommended/322170/",
+      "helpful": 48
+    },
+    {
+      "id": "242866594",
+      "score": 5,
+      "text": "I mean what is there to say? You will love to hate this game until you beat a level and the pattern repeats itself. Probably releases more dopamine than gambling. 10/10 would recommend",
+      "date": "2026-12-01T18:59:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198753350918/recommended/322170/",
+      "helpful": 10
+    },
+    {
+      "id": "241614982",
+      "score": 5,
+      "text": "Very fun cube game\n\n\n\nAnd before you ask, no it does not look possible on 100% speed",
+      "date": "2026-11-25T06:46:22.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198761736369/recommended/322170/",
+      "helpful": 8
+    },
+    {
+      "id": "242759463",
+      "score": 5,
+      "text": "Even though we sometimes have nervous breakdowns, the game is very, very good.",
+      "date": "2026-11-30T14:20:22.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199851201206/recommended/322170/",
+      "helpful": 8
+    },
+    {
+      "id": "242064781",
+      "score": 5,
+      "text": "I love the game, even if it appears I only have 0.2 hours on it, I play it on my phone (with geode) and I like it. So basically buy it if you want to :3",
+      "date": "2026-11-26T21:29:03.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198694552782/recommended/322170/",
+      "helpful": 5
+    },
+    {
+      "id": "243836504",
+      "score": 5,
+      "text": "just months of pain and suffering for 10 stars at a time. amazing experience.",
+      "date": "2026-12-15T03:40:09.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199003414201/recommended/322170/",
+      "helpful": 3
+    },
+    {
+      "id": "243949330",
+      "score": 5,
+      "text": "So I bought this game to kill 20 minutes. That was 730 hours ago. I no longer have 20 minutes. I have muscle memory for a yellow orb and a deep, spiritual hatred of triangles. Would I recommend it? YES. To a friend? Also yes. To my enemies? Especially yes.\n10/10. Perfect game.",
+      "date": "2026-12-16T19:57:13.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199436629278/recommended/322170/",
+      "helpful": 1
+    },
+    {
+      "id": "243760581",
+      "score": 5,
+      "text": "super fun. fustrating, but has so much content that you will not get bored. only bad thing is that it doesent update very frequently",
+      "date": "2026-12-13T23:12:37.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198590371102/recommended/322170/",
+      "helpful": 1
+    },
+    {
+      "id": "242765145",
+      "score": 5,
+      "text": "This is a very fun game if you want to spend endless hours practicing the same level over and over again.",
+      "date": "2026-11-30T15:03:20.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198700431753/recommended/322170/",
+      "helpful": 1
+    },
+    {
+      "id": "243842678",
+      "score": 5,
+      "text": "The game is hard and game play hard play game good spend alot of time hard game fun play good",
+      "date": "2026-12-15T06:27:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198283737170/recommended/322170/",
+      "helpful": 1
+    },
+    {
+      "id": "243999202",
+      "score": 1,
+      "text": "latest update 2.209 stole ideas from modders with no credit and made them worse by terribly vibecoding their features and polluting the game with AI slop 💔",
+      "date": "2026-12-17T14:58:52.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199116344323/recommended/322170/",
+      "helpful": 1
+    },
+    {
+      "id": "243728929",
+      "score": 1,
+      "text": "I HATE IT HERE I HATE IT HERE I HATE IT HERE I HATE IT HERE I HATE IT HERE I HATE ROBTOP I HATE ROBToverall its a very good game! i love the editor and playing levels in general, but jesus christ the community stinks you guys dont  know how to be around women",
+      "date": "2026-12-13T15:00:59.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199234201202/recommended/322170/",
+      "helpful": 1
+    },
+    {
+      "id": "240830775",
+      "score": 1,
+      "text": "This game makes me want to rip my fucking organs out and sell them for just enough money to buy 3 big macs.",
+      "date": "2026-11-23T02:53:30.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199387715328/recommended/322170/",
+      "helpful": 4
+    },
+    {
+      "id": "244027218",
+      "score": 5,
+      "text": "Once you get good at the game, it becomes very fun especially with mods (Geode).",
+      "date": "2026-12-17T22:58:30.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198591842084/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "244021599",
+      "score": 5,
+      "text": "This game is really fun and exciting, especially when you beat a new best",
+      "date": "2026-12-17T21:14:23.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198595967456/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "244007535",
+      "score": 5,
+      "text": "it can keep you busy for an hour or two buts thats it. Not a lot of replayabilty lowk boring.",
+      "date": "2026-12-17T17:22:40.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199064034076/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243999784",
+      "score": 5,
+      "text": "its fun with some simple levels challenges and people are friendly",
+      "date": "2026-12-17T15:08:31.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198594738363/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243998881",
+      "score": 5,
+      "text": "Before playing: ts is stupid cube game\nAfter playing: oh this game is cool!\nAfter 70+ hour gameplay: i hate this stupid cube game\nbtw mobile geodash sucks",
+      "date": "2026-12-17T14:53:28.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199514950649/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243995908",
+      "score": 5,
+      "text": "I have played this game since 2024 on my phone with Geometry Dash Lite, the game at first was really easy, until I got to some hard levels like Clubstep or Theory of Everything 2 which is rated as a Demon (I eventually beat it and bought the full version after that). Overall this is a great game that I'd recommend trying for those who wants to challenge themselves.",
+      "date": "2026-12-17T14:01:53.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198637082448/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243984684",
+      "score": 5,
+      "text": "i like this game its very fun and online and even has modders good for people who wanna pratice, anyone whos new has to play this",
+      "date": "2026-12-17T09:35:26.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198707589823/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243978562",
+      "score": 5,
+      "text": "Very fun game, levels are challenging, and you can create your own levels.",
+      "date": "2026-12-17T06:29:33.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198594578677/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243974097",
+      "score": 5,
+      "text": "Good game. Just started to understand the basics of cube.",
+      "date": "2026-12-17T04:26:06.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199123637686/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243967152",
+      "score": 5,
+      "text": "Great game if you love creating and challenging yourself. I would heavily recommend actually getting into this game, since most see it as a simple mobile game on lite and nothing else, even though it has far exceeded that point.\r\nI myself, did actually come into the game from mobile for about 10 months, and only about a few weeks ago did I get this game on steam. Unfortunately, my account progress wasn't quite saved to the full... But I will gain it back.\r\nMy hardest currently is an extreme demon, 9blue. Most don't get to this point and it takes much effort and grinding, but it gets really fun once you really push yourself into the actual fun stuff and everything.\r\n\r\nOne more recommendation- don't push yourself too hard though, since playing a game even though you aren't having fun can be a quite frustrating experience.\r\n\r\nBut yeah, cool game, I didn't really go into detail on the actual mechanics and everything but, go check it out for yourself and see!",
+      "date": "2026-12-17T01:40:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198713111944/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243961107",
+      "score": 5,
+      "text": "pretty good game gotta kinda be comitted to the same thing over and over though would reccomend.",
+      "date": "2026-12-16T23:36:10.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198753680273/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243956768",
+      "score": 5,
+      "text": "infinite hours of content great game once you get good. first couple levels are hard the rest becomes very fun.",
+      "date": "2026-12-16T22:10:03.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198606371024/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243953381",
+      "score": 5,
+      "text": "its super fun and allows you to be super creative with the levels you build it has various levels in the game going form ez main levels to grief prob the hardest level in the game",
+      "date": "2026-12-16T21:06:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198623724570/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243952555",
+      "score": 5,
+      "text": "good game fun i have to beat all the main levels only got theory of everything 2 left!",
+      "date": "2026-12-16T20:51:29.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198688197155/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243952516",
+      "score": 5,
+      "text": "the little jumping cube game IS HARD AND WILL LAG YOUR PC. very good you should buy",
+      "date": "2026-12-16T20:50:52.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198683860590/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243948769",
+      "score": 5,
+      "text": "The most amount of pain put into a game, people that play this are mental and need help. Geo Dash is harder than Dark Souls at less than 30 FPS. Though this game scratches an itch that I need to complete each level because I came so Close. All and all a great stressing and Relaxing Game. Well done to the dev's.",
+      "date": "2026-12-16T19:48:04.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198745787100/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243946973",
+      "score": 5,
+      "text": "If you enjoy fast, rhythmic gameplay than this is for you.\r\nThe game moves fast, rarely slowing down while still giving you time to react and learn. (note i am talking about vanilla levels)\r\nThe music is superb, very techno-like in sound. Jumps are timed with the beat.\r\nThe gameplay is very fun, quick jumps, bounce pads, midair jump pads, many different forms you can take all with advantages and disadvantages. \r\nThe game is very replayable with many coins to collect, and an almost infinite amount of community made levels.\r\nThe game runs quite well with many settings to increase or decrease graphics.\r\nI would recommend.",
+      "date": "2026-12-16T19:17:47.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199494729132/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243944361",
+      "score": 5,
+      "text": "this game is fire. can be repetitive or uh ragebaiting sometimes but overall the game is great little crashes great mod support despite being closed source and the community is great. only inconvenient updates take too long",
+      "date": "2026-12-16T18:29:39.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198705902626/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243939858",
+      "score": 5,
+      "text": "super cool game, very difficult at the start, but when you beat a level you are so excited. Also cool the online levels",
+      "date": "2026-12-16T17:09:10.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199872067744/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243935408",
+      "score": 5,
+      "text": "geometry dash is one of those games that has infinite content. its a platformer, its a kind-of rhythm automatic side-scroller, its a platformer, its a game engine, its an art program, its a community, its a finance app too if someone makes a level for that!",
+      "date": "2026-12-16T15:49:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199248320522/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243933862",
+      "score": 5,
+      "text": "A lot of people think that this game is unique because of the precise timings and fire songs, but what I think makes this game truly unique is the way it makes me want to fold my monitor into a 3x3 metal cube and smash my keyboard over an old grandma’s skull until there is nothing left. 10/10",
+      "date": "2026-12-16T15:24:49.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199814047806/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243932771",
+      "score": 5,
+      "text": "geometry dash without a doubt is a game a person can dedicate their life to. Simply tapping with your mouse can have a therapeutic feeling. The music is amazing, the editor tab is for unemployed poeple, and in general this game is so unbelivebly hard that beating your first insane level gets you feeling like doggy. The community is so suppourtive and kind. If somone asks me wether i recommend this game to them, i tell them that its not just a game, its a life commitment and that its basically like asking for torture while on ecstasy. Go on. Tap the install buttoun, after all what could go wrong?",
+      "date": "2026-12-16T15:06:54.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199767837487/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243924390",
+      "score": 5,
+      "text": "it´s a cool game but i can´t joi. somehow PLEASE HELP THIS GAME IS MY LIFE well almost.\",",
+      "date": "2026-12-16T12:31:11.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199474423553/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243916825",
+      "score": 5,
+      "text": "Apparently a psychological horror game according to smart categories (got more hours on mobile)",
+      "date": "2026-12-16T09:26:49.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198356649954/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243909750",
+      "score": 5,
+      "text": "although i love geometry dash this game is super subjective to most people i think its great not perfect tho",
+      "date": "2026-12-16T06:12:21.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199634240916/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243906531",
+      "score": 5,
+      "text": "This game should be around 10-20 dollars, because of how PEAK it is. I love this game so much. Buy it and play it NOW.",
+      "date": "2026-12-16T04:46:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198590961620/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243900191",
+      "score": 5,
+      "text": "goated game im so addicted not only playing levels but also making them and testing them is so fun this game is so worth buying",
+      "date": "2026-12-16T02:11:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199521345244/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243892934",
+      "score": 5,
+      "text": "BRO it's peak! It's fun and challenging too! It's probably just a cube game to you but try before you deny!",
+      "date": "2026-12-15T23:29:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198592110095/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243890789",
+      "score": 5,
+      "text": "its fun but really addictive. Have a limited intake of geomotry dash if you are planning on getting it. Also, it's \r\nsuch a rage game that sometimes its actually hard to resist throwing an object at your pc, so be cautios about that. In all, i think that it is a great game for those who like fast paced, chotic rythem games. (sorry about my bad spelling)",
+      "date": "2026-12-15T22:43:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199834180756/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243875386",
+      "score": 5,
+      "text": "great game, its addicting, fun, and challenging. for anyone who loves a challenge, this is absolutely for you.",
+      "date": "2026-12-15T18:11:18.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198766865082/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243874015",
+      "score": 5,
+      "text": "ABSOLUTLY AMAZING GAME PLAY IT ALL THE TIME FUN ASL AND WILL KILL TIME YOU  SHOULD BUY THIS GAMW 100% WORTH YOUR MONEY (not joking its a amazing you should try it out if you wanna test you skills)",
+      "date": "2026-12-15T17:48:40.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198654414049/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243871200",
+      "score": 5,
+      "text": "Time consuming and addictive but super fun and rewarding when you do complete a level",
+      "date": "2026-12-15T17:00:47.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198736640946/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243846772",
+      "score": 5,
+      "text": "Changed both my life and my sexuality. Great game.",
+      "date": "2026-12-15T08:27:11.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198673373219/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243844053",
+      "score": 5,
+      "text": "This game is gold. Precision and focus is everything in harder levels! If you enjoy casual sit-downs to play games then this is also for you! You don't need to be a pro to enjoy Geometry Dash, just patience and a whole lot of persistence. That said, update 2.2 really brought a lot to the table. Especially with the new platformer mode. Imagine, you can now play a WHOLE indie title worthy game inside of another game, that is Geometry Dash. If you haven't played this game in your life yet, then I do recommend that this is the perfect time to start. Geometry Dash is worth more than the humble price it presents itself with, I promise! Thank You RobTop!",
+      "date": "2026-12-15T07:11:03.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199845417856/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243833466",
+      "score": 5,
+      "text": "fun and adicting. i suck, but i'm sure you wont :)",
+      "date": "2026-12-15T02:26:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199453311648/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243830146",
+      "score": 5,
+      "text": "This game is an amazing experience, you get to do many things, play various different maps and online levels and increase your skill by beating harder or easier levels, there so much to explore!",
+      "date": "2026-12-15T01:06:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198590494180/recommended/322170/",
+      "helpful": 0
+    },
+    {
+      "id": "243829988",
+      "score": 5,
+      "text": "This game has brought me and many others together through weather it be the pure ART this game can compose or the amazing Youtubers/streamers that make the game better\r\nPLEASE buy this game you will receive a piece of history and pure art for a measly 3-5 bucks",
+      "date": "2026-12-15T01:02:53.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199121628522/recommended/322170/",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/322170/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=322170&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

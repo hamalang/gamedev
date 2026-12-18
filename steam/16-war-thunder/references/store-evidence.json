@@ -1,0 +1,75 @@
+{
+  "key": "steam-236390",
+  "platform": "steam",
+  "id": "236390",
+  "rank": 16,
+  "raw_rank": 17,
+  "title": "War Thunder",
+  "developer": "Gaijin Entertainment",
+  "genre": [
+    "Action",
+    "Massively Multiplayer",
+    "Simulation",
+    "Free To Play"
+  ],
+  "store_url": "https://store.steampowered.com/app/236390/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/de6d75a09c3cd2a91ae9d6aadded27206ca1808b/ss_de6d75a09c3cd2a91ae9d6aadded27206ca1808b.1920x1080.jpg?t=1797412150",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/daeda92c32f35b4904b01e6d4b397914855e8546/ss_daeda92c32f35b4904b01e6d4b397914855e8546.1920x1080.jpg?t=1797412150",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/2b6c820e2a49d38b1de82d96e369b861319c057f/ss_2b6c820e2a49d38b1de82d96e369b861319c057f.1920x1080.jpg?t=1797412150",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/33d8e5aba677bb107c838e2abaff51289fbc4035/ss_33d8e5aba677bb107c838e2abaff51289fbc4035.1920x1080.jpg?t=1797412150"
+  ],
+  "description": "War Thunder is the most comprehensive free-to-play, cross-platform, MMO military game dedicated to aviation, armoured vehicles, from the early 20th century to the most advanced modern combat units. Join now and take part in major battles on land, in the air, and at sea, fighting with millions of players from all over the world in an ever-evolving environment. In War Thunder, aircraft, attack helicopters, ground forces and naval ships collaborate in realistic competitive battles. You can choose from over 3,000 vehicles and an extensive variety of combat situations many of which are exclusive. You can find yourself blasting your pursuers from a bomber turret, defending your teammates on the ground from an air raid with anti-aircraft guns, shooting down enemy planes with a firestorm from multiple rocket launchers, or trying to sink an enemy warship with a torpedo from a fast attack boat.   Features include:Seamless cross-platform gameplay between Windows PC, Linux, Mac, PlayStation®4, PlayStation®5, Xbox One with Xbox Series X|S – everyone on the same server.Over 3,000 highly detailed aircraft, helicopters, tanks, warships and other combat vehicles crafted carefully from historical documents and surviving sources. 100 maps representing the main historical battle theaters.Intense PvP experiences in full-scale combat missions at various difficulty settings for all play styles and degrees of experience.Rich PvE content including dynamic historical campaigns and solo missions.Regular content updates including new vehicles, maps, missions and nations.Astonishing graphics, authentic sound effects and beautiful music creating an atmosphere to fully immerse yourself in.Create custom content for War Thunder and share it on War Thunder Live, with the prospect of earning real money through the Revenue Share Partner System!",
+  "short_description": "War Thunder is the most comprehensive free-to-play, cross-platform, MMO military game dedicated to aviation, armoured vehicles, and naval craft, from the early 20th century to the most advanced modern combat units. Join now and take part in major battles on land, in the air, and at sea.",
+  "updated": null,
+  "release_date": "Aug 15, 2013",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 43761,
+  "peak_players": 97588,
+  "rating_summary": {
+    "num_reviews": 2,
+    "review_score": 5,
+    "review_score_desc": "Mixed",
+    "total_positive": 560,
+    "total_negative": 278,
+    "total_reviews": 838
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "243323416",
+      "score": 5,
+      "text": "War thunder is like having an abusive fat girlfriend that shits on your face every day and you can't escape it because you already put too mush money in to it. Overall it is a fun game that may or may not give you suicidal thoughts every time you play it, but DO NOT play Germany ground cause your teammates are FUCKING BRAIN DEAD. 10/10 game",
+      "date": "2026-12-08T11:25:34.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199172095703/recommended/236390/",
+      "helpful": 0
+    },
+    {
+      "id": "243978504",
+      "score": 1,
+      "text": "BVVD piece of sh1t",
+      "date": "2026-12-17T06:27:48.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198194343310/recommended/236390/",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/236390/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=236390&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

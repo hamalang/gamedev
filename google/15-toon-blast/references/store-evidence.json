@@ -1,0 +1,447 @@
+{
+  "key": "android-net.peakgames.toonblast",
+  "platform": "android",
+  "id": "net.peakgames.toonblast",
+  "rank": 15,
+  "title": "Toon Blast",
+  "developer": "Peak",
+  "genre": [
+    "Puzzle"
+  ],
+  "store_url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&hl=en&gl=us",
+  "icon": "https://play-lh.googleusercontent.com/j3O3Pyk08XAv4iA4p-Irerfos8g-tLxQ3r42zlScMRsjjgnyQGeE1mqcH3aSY9wA2k6l8fBqpqEaIQfIG2gLLQ",
+  "images": [
+    "https://play-lh.googleusercontent.com/-27S5k4d6GGZYSJudemCX1B5n8w6ZbKCCkYo2uCeMwGozggn9mcsAybu1zjsKgzgs1YXz2gXQzb8snYjuoqL1Lw",
+    "https://play-lh.googleusercontent.com/MTquim-dT2HDAwxqzk7i2fqlzAt9QpwCgPZhhz2Rc8bc99AdIx7twtHSRWTvuNTo6htC6Xgdva3OU3-PJ4-WVQ",
+    "https://play-lh.googleusercontent.com/XUShi312Uva64M6TlmrgouAULKTCqaajr6cMzkQByUqqwNS0Apx8OiYEx7sIxSiFK_uTr4bisuUSSTfWvUGueNU",
+    "https://play-lh.googleusercontent.com/59uvqctjbNmosr54ogEIPPxNx_11gGWEIAV3U-ACH4FZduHgixQvBdY449SFfMt818GI8imFKaNGEzCpGfrs"
+  ],
+  "description": "From the creators of Toy Blast comes the ultimate puzzle game with unique gameplay and endless fun!\n\nEnter the crazy cartoon world starring Cooper Cat, Wally Wolf, Bruno Bear and enjoy loads of whacky and challenging levels! Blast cubes and create powerful combos to pass levels. Solve puzzles to help the Toon gang as they travel around magical worlds! \n\nJoin the wildest adventure of your life and have a BLAST!\n\nFEATURES:\n\n● Complete tons of challenging levels and unlock new episodes!\n● Play with unique game objectives and dozens of entertaining obstacles!\n● Unlock whacky boosters to blast your way to the next level!\n● Collect stars by completing levels to win awesome rewards!\n● Create your own team & compete with others to rule the puzzle world! \n● Receive lives from your teammates to keep on playing! \n● Sync your game easily between your phone and tablet!\n● Easy and fun to play yet challenging to master!",
+  "version": "24640",
+  "updated": "2026-12-04T14:44:38.000Z",
+  "release_date": "Aug 25, 2017",
+  "rating": 4.633246,
+  "rating_count": 4695853,
+  "price": 0,
+  "currency": "USD",
+  "installs": "100,000,000+",
+  "offers_iap": true,
+  "iap_range": "$0.49 - $199.99 per item",
+  "contains_ads": true,
+  "content_rating": "Everyone",
+  "review_method": "Google Play 英文/美国请求参数，按最新排序最多 50 条；语言、地区和服务端筛选影响样本。",
+  "reviews": [
+    {
+      "id": "8668cdcf-d9d9-488e-a4c7-046e8b6e6aca",
+      "score": 5,
+      "text": "Awesome rewards",
+      "date": "2026-12-16T20:47:17.720Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=8668cdcf-d9d9-488e-a4c7-046e8b6e6aca",
+      "helpful": 0
+    },
+    {
+      "id": "c479593d-c8c4-447f-8fe3-f08bee5d028d",
+      "score": 1,
+      "text": "This used to be a great game to play, relaxing and fun. As many others have commented, it's now impossible to get past levels if you play as a free game, there's little progress and it's just become very frustrating. Please pay attention to the reviews and make it easier, I'm even happy to watch ads for more lives but that's stopped being an option most of the time.",
+      "date": "2026-12-16T20:10:14.557Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=c479593d-c8c4-447f-8fe3-f08bee5d028d",
+      "helpful": 3
+    },
+    {
+      "id": "6a9fa8f5-34fb-427a-a4e5-2a7a74f0c696",
+      "score": 5,
+      "text": "I play when I'm trying to wind down",
+      "date": "2026-12-16T19:48:36.450Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=6a9fa8f5-34fb-427a-a4e5-2a7a74f0c696",
+      "helpful": 0
+    },
+    {
+      "id": "7fff40ce-ca30-4ab9-ab77-48d0edb0b3aa",
+      "score": 1,
+      "text": "Do you like pop ups? Then this is the game for you! I counted recently. About 10 pop ups asking you to buy things before you can play, then one per level for another 5 levels. Oh and this happens every single day. Unlock a mini game you've played before? Unskippable tutorial. The hand holding and self ads in this game are UNREAL",
+      "date": "2026-12-16T17:53:45.826Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=7fff40ce-ca30-4ab9-ab77-48d0edb0b3aa",
+      "helpful": 0
+    },
+    {
+      "id": "278b26f2-a163-4516-ba97-0a657dc63e72",
+      "score": 5,
+      "text": "Great to lift a mind for while waiting!",
+      "date": "2026-12-16T15:40:01.941Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=278b26f2-a163-4516-ba97-0a657dc63e72",
+      "helpful": 0
+    },
+    {
+      "id": "e8fb9462-fc90-470a-a2e6-9b3958dae737",
+      "score": 5,
+      "text": "Fun bright graphics, enjoyable to play!! Great way to exercise the brain. Great app!!",
+      "date": "2026-12-16T13:59:26.590Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=e8fb9462-fc90-470a-a2e6-9b3958dae737",
+      "helpful": 0
+    },
+    {
+      "id": "3bebdb90-9c5d-4543-832c-abc68d23fd63",
+      "score": 5,
+      "text": "Best",
+      "date": "2026-12-16T10:49:41.904Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=3bebdb90-9c5d-4543-832c-abc68d23fd63",
+      "helpful": 0
+    },
+    {
+      "id": "df61820c-1984-47bf-a122-e5050b209aca",
+      "score": 5,
+      "text": "nice",
+      "date": "2026-12-16T09:02:08.856Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=df61820c-1984-47bf-a122-e5050b209aca",
+      "helpful": 0
+    },
+    {
+      "id": "c539d34d-2b26-40ba-b2c0-0abfbb43ae82",
+      "score": 5,
+      "text": "very entertaining game",
+      "date": "2026-12-16T03:31:16.219Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=c539d34d-2b26-40ba-b2c0-0abfbb43ae82",
+      "helpful": 0
+    },
+    {
+      "id": "25a55b63-57b9-49bf-9fd1-4e804369842d",
+      "score": 5,
+      "text": "very nice level design, one of its kind",
+      "date": "2026-12-16T03:03:58.453Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=25a55b63-57b9-49bf-9fd1-4e804369842d",
+      "helpful": 0
+    },
+    {
+      "id": "b31f72a7-0dd9-49fb-858a-306da298daf9",
+      "score": 5,
+      "text": "very enjoyable game with cannon blast interesting to see wether u can earn or not?",
+      "date": "2026-12-16T02:17:34.448Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=b31f72a7-0dd9-49fb-858a-306da298daf9",
+      "helpful": 0
+    },
+    {
+      "id": "79b3e1b6-9a1b-43bb-8178-0b894d385c3a",
+      "score": 5,
+      "text": "this is the best game that I have ever played mm",
+      "date": "2026-12-16T01:37:18.793Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=79b3e1b6-9a1b-43bb-8178-0b894d385c3a",
+      "helpful": 0
+    },
+    {
+      "id": "bc8ee7af-abbe-4ba4-9391-f6aaf093869c",
+      "score": 1,
+      "text": "how to reset the game quickly? I can't wait for 30 days just to reset game account. bug: videos freeze and does not play when you watch ads. clicking ads and then jumping back to the app will restart the game.",
+      "date": "2026-12-16T00:59:20.512Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=bc8ee7af-abbe-4ba4-9391-f6aaf093869c",
+      "helpful": 1
+    },
+    {
+      "id": "fee92d6c-e2db-47c6-ac1a-dcf5623c70d3",
+      "score": 5,
+      "text": "cool",
+      "date": "2026-12-16T00:42:06.488Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=fee92d6c-e2db-47c6-ac1a-dcf5623c70d3",
+      "helpful": 0
+    },
+    {
+      "id": "abf6a9a4-9920-4de9-b95d-46bbd2454f97",
+      "score": 5,
+      "text": "I'm playing this game since 2018 , near 9 years ! this game is part of my life ... it's not available in Iran and we have to play with VPN!",
+      "date": "2026-12-15T23:23:34.986Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=abf6a9a4-9920-4de9-b95d-46bbd2454f97",
+      "helpful": 0
+    },
+    {
+      "id": "d7b2d13c-1d24-4df0-9244-57822fcd92c9",
+      "score": 5,
+      "text": "adventure",
+      "date": "2026-12-15T21:18:06.282Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=d7b2d13c-1d24-4df0-9244-57822fcd92c9",
+      "helpful": 0
+    },
+    {
+      "id": "a4e037d1-26d1-4caa-af24-08971ce36c67",
+      "score": 4,
+      "text": "Really nice game to play.",
+      "date": "2026-12-15T20:02:35.229Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=a4e037d1-26d1-4caa-af24-08971ce36c67",
+      "helpful": 0
+    },
+    {
+      "id": "50dc8df6-f4e2-4b15-90ce-49bed08957ef",
+      "score": 4,
+      "text": "nice game",
+      "date": "2026-12-15T18:51:31.867Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=50dc8df6-f4e2-4b15-90ce-49bed08957ef",
+      "helpful": 0
+    },
+    {
+      "id": "fed49066-a7d1-405e-9528-f48db2d4c42e",
+      "score": 5,
+      "text": "excellent",
+      "date": "2026-12-15T17:38:31.489Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=fed49066-a7d1-405e-9528-f48db2d4c42e",
+      "helpful": 0
+    },
+    {
+      "id": "262a26ed-ab27-4ef9-b477-bf2cb22f0c4f",
+      "score": 5,
+      "text": "Great fun",
+      "date": "2026-12-15T15:52:56.830Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=262a26ed-ab27-4ef9-b477-bf2cb22f0c4f",
+      "helpful": 0
+    },
+    {
+      "id": "1a2566d1-ce91-42d3-b6c3-bef861c3c407",
+      "score": 3,
+      "text": "The game doesn't seem to be that bad. But i'm still have to figure out what the symbols do to make it more fun",
+      "date": "2026-12-15T14:54:44.267Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=1a2566d1-ce91-42d3-b6c3-bef861c3c407",
+      "helpful": 0
+    },
+    {
+      "id": "0dfc0a55-af8c-4837-ab7c-62b7683e7580",
+      "score": 5,
+      "text": "I like to see your face 🎃",
+      "date": "2026-12-15T14:32:14.500Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=0dfc0a55-af8c-4837-ab7c-62b7683e7580",
+      "helpful": 0
+    },
+    {
+      "id": "c2e6b9a1-9b25-4240-bf9a-e1d2efae6b9b",
+      "score": 2,
+      "text": "Best game ever! But rather stingy with the gold coins. I'm changing my review. The game is becoming glitchier and glitchier by the day. Many times the game just closed down and I lost my magic disco and I restarted but lost my progress on the level. Oh, and that champions league stuff? Please why is there no option to opt out? I just had to uninstall the game.",
+      "date": "2026-12-15T13:27:10.221Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=c2e6b9a1-9b25-4240-bf9a-e1d2efae6b9b",
+      "helpful": 1
+    },
+    {
+      "id": "5432b7bc-8474-4cb9-a4be-180fb840907c",
+      "score": 5,
+      "text": "great game",
+      "date": "2026-12-15T12:59:12.544Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=5432b7bc-8474-4cb9-a4be-180fb840907c",
+      "helpful": 0
+    },
+    {
+      "id": "19bf4421-d97d-4b63-b6d3-b1bd0201be11",
+      "score": 5,
+      "text": "good game",
+      "date": "2026-12-15T12:04:16.400Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=19bf4421-d97d-4b63-b6d3-b1bd0201be11",
+      "helpful": 0
+    },
+    {
+      "id": "96ef6349-38d2-49a3-ba54-9ae8222a5a22",
+      "score": 5,
+      "text": "fun and passes the time",
+      "date": "2026-12-15T09:56:54.714Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=96ef6349-38d2-49a3-ba54-9ae8222a5a22",
+      "helpful": 0
+    },
+    {
+      "id": "a4263dfc-4c43-4d39-91fc-cb838d537701",
+      "score": 4,
+      "text": "சூப்பர்",
+      "date": "2026-12-15T08:33:17.170Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=a4263dfc-4c43-4d39-91fc-cb838d537701",
+      "helpful": 0
+    },
+    {
+      "id": "0ea92bbb-91f1-4949-b310-9635ffcd3fd4",
+      "score": 5,
+      "text": "🤩",
+      "date": "2026-12-15T05:01:14.609Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=0ea92bbb-91f1-4949-b310-9635ffcd3fd4",
+      "helpful": 0
+    },
+    {
+      "id": "b12e6106-eef6-45bc-9050-e836971f6bde",
+      "score": 5,
+      "text": "Very Fun and Colorful 💣",
+      "date": "2026-12-15T02:54:24.913Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=b12e6106-eef6-45bc-9050-e836971f6bde",
+      "helpful": 0
+    },
+    {
+      "id": "cadfb2d9-5eca-42d9-867d-704da9627e5c",
+      "score": 5,
+      "text": "I love playing this game, it's very entertaining",
+      "date": "2026-12-15T01:31:22.378Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=cadfb2d9-5eca-42d9-867d-704da9627e5c",
+      "helpful": 0
+    },
+    {
+      "id": "efa9ae99-c644-4717-93ff-4d6b028f1888",
+      "score": 1,
+      "text": "fun, but so extremely predatory and scummy.",
+      "date": "2026-12-15T01:20:55.660Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=efa9ae99-c644-4717-93ff-4d6b028f1888",
+      "helpful": 0
+    },
+    {
+      "id": "2546e2cc-7d1a-4832-9829-e9a79ca4ab5d",
+      "score": 1,
+      "text": "payments come thru the next day and I lose my position",
+      "date": "2026-12-15T01:04:09.827Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=2546e2cc-7d1a-4832-9829-e9a79ca4ab5d",
+      "helpful": 0
+    },
+    {
+      "id": "608c1b3d-0ded-4e62-8ac3-87e4f90917a3",
+      "score": 5,
+      "text": "Good game to play, pretty easy if you are new to it rewards are good",
+      "date": "2026-12-14T20:27:36.644Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=608c1b3d-0ded-4e62-8ac3-87e4f90917a3",
+      "helpful": 0
+    },
+    {
+      "id": "75da9cf7-6071-410a-8cac-7e3fc11a6a37",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-14T18:29:14.757Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=75da9cf7-6071-410a-8cac-7e3fc11a6a37",
+      "helpful": 0
+    },
+    {
+      "id": "d43eb5f5-7f84-49d5-91ef-773cedaf9d05",
+      "score": 5,
+      "text": "great game on freecash",
+      "date": "2026-12-14T16:18:14.670Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=d43eb5f5-7f84-49d5-91ef-773cedaf9d05",
+      "helpful": 0
+    },
+    {
+      "id": "e248d8dc-2562-43cc-8e87-e1d5b54776be",
+      "score": 5,
+      "text": "So much fun to travel with Bruno and pals! 😁",
+      "date": "2026-12-14T13:35:00.282Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=e248d8dc-2562-43cc-8e87-e1d5b54776be",
+      "helpful": 0
+    },
+    {
+      "id": "dd12f415-e852-455d-b83a-92e78f207886",
+      "score": 5,
+      "text": "make easier",
+      "date": "2026-12-14T10:29:13.898Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=dd12f415-e852-455d-b83a-92e78f207886",
+      "helpful": 0
+    },
+    {
+      "id": "24e67177-9fd8-4fe0-bf7c-518c95affa9e",
+      "score": 1,
+      "text": "I am editing my review as of 14Dec2026: every level now in this game is a struggle and unless you pay or buy coins it will take you days and even weeks to pass a single level.. 8 years now and I used to enjoy it coz it's fun and relaxing but now every level is a money trap and it gets annoying and frustrating that playing will made you think twice coz instead of relaxing it's getting super stressful.",
+      "date": "2026-12-14T03:51:12.550Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=24e67177-9fd8-4fe0-bf7c-518c95affa9e",
+      "helpful": 5
+    },
+    {
+      "id": "3f171335-547a-4cbf-b2bc-7f743feaf147",
+      "score": 5,
+      "text": "Great game",
+      "date": "2026-12-13T19:54:53.982Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=3f171335-547a-4cbf-b2bc-7f743feaf147",
+      "helpful": 0
+    },
+    {
+      "id": "93980a89-fecf-4967-a986-cb88000c6cca",
+      "score": 5,
+      "text": "cute little game intriguing graphics are amazing I definitely love this little game",
+      "date": "2026-12-13T19:12:56.605Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=93980a89-fecf-4967-a986-cb88000c6cca",
+      "helpful": 0
+    },
+    {
+      "id": "00752164-5156-40cf-b06a-e678ca08d416",
+      "score": 5,
+      "text": "nice",
+      "date": "2026-12-13T17:56:58.771Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=00752164-5156-40cf-b06a-e678ca08d416",
+      "helpful": 0
+    },
+    {
+      "id": "9b3d27d8-bbe0-4bf2-854b-c3b3fefd8deb",
+      "score": 5,
+      "text": "good but I want to update the game",
+      "date": "2026-12-13T17:56:35.740Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=9b3d27d8-bbe0-4bf2-854b-c3b3fefd8deb",
+      "helpful": 0
+    },
+    {
+      "id": "38a508e5-9372-4cbb-8df5-8ed70b660004",
+      "score": 4,
+      "text": "not bad , good to kill time",
+      "date": "2026-12-13T16:46:56.744Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=38a508e5-9372-4cbb-8df5-8ed70b660004",
+      "helpful": 0
+    },
+    {
+      "id": "17cda317-74d0-425e-8522-cacbbe0c50ec",
+      "score": 5,
+      "text": "awesome 👌 game , need more coins to add",
+      "date": "2026-12-13T15:57:35.276Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=17cda317-74d0-425e-8522-cacbbe0c50ec",
+      "helpful": 0
+    },
+    {
+      "id": "4689695c-8399-407d-b1a9-d47164b8fbf1",
+      "score": 1,
+      "text": "this is an obvious pay to win game. if you spend 6 or more lives trying to pass one level then have the same struggle for the next level just to make your progress. yeah. theyre tring to squeeze money out of you. dont play if using a rewards apps. you will not reach too many milestones. :( [add on] still no improvement. just spent 2 days stuck on the same level. 12 lives. 250 is def not passable without having coins to complete the level.",
+      "date": "2026-12-13T14:43:23.140Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=4689695c-8399-407d-b1a9-d47164b8fbf1",
+      "helpful": 8
+    },
+    {
+      "id": "ebb0ae6a-fc8a-45c7-8b04-a1e7dc51d838",
+      "score": 5,
+      "text": "it's a wander full game",
+      "date": "2026-12-13T14:30:39.713Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=ebb0ae6a-fc8a-45c7-8b04-a1e7dc51d838",
+      "helpful": 0
+    },
+    {
+      "id": "82d7ba60-756b-4b7f-ab5f-c3b9d3c28eb3",
+      "score": 5,
+      "text": "very good .tanks",
+      "date": "2026-12-13T14:13:16.637Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=82d7ba60-756b-4b7f-ab5f-c3b9d3c28eb3",
+      "helpful": 0
+    },
+    {
+      "id": "9feee6ae-56d4-4035-b887-3b6b3163459a",
+      "score": 5,
+      "text": "good ine",
+      "date": "2026-12-13T12:33:46.450Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=9feee6ae-56d4-4035-b887-3b6b3163459a",
+      "helpful": 0
+    },
+    {
+      "id": "33ccfea7-4876-476f-9f48-5758ef95d28b",
+      "score": 1,
+      "text": "Now playing 9 yrs- The game has barely improved. New Gnomes event sucks!! With each update the game is becoming less desirable to play. You are almost punished for reaching the Championship level because all reward challenges require double stars or anchors to win anything. It's just not worth it or fun anymore. The tournament earnings are now trash to the point my teammates rarely play! I have been playing for about 5 yrs, and no longer want to because the rewards do not match the challenge.",
+      "date": "2026-12-13T11:17:51.383Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=33ccfea7-4876-476f-9f48-5758ef95d28b",
+      "helpful": 94
+    },
+    {
+      "id": "4e0a2fab-7181-40b1-9fbb-29e81cec2cd4",
+      "score": 5,
+      "text": "addicting",
+      "date": "2026-12-13T11:15:02.590Z",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&reviewId=4e0a2fab-7181-40b1-9fbb-29e81cec2cd4",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "AppBrain 美国游戏畅销榜（第三方）",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_grossing/game/us"
+    },
+    {
+      "label": "Google Play 官方商店与评论",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&hl=en&gl=us"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

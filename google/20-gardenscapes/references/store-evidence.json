@@ -1,0 +1,447 @@
+{
+  "key": "android-com.playrix.gardenscapes",
+  "platform": "android",
+  "id": "com.playrix.gardenscapes",
+  "rank": 20,
+  "title": "Gardenscapes",
+  "developer": "Playrix",
+  "genre": [
+    "Casual"
+  ],
+  "store_url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&hl=en&gl=us",
+  "icon": "https://play-lh.googleusercontent.com/C5Yp55qwwU8zJAkfO9DQTtHauJcmQgMM59HH8odxPM6KlHiqO6WY9jZsWnIN1k3pfgwo2o3e3ygiizwHSIPbY-w",
+  "images": [
+    "https://play-lh.googleusercontent.com/35B0ljIOTAB3oBRgQYMwhlBp4MBR1T2YsIzxdXWIZVCOQv5OyQkQFxDJGK9wVOabMG9bL8SDMt4iCFvLk4iQGnY",
+    "https://play-lh.googleusercontent.com/uHoccSaatOMEv2DhLPnu1uEUd44BmZrsffPt-On_rCxb5kF8sulFv76jdD29AzByYaKPMnqqQprzDgvMIb1m0A",
+    "https://play-lh.googleusercontent.com/OePdUeeTsnqOncqmG6TIwY3BuuadQR09AzlKyYIPeZk6StZfpyu2zhJ27KKbxrBXAHyc-2IwQ98M3eNZ8KpDkw",
+    "https://play-lh.googleusercontent.com/PAa2PgN2HdEQbE4yNlH-fkRe1h39TvQ-XuX9yp5vAm1N0PEjgEtDw-pzVzU-zLz36UXYDldrh1bK-FTtZzJW"
+  ],
+  "description": "Welcome to Gardenscapes, the first game from the Playrix Scapes™ series! Make match-3 combinations and bring coziness and beauty to every corner of your garden.\n\nSolve fun puzzles, restore and explore new areas of the garden, and meet new friends in every chapter of the exciting storyline. Austin the butler is ready to welcome you to a world of incredible adventures!\n\nGame Features:\n● Gameplay loved by millions of players! Make match-3 combinations and decorate your garden while enjoying an entertaining story!\n● Over 16,000 captivating levels with explosive power-ups, useful boosters, and cool elements.\n● Exciting events! Embark on fascinating Expeditions, compete against other players in different challenges, and win awesome prizes!\n● One-of-a-kind garden areas with unique layouts, from fountain ensembles to island landscapes.\n● Loads of fun characters: meet Austin's friends and neighbors!\n● Adorable pets that will become your faithful companions!\n\nPlay with your Facebook friends, or make new friends in the game community!\n\nGardenscapes is free to play, but some in-game elements (including randomized items) can be purchased for real money.\n\nA Wi-Fi or internet connection is not required to play.\n *An internet connection is required to access competitions and additional features.\n\nDo you like Gardenscapes? Follow us!\nFacebook: https://www.facebook.com/Gardenscapes\nInstagram: https://www.instagram.com/gardenscapes_mobile/\n\nNeed to report an issue or ask a question? Contact Player Support through the game by going to Settings > Help and Support. If you can't access the game, use the web chat by clicking the chat icon in the lower right corner of our website: https://playrix.helpshift.com/hc/en/5-gardenscapes/\n\nTerms of Use: https://playrix.com/terms/index_en.html\n\nPrivacy Policy: https://playrix.com/privacy/index_en.html",
+  "version": "10.1.0",
+  "updated": "2026-12-17T08:24:45.000Z",
+  "release_date": "Aug 24, 2016",
+  "rating": 4.7569566,
+  "rating_count": 13395282,
+  "price": 0,
+  "currency": "USD",
+  "installs": "500,000,000+",
+  "offers_iap": true,
+  "iap_range": "$0.49 - $99.99 per item",
+  "contains_ads": false,
+  "content_rating": "Everyone",
+  "review_method": "Google Play 英文/美国请求参数，按最新排序最多 50 条；语言、地区和服务端筛选影响样本。",
+  "reviews": [
+    {
+      "id": "cef2dd91-6964-4198-8841-741a2d733876",
+      "score": 3,
+      "text": "ok",
+      "date": "2026-12-16T22:49:37.445Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=cef2dd91-6964-4198-8841-741a2d733876",
+      "helpful": 0
+    },
+    {
+      "id": "f737e6aa-be95-49b1-80c1-6fe11ae57933",
+      "score": 4,
+      "text": "would give 5* but the latest update has made it so hard to complete levels",
+      "date": "2026-12-16T20:55:39.422Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=f737e6aa-be95-49b1-80c1-6fe11ae57933",
+      "helpful": 0
+    },
+    {
+      "id": "2cfd4363-9745-4370-8dc6-d3d7330f9d90",
+      "score": 5,
+      "text": "سلاو",
+      "date": "2026-12-16T19:17:11.871Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=2cfd4363-9745-4370-8dc6-d3d7330f9d90",
+      "helpful": 0
+    },
+    {
+      "id": "acf6717a-7b51-4e3b-94c1-7668220b06f7",
+      "score": 5,
+      "text": "very addictive and fun",
+      "date": "2026-12-16T17:51:46.101Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=acf6717a-7b51-4e3b-94c1-7668220b06f7",
+      "helpful": 0
+    },
+    {
+      "id": "245928bb-17a2-4ce8-aa01-4ede1ae2141c",
+      "score": 4,
+      "text": "nice",
+      "date": "2026-12-16T17:01:59.880Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=245928bb-17a2-4ce8-aa01-4ede1ae2141c",
+      "helpful": 0
+    },
+    {
+      "id": "fe285615-9bcd-40f6-9447-a77aded04b5e",
+      "score": 5,
+      "text": "Good Gemin",
+      "date": "2026-12-16T16:57:58.414Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=fe285615-9bcd-40f6-9447-a77aded04b5e",
+      "helpful": 0
+    },
+    {
+      "id": "7446d9ac-dea0-409b-a31c-de09c551fc74",
+      "score": 1,
+      "text": "they took away my expedition and gemstones and replaced it with date night, only with certain players. Now I'm left with the boring part of the game.",
+      "date": "2026-12-16T16:30:10.564Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=7446d9ac-dea0-409b-a31c-de09c551fc74",
+      "helpful": 0
+    },
+    {
+      "id": "1e5b20b9-6e59-4ce0-83a0-64b4e7f3428b",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-16T14:05:10.410Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=1e5b20b9-6e59-4ce0-83a0-64b4e7f3428b",
+      "helpful": 0
+    },
+    {
+      "id": "660af5fd-bb15-46c5-9ce5-80d6fbb03427",
+      "score": 1,
+      "text": "after played level 18179 for this game,i decide to uninstall this game. before this i just play this game before i get a sleep. but now i cannot sleep when i played this game because they changed all the bomb to make the game more hard and need you to buy more coins. so sorry fckgardenscapes . i uninstall now.. hahaha.",
+      "date": "2026-12-16T13:27:37.335Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=660af5fd-bb15-46c5-9ce5-80d6fbb03427",
+      "helpful": 0
+    },
+    {
+      "id": "8d47d184-22be-442f-a1ca-338869337911",
+      "score": 5,
+      "text": "my favourite game ♥️ Have a great time playing the game and stay informed.",
+      "date": "2026-12-16T13:12:15.487Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=8d47d184-22be-442f-a1ca-338869337911",
+      "helpful": 1
+    },
+    {
+      "id": "b2104cc5-1de0-4dfd-901f-977af6a51696",
+      "score": 5,
+      "text": "Gurdeep Singh abohar",
+      "date": "2026-12-16T12:56:00.757Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=b2104cc5-1de0-4dfd-901f-977af6a51696",
+      "helpful": 0
+    },
+    {
+      "id": "f09bf60c-82e3-4eb9-b5d7-9809c5b0a979",
+      "score": 5,
+      "text": "nurislam",
+      "date": "2026-12-16T12:13:36.656Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=f09bf60c-82e3-4eb9-b5d7-9809c5b0a979",
+      "helpful": 0
+    },
+    {
+      "id": "e978cdfa-50ad-40e6-9914-476951763a4c",
+      "score": 5,
+      "text": "garden escape is a super fun game",
+      "date": "2026-12-16T11:31:21.738Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=e978cdfa-50ad-40e6-9914-476951763a4c",
+      "helpful": 0
+    },
+    {
+      "id": "06d22143-7823-49b6-8431-2a5d93506d33",
+      "score": 5,
+      "text": "Awesome game",
+      "date": "2026-12-16T11:17:17.559Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=06d22143-7823-49b6-8431-2a5d93506d33",
+      "helpful": 0
+    },
+    {
+      "id": "7ac9f361-0333-458c-baae-a44240c7cbbb",
+      "score": 5,
+      "text": "😊😊😊",
+      "date": "2026-12-16T09:56:23.830Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=7ac9f361-0333-458c-baae-a44240c7cbbb",
+      "helpful": 0
+    },
+    {
+      "id": "2a20426b-508b-448d-bcf3-b265c8558923",
+      "score": 1,
+      "text": "don't get this game. even if you spend a little money, it won't let you get any further. you have to spend allot........ IN MY OPINION",
+      "date": "2026-12-16T09:26:10.230Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=2a20426b-508b-448d-bcf3-b265c8558923",
+      "helpful": 0
+    },
+    {
+      "id": "b8beb616-36bd-425b-a193-eb7ef04e52a3",
+      "score": 5,
+      "text": "good game and fun 😀👍✨",
+      "date": "2026-12-16T09:09:57.458Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=b8beb616-36bd-425b-a193-eb7ef04e52a3",
+      "helpful": 0
+    },
+    {
+      "id": "e2fe8c70-6844-441c-b403-62373dc11f88",
+      "score": 2,
+      "text": "It is a great game but I don't like the new updates with the designs. Please bring back the old designs and also there used to be animated avatars please please bring back those and also the old boosters-gloves and rake. Please can't keep playing with this new rubbish update. Edit: You guys really!!! what is wrong with you developers???why are you making this game so much worse!!!!? I am changing it to 1 star now it will only go up if change it back to old gardenscapes!! Seriously what r u doing",
+      "date": "2026-12-16T08:16:48.481Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=e2fe8c70-6844-441c-b403-62373dc11f88",
+      "helpful": 8
+    },
+    {
+      "id": "1e78c40d-f0b0-4c76-bf73-b49b14c3e5b9",
+      "score": 5,
+      "text": "great great game",
+      "date": "2026-12-16T07:29:50.898Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=1e78c40d-f0b0-4c76-bf73-b49b14c3e5b9",
+      "helpful": 0
+    },
+    {
+      "id": "7aeef070-8dc7-4ac6-a652-f8b5618b3c88",
+      "score": 5,
+      "text": "vice game",
+      "date": "2026-12-16T07:18:21.547Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=7aeef070-8dc7-4ac6-a652-f8b5618b3c88",
+      "helpful": 0
+    },
+    {
+      "id": "bf5886f0-11c9-4790-8aa1-fb4f30439c6d",
+      "score": 5,
+      "text": "ITS OK",
+      "date": "2026-12-16T07:02:35.178Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=bf5886f0-11c9-4790-8aa1-fb4f30439c6d",
+      "helpful": 0
+    },
+    {
+      "id": "0f1d89f3-9e04-4610-92c4-de24d022d6b0",
+      "score": 5,
+      "text": "so good",
+      "date": "2026-12-16T05:53:24.960Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=0f1d89f3-9e04-4610-92c4-de24d022d6b0",
+      "helpful": 0
+    },
+    {
+      "id": "0bbd4491-3a35-40a4-9794-6640716adb2c",
+      "score": 1,
+      "text": "Absolutely NOTHING like what was advertised...... AND ads stated this had NO ADS 🤣🤣 There ads, LOTS of them.....will be unistalling",
+      "date": "2026-12-16T04:44:47.866Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=0bbd4491-3a35-40a4-9794-6640716adb2c",
+      "helpful": 0
+    },
+    {
+      "id": "9f184f2e-0341-4bbc-b313-f037573884ba",
+      "score": 1,
+      "text": "stuck on spread the jam tutorial stage, the bomb falls one row below and game will not let me use the bomb please fix it",
+      "date": "2026-12-16T00:37:58.934Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=9f184f2e-0341-4bbc-b313-f037573884ba",
+      "helpful": 0
+    },
+    {
+      "id": "31744a34-88f3-46dc-9c26-0eb6baad14e3",
+      "score": 2,
+      "text": "I really liked this game a year ago. Too much has changed and I've dropped down the stars. Now to remove it. another year later, fun ads in other games and a loud one on YouTube convinced me to try this game again. it has changed, but not like the ads promised! less stars again.",
+      "date": "2026-12-15T22:56:38.566Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=31744a34-88f3-46dc-9c26-0eb6baad14e3",
+      "helpful": 0
+    },
+    {
+      "id": "f8393293-77e4-4fcb-95fc-9f54c1ba85fe",
+      "score": 5,
+      "text": "love this game enjoy playing check out my score.",
+      "date": "2026-12-15T22:15:21.710Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=f8393293-77e4-4fcb-95fc-9f54c1ba85fe",
+      "helpful": 0
+    },
+    {
+      "id": "23093f1b-fe55-4491-8ed2-eaca73afb70a",
+      "score": 5,
+      "text": "nice game",
+      "date": "2026-12-15T21:25:32.633Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=23093f1b-fe55-4491-8ed2-eaca73afb70a",
+      "helpful": 0
+    },
+    {
+      "id": "11a80ece-8a25-468d-9fac-b6d5497f1019",
+      "score": 5,
+      "text": "this is very good game I love this game❤️",
+      "date": "2026-12-15T19:22:09.824Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=11a80ece-8a25-468d-9fac-b6d5497f1019",
+      "helpful": 0
+    },
+    {
+      "id": "160516ef-0813-4bf8-8bad-71498d731a10",
+      "score": 5,
+      "text": "good",
+      "date": "2026-12-15T18:47:32.130Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=160516ef-0813-4bf8-8bad-71498d731a10",
+      "helpful": 0
+    },
+    {
+      "id": "67f1ee93-fb5d-404f-b147-61eb911e73ab",
+      "score": 5,
+      "text": "Love it.",
+      "date": "2026-12-15T18:24:14.948Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=67f1ee93-fb5d-404f-b147-61eb911e73ab",
+      "helpful": 0
+    },
+    {
+      "id": "794647da-cbb7-481b-a74a-90115db641aa",
+      "score": 5,
+      "text": "interesting",
+      "date": "2026-12-15T16:31:44.188Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=794647da-cbb7-481b-a74a-90115db641aa",
+      "helpful": 0
+    },
+    {
+      "id": "ed4c9a7f-49a6-40d8-9a5e-09c510a98759",
+      "score": 5,
+      "text": "Good",
+      "date": "2026-12-15T15:01:07.833Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=ed4c9a7f-49a6-40d8-9a5e-09c510a98759",
+      "helpful": 0
+    },
+    {
+      "id": "50aff153-5b6b-461f-a41e-d66c8fe2c518",
+      "score": 5,
+      "text": "this game is too good",
+      "date": "2026-12-15T14:19:24.983Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=50aff153-5b6b-461f-a41e-d66c8fe2c518",
+      "helpful": 0
+    },
+    {
+      "id": "c9afdab4-e06a-4d8b-948f-b384930b37e5",
+      "score": 5,
+      "text": "is good",
+      "date": "2026-12-15T12:41:54.343Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=c9afdab4-e06a-4d8b-948f-b384930b37e5",
+      "helpful": 0
+    },
+    {
+      "id": "ffbec900-d1be-4e3d-8855-38908df75337",
+      "score": 1,
+      "text": "ewwwwwwwwwww",
+      "date": "2026-12-15T11:47:48.139Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=ffbec900-d1be-4e3d-8855-38908df75337",
+      "helpful": 0
+    },
+    {
+      "id": "d990a5e5-8d7e-4d4a-ac97-2eaf7a053f7c",
+      "score": 1,
+      "text": "बकवास",
+      "date": "2026-12-15T11:04:50.276Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=d990a5e5-8d7e-4d4a-ac97-2eaf7a053f7c",
+      "helpful": 0
+    },
+    {
+      "id": "8e490137-58ec-4dbd-93c1-0077010edfd0",
+      "score": 1,
+      "text": "Levels are way too hard to beat right off the bat.",
+      "date": "2026-12-15T10:59:33.767Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=8e490137-58ec-4dbd-93c1-0077010edfd0",
+      "helpful": 0
+    },
+    {
+      "id": "a533ca33-c7fd-4da5-9cd1-c966c956ba53",
+      "score": 5,
+      "text": "cool",
+      "date": "2026-12-15T10:21:27.391Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=a533ca33-c7fd-4da5-9cd1-c966c956ba53",
+      "helpful": 0
+    },
+    {
+      "id": "941580e9-3a1d-4885-903a-39dd59908a2d",
+      "score": 5,
+      "text": "Lovely game",
+      "date": "2026-12-15T09:20:00.620Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=941580e9-3a1d-4885-903a-39dd59908a2d",
+      "helpful": 0
+    },
+    {
+      "id": "00e19ea2-3f9b-4812-851d-a5099606826d",
+      "score": 2,
+      "text": "It's a fun game at first. Then they make it to where you can't pass certain levels. I spent a weeks worth of lives and still didn't pass the level. I'm going to find another game this one has lost my interest.",
+      "date": "2026-12-15T08:02:04.854Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=00e19ea2-3f9b-4812-851d-a5099606826d",
+      "helpful": 0
+    },
+    {
+      "id": "bac1e124-be74-457c-a002-b4cb44f33298",
+      "score": 1,
+      "text": "W.T.F is online game 🤡",
+      "date": "2026-12-15T06:29:20.833Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=bac1e124-be74-457c-a002-b4cb44f33298",
+      "helpful": 0
+    },
+    {
+      "id": "8d0ab86b-889f-4631-bbba-46389ea151af",
+      "score": 5,
+      "text": "wonderful",
+      "date": "2026-12-15T06:26:36.960Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=8d0ab86b-889f-4631-bbba-46389ea151af",
+      "helpful": 0
+    },
+    {
+      "id": "1b2731d0-9b17-4e1c-b3ae-8bdf2a587b36",
+      "score": 5,
+      "text": "great",
+      "date": "2026-12-15T06:26:13.522Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=1b2731d0-9b17-4e1c-b3ae-8bdf2a587b36",
+      "helpful": 0
+    },
+    {
+      "id": "0c9f8945-32ed-45de-974a-1c58ea9a4c7e",
+      "score": 5,
+      "text": "good game",
+      "date": "2026-12-15T06:17:39.750Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=0c9f8945-32ed-45de-974a-1c58ea9a4c7e",
+      "helpful": 0
+    },
+    {
+      "id": "61ce6827-cac5-4e2e-ac55-1ff4f96734d7",
+      "score": 5,
+      "text": "fun game no ads",
+      "date": "2026-12-15T03:37:43.250Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=61ce6827-cac5-4e2e-ac55-1ff4f96734d7",
+      "helpful": 0
+    },
+    {
+      "id": "c54ddcd8-dcb3-4140-ae17-993cc1a3ef10",
+      "score": 5,
+      "text": "I'm enjoying it but not the hackers who have been working to stop my progress. 24/7days and nights.",
+      "date": "2026-12-15T02:48:28.400Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=c54ddcd8-dcb3-4140-ae17-993cc1a3ef10",
+      "helpful": 1
+    },
+    {
+      "id": "2ebdb885-003a-4e59-9763-101bfff804d6",
+      "score": 4,
+      "text": "somewhat difficult to figure out",
+      "date": "2026-12-14T21:32:03.498Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=2ebdb885-003a-4e59-9763-101bfff804d6",
+      "helpful": 0
+    },
+    {
+      "id": "18647c25-ed10-49e5-be1c-9bbef603f155",
+      "score": 5,
+      "text": "love it",
+      "date": "2026-12-14T20:01:10.130Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=18647c25-ed10-49e5-be1c-9bbef603f155",
+      "helpful": 0
+    },
+    {
+      "id": "0d332ab5-2986-41b7-bef7-2a402f064c40",
+      "score": 5,
+      "text": "sangat asik bermain geam ini💞",
+      "date": "2026-12-14T19:54:49.888Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=0d332ab5-2986-41b7-bef7-2a402f064c40",
+      "helpful": 0
+    },
+    {
+      "id": "42bdcd17-7d69-498e-a0c7-be04c19234a3",
+      "score": 5,
+      "text": "good 😊💯",
+      "date": "2026-12-14T19:52:59.901Z",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&reviewId=42bdcd17-7d69-498e-a0c7-be04c19234a3",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "AppBrain 美国游戏畅销榜（第三方）",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_grossing/game/us"
+    },
+    {
+      "label": "Google Play 官方商店与评论",
+      "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&hl=en&gl=us"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

@@ -1,0 +1,105 @@
+{
+  "key": "steam-2357570",
+  "platform": "steam",
+  "id": "2357570",
+  "rank": 18,
+  "raw_rank": 19,
+  "title": "Overwatch®",
+  "developer": "Blizzard Entertainment, Inc.",
+  "genre": [
+    "Action",
+    "Free To Play"
+  ],
+  "store_url": "https://store.steampowered.com/app/2357570/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/32426bd27ad8b76d17a19452ffb56f327a1b7fec/header_alt_assets_24.jpg?t=1797461827",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/fbd8dbb613f199934a12b0c2ccbabb9cfdbd233a/ss_fbd8dbb613f199934a12b0c2ccbabb9cfdbd233a.1920x1080.jpg?t=1797461827",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/c48aa3d3379473f92df5f2665e1a28144900b1f8/ss_c48aa3d3379473f92df5f2665e1a28144900b1f8.1920x1080.jpg?t=1797461827",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/6cea8a8817ae0a8dd5198052ffeba742b1a90b8e/ss_6cea8a8817ae0a8dd5198052ffeba742b1a90b8e.1920x1080.jpg?t=1797461827",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/2830b5babd473e7e76fa522d4c1858386d3acfb1/ss_2830b5babd473e7e76fa522d4c1858386d3acfb1.1920x1080.jpg?t=1797461827"
+  ],
+  "description": "",
+  "short_description": "Overwatch®, A FUTURE WORTH FIGHTING FOR! Overwatch® is an always-on and ever-evolving free-to-play, team-based action game set in an optimistic future, where every match is the ultimate 5v5 or 6v6 battlefield brawl.",
+  "updated": null,
+  "release_date": "Aug 10, 2023",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 40576,
+  "peak_players": 50341,
+  "rating_summary": {
+    "num_reviews": 6,
+    "review_score": 5,
+    "review_score_desc": "Mixed",
+    "total_positive": 83,
+    "total_negative": 87,
+    "total_reviews": 170
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "243537285",
+      "score": 1,
+      "text": "I can't even link my account which already had a phone number on it. Wasn't able to get past the sms screen, was genuienly one of the most frustrating things I have ever tried to do with a game. Fuck you Blizzard",
+      "date": "2026-12-11T07:03:52.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199202292829/recommended/2357570/",
+      "helpful": 1
+    },
+    {
+      "id": "244011886",
+      "score": 5,
+      "text": "lmao, game is great but like any multiplayer focused game people are gonna get reallll mad when their bad",
+      "date": "2026-12-17T18:36:13.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198057233181/recommended/2357570/",
+      "helpful": 0
+    },
+    {
+      "id": "242598553",
+      "score": 1,
+      "text": "The suspension mechanic for being disconnected is utterly ridiculous. It would be understandable for competitive but for quick play it's the dumbest thing ever, if you disconnect twice in 24 hours you get an hour ban. To top it off the hitboxes are vastly inconsistent and the hero's aren't balanced accurately as they used to be, every new hero is a better version in every way of an OG.",
+      "date": "2026-11-29T13:39:02.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199207965991/recommended/2357570/",
+      "helpful": 0
+    },
+    {
+      "id": "241693786",
+      "score": 5,
+      "text": "8 years ago i met my girlfriend in this game and we still play it any chance we get. but now how do i accurately show my 1000+ hours played",
+      "date": "2026-11-25T12:53:59.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198043283984/recommended/2357570/",
+      "helpful": 0
+    },
+    {
+      "id": "242252245",
+      "score": 5,
+      "text": "This game is so good it enrages me whenever a hanzo shoots me",
+      "date": "2026-11-27T20:07:39.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198763765737/recommended/2357570/",
+      "helpful": 1
+    },
+    {
+      "id": "243380183",
+      "score": 1,
+      "text": "HURTS MY MENTAL",
+      "date": "2026-12-09T03:12:29.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199025186124/recommended/2357570/",
+      "helpful": 1
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/2357570/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=2357570&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

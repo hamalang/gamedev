@@ -1,0 +1,62 @@
+{
+  "key": "steam-2767030",
+  "platform": "steam",
+  "id": "2767030",
+  "rank": 13,
+  "raw_rank": 13,
+  "title": "Marvel Rivals",
+  "developer": "NetEase Games",
+  "genre": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Massively Multiplayer",
+    "Racing",
+    "RPG",
+    "Strategy",
+    "Free To Play"
+  ],
+  "store_url": "https://store.steampowered.com/app/2767030/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2e330e5bf94dc550c6d9af845a52ab5ddd86609d/ss_2e330e5bf94dc550c6d9af845a52ab5ddd86609d.1920x1080.jpg?t=1796983207",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/c62930c07ace6ae0951756c0b5ebbd1f57cec16f/ss_c62930c07ace6ae0951756c0b5ebbd1f57cec16f.1920x1080.jpg?t=1796983207",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/ee1c702df9e455152172d1db35947628c4f41dcf/ss_ee1c702df9e455152172d1db35947628c4f41dcf.1920x1080.jpg?t=1796983207",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/5536c2488eac9c2e478e12ba98cdc252ff328b6e/ss_5536c2488eac9c2e478e12ba98cdc252ff328b6e.1920x1080.jpg?t=1796983207"
+  ],
+  "description": "Marvel Rivals Season 11.5: Update OverviewAbout the GameMarvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continually evolving Marvel universe! A Deep and Varied Marvel RosterChoose from a vast array of fan-favorite and cult-classic Marvel Super Heroes and Super Villains from across the Avengers, Guardians of the Galaxy, X-Men, and many more from across the Marvel Multiverse. Fast and Fun 6v6 Action with Ever-Changing Game DynamicsWith intricate environments, fast-paced gameplay, and ever-changing battlefields, there's never a dull moment in Marvel Rivals! Battle as Super Heroes and Super Villains with incredible abilities and combine your powers to bring unexpected fun to the battlefield in a matter of seconds.Dynamic Hero SynergyCoordinate unique combinations between characters to ignite surprising Team-Up Skills! Unleash the synergy of combined superpowers and invent new tactics that can turn the tide of combat. Ride on Groot's back as Rocket Raccoon to take on your enemies as a dangerous duo, unleash Gamma energy as Hulk to charge Iron Man's armor for massive damage, and so much more! Creative Environment DestructionTear your way through iconic Marvel worlds across destructible environments! From Asgard to the Tokyo of 2099, use superpowers to alter these environments, reshape the terrain, and craft a strategic advantage on the battlefield! Take cover to dodge attacks or use makeshift weapons to strike down enemies. Players will find countless ways to utilize the environment to claim victory!Continually Evolving Universe and Robust Post-Launch UpdatesThe Marvel Multiverse brings infinite possibilities! Each seasonal drop will introduce new Super Heroes to the battlefield along with challenging and diverse maps! Unlock new content to implement across various gameplay strategies while experiencing thrilling action and endless possibilities in these adventurous team battles!",
+  "short_description": "Marvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continually evolving Marvel universe!",
+  "updated": null,
+  "release_date": "Dec 5, 2024",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 62035,
+  "peak_players": 69753,
+  "rating_summary": {
+    "num_reviews": 0,
+    "review_score": 0,
+    "review_score_desc": "No user reviews",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [],
+  "review_error": "Valve 未返回公开评价样本；见商店/社区讨论。",
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/2767030/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=2767030&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

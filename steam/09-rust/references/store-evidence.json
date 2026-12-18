@@ -1,0 +1,460 @@
+{
+  "key": "steam-252490",
+  "platform": "steam",
+  "id": "252490",
+  "rank": 9,
+  "raw_rank": 9,
+  "title": "Rust",
+  "developer": "Facepunch Studios",
+  "genre": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Massively Multiplayer",
+    "RPG"
+  ],
+  "store_url": "https://store.steampowered.com/app/252490/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/69dc23d53163b755e809a562a377bd276154c70e/ss_69dc23d53163b755e809a562a377bd276154c70e.1920x1080.jpg?t=1781536981"
+  ],
+  "description": "The only aim in Rust is to survive. Everything wants you to die - the island’s wildlife, other inhabitants, the environment, and other survivors. Do whatever it takes to last another night. Rust now enters its 13th year of continued expansion and has had over 395 content updates, with a guaranteed content patch every month. These include regular balance fixes, improvements to AI, and graphics, as well as updates to environments and the frequent addition of content such as new maps, more weapons, extra vehicles, and a plethora of utility items. Keep an eye out for regular seasonal events, as there’s always something interesting or dangerous (or both) happening on the island. Updates to the game include:Procedurally generated worlds with community map editor supportHost your own servers and with server-side modding supportTransportation: horses, modular cars, hot air balloons, helicopters, bikes, trains, boats, and moreBase Building and RaidingNew factions, enemies, and wildlifeAdvanced underwater areas to discoverComplex electrical, farming, and automation systemsNew monuments, terrain, and areas to exploreLarge overground and underground train networksMusical instruments and the ability to perform to playersMassive recent graphics upgrade and environment overhaulPrimitive game mode, siege weapons, and vehicles added New Jungle biome with more wild animals, missions, and monuments  2026 New addition: Modular boats, the deep sea, tropical islands, floating cities, and more!And much more to come throughout the year, including an update to the player’s character model, an apartment complex monument, more animals, and upgrades to the caves and tunnels !EXPLOREYou wake naked on a mysterious island, armed only with a rock and a torch. You’ll need to brave environmental dangers and deficiencies (from heat and cold to thirst and starvation), build a shelter, eat (or be eaten), and scavenge materials. Explore the island and its abandoned settlements, mysterious monuments, and the factions that occupy them. But, above all, watch out for other survivors… BUILDDesign and build bases to store your loot, defend your territory, and control the resources of the island. Research the tech tree, grow farms, command electricity, and commandeer various forms of transportation to traverse the island. Whatever it takes to get ahead.  SURVIVEThere are no rules in Rust but the ones you make for yourself. Craft tools, armour, and weapons to defend yourself. Cooperate with friends, make alliances, and build a settlement together. Explore the island and what’s happening in it, trade with other players, or prey on them, raiding their bases and taking their hard-won goods.",
+  "short_description": "The only aim in Rust is to survive. Everything wants you to die - the island’s wildlife, other inhabitants, the environment, and other survivors. Do whatever it takes to last another night.",
+  "updated": null,
+  "release_date": "Feb 8, 2018",
+  "price": 19.99,
+  "currency": "USD",
+  "is_free": false,
+  "players": 73318,
+  "peak_players": 111016,
+  "rating_summary": {
+    "num_reviews": 50,
+    "review_score": 8,
+    "review_score_desc": "Very Positive",
+    "total_positive": 463509,
+    "total_negative": 73316,
+    "total_reviews": 536825
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "242649502",
+      "score": 5,
+      "text": "this game is like running ur balls on glass but then getting a hot nurse to deal with it.",
+      "date": "2026-11-29T19:08:39.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199811588475/recommended/252490/",
+      "helpful": 95
+    },
+    {
+      "id": "243096366",
+      "score": 5,
+      "text": "After 3,000 hours in Rust, I can confidently say that no other game has given me an experience quite like this one. I've spent thousands of hours farming, building, raiding, getting raided, making friends, losing friends, getting betrayed, and occasionally questioning why I continue putting myself through the same cycle. But somewhere along the way, I realized that Rust was never really just a survival game. It was a social experiment, a psychological battlefield, and, in some strange way, a reflection of human nature.\r\nRust has taught me lessons that I genuinely didn't expect to learn from a video game. First and foremost: never trust anyone. Especially Russians and Chinese. It doesn't matter how friendly someone sounds, how many hours you've spent playing together, or how convincing their promises are. At some point, someone is going to take what you've worked for, leave your doors open, or put a bullet in your back. Trust is a luxury in Rust, and I've learned that the hard way more times than I can count.\r\nHowever, one of the most unexpected things Rust has given me is confidence. Before playing, I had a small amount of social anxiety when it came to talking to strangers. After thousands of hours of screaming at people through my microphone, negotiating with complete strangers, talking shit to entire groups, bluffing during raids, and somehow convincing people not to kill me, I've become considerably more comfortable speaking to people I don't know. There's something about being forced into constant social interaction, where every conversation could end in friendship or violence, that makes you stop caring so much about what other people think. I've probably said more words to complete strangers in Rust than in some of my real-life social interactions. And honestly, I think that's changed me for the better.\r\n\r\nRust also taught me something about materialism and attachment. You can spend twelve hours farming, building an enormous base, collecting every weapon imaginable, and accumulating enough resources to feel invincible. Then you log on the next morning and discover that everything you've worked for is gone. Your base is a crater, your boxes are empty, and your neighbors are wearing your clothes. At first, it's infuriating. Eventually, though, you begin to understand something: true freedom comes from letting go of what you value and simply enjoying the journey. The less attached you become to your possessions, the more enjoyable the game becomes. The real experience was never the loot itself. It was everything that happened while trying to acquire it.\r\nThere were periods where I genuinely felt like my real life held very little value compared to my life in Rust. Not because Rust was objectively more important, but because of how completely consuming it could become. Your wipe becomes your world. Your teammates become your community. Your enemies become personal. You remember the names of people you've never met, hold grudges against people you've never seen, and celebrate victories with people who live on the other side of the planet. It's strange how much meaning a virtual world can take on when you invest thousands of hours into it.\r\nSomething else that fascinates me about Rust is its social structure. Every group, regardless of size, develops a hierarchy. There is always someone at the top, someone making decisions, someone whose opinion carries more weight, and someone desperately trying to prove themselves. People will do the most petty, ridiculous things imaginable just to climb that social ladder. They'll steal credit for raids, undermine teammates, withhold information, and sabotage friendships just to improve their standing within a group. It's almost comical watching the same social dynamics that exist in contemporary society unfold inside a virtual base surrounded by sheet-metal walls.\r\nAnd this brings me to one of the most interesting aspects of Rust: its toxicity.\r\nI think most people censor themselves in public. Contemporary society has established certain expectations about how people should communicate, what opinions they should express, and what they should keep to themselves. In most other multiplayer games, players are generally held to similar standards of acceptable behavior. Rust, however, feels different. It removes many of those social filters. The anonymity, competition, desperation, and lack of meaningful consequences create an environment where people are much more willing to reveal parts of themselves that they would normally suppress.\r\nI reject the idea that Rust is responsible for the toxicity we see within its community. I think it simply provides an environment where people feel comfortable expressing things they would otherwise keep hidden. Rust doesn't necessarily create these personalities; it gives them a microphone, a virtual identity, and very little reason to hold back. In that sense, I think Rust provides a much more unfiltered glimpse into the range of attitude",
+      "date": "2026-12-05T04:55:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199139894629/recommended/252490/",
+      "helpful": 59
+    },
+    {
+      "id": "243003785",
+      "score": 1,
+      "text": "The new \"premium\" subscription is basically a $10/month placeholder until they can figure out how to charge money for player customization, which is a basic feature in every other game. Hopefully that pays off enough or they'll start charging a fee to respawn or something.",
+      "date": "2026-12-03T20:24:14.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198009156875/recommended/252490/",
+      "helpful": 60
+    },
+    {
+      "id": "243350914",
+      "score": 5,
+      "text": "Me and a friend ran into a shack with a small box in it and gaslight the owner to open it for loot inspection, Friend shot him in the back of the head stole all his loot and broke his shack 10/10",
+      "date": "2026-12-08T18:20:53.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199211711558/recommended/252490/",
+      "helpful": 14
+    },
+    {
+      "id": "243732176",
+      "score": 1,
+      "text": "Once upon a time Rust was genuinely magical. You would wake up naked on a beach, establish a shit shack and gradually become acquainted with the local population. You made friends, established rivalries, dicked around and occasionally participated in territorial disputes.\n\nThere was a remarkable level of social complexity for a game where basically every interaction was conducted at the end of a barrel. Most of my best memories of this game involved accomplishing absolutely nothing. You would encounter a fellow naked man on the beach and for the next 3 hours would attempt to outdo each other in displays of ever more exotic forms of intellectual bankruptcy. Today the average player will kill on sight for the prospective acquisition of some scraps of cloth. The beaches that were once centres of social activity, often dotted with market stalls are now barren wastelands. A hallmark to the modern culture of a game where introducing yourself constitutes a strategic blunder.\n\nPerhaps the greatest contributor to my apathy towards this game is the emergence of megaclans. Clans used to be groups of friends who had collectively agreed to sacrifice a week of their lives to engage in competitive stupidity.\n\nThe modern Rust clan is a fifteen man paramilitary organisation with a defined command structure, international recruitment, rotating shifts and a more comprehensive absence policy than my actual employer. Russian and Chinese clans in particular have developed a mythological reputation, a clan tag written in cyrillic or mandarin is generally to be interpreted as an eviction notice by anyone playing without their entire friend circle.\n\nThe progression system offers a fascinating demonstration of economies of scale. An independent player may spend an entire evening acquiring a crossbow and a rudimentary firearm. During this same period, the local clan from far away lands has established a domestic arms industry, standardised its military equipment and began conducting \"foreign affairs\".\n\nWhat frustrates me most is that Rust today is a substantially more impressive game than the one I fell in love with.\n\nAnd yet, somehow, there is considerably less to discover. The noise of human interaction has been replaced with the silence of discord and teamspeak. The chance at a genuine spontaneous interaction with another player is vanishingly small.\n\nThe community has collectively optimised the enjoyment out of the gameplay, Every monument has been dissected for efficiency, every base design has been subjected to peer review, every human interaction is weighed against its profitability. Call me crazy but i feel a game in which maintaining a healthy sleep schedule is a tactical blunder is somewhat missing the point of being a game.\n\nI don't necessarily want the old game back. I want the culture that existed around it.\n\n4/10.\n\nWorth it if you're between jobs and would like to keep it that way",
+      "date": "2026-12-13T15:47:29.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198164545912/recommended/252490/",
+      "helpful": 11
+    },
+    {
+      "id": "243031148",
+      "score": 1,
+      "text": "You don't fix a bloated game by adding a premium subscription.",
+      "date": "2026-12-04T07:24:09.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198940816523/recommended/252490/",
+      "helpful": 16
+    },
+    {
+      "id": "242483161",
+      "score": 1,
+      "text": "This game is probably one of the worst things to get into unless you specifically play servers like PVE where you don't have to constantly fear about dying to some random either sneaking up, just killing you out of no where. It's not worth it, yes there can be highs like grubbing your first ak kit with an eoka but the part you forget is you're probably going to lose that kit within minutes of getting it. Don't fall into this hellhole of a game",
+      "date": "2026-11-28T20:48:24.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198018690084/recommended/252490/",
+      "helpful": 9
+    },
+    {
+      "id": "240856745",
+      "score": 5,
+      "text": "Rust is a game best described as an escape from reality. Not because it's simple, fun or relaxing, but because a version of you will be tethered here from the moment you buy it. From every log in to every sign off, life will go on, whether in this game or in real life. Whether you play in low or high pop servers, the moment everything is wiped, everyone is equal, stranded on a beach with a rock and torch. You're thrust in a world expected to survive, where anything that moves is either your enemy or your next meal. Rust exemplifies so many concepts, but I'll cherry pick my favorites. \nOpportunitism - Where choosing to move is a necessity when you are naked and a shackle when you are geared. When you are on the verge of death, it all comes down to one realisation, do you regret the path you took? Did you wish you struggled yesterday so that you lived today? The best time to join up was at the start of wipe, anything else is second best. Coming into a world where people already have plundered the natural resources and gotten settled, it's upto you to make a living. \nPredation - In a world where almost all mobs are your enemy, there's nothing cute about aggressive cows or woolly sheep. If you are locking eyes with anything that breathes, there exists a threat. One that may back down in the face of it's superior, or charge you regardless, whether out of fear or aggression. \nHumanisation - Waking up on a beach full of nakeds, some decide to stone the others to death, while others run for their lives. Sometimes it's not about becoming the best version of yourself, but rather, tearing everyone else down. In a civilised society, this is a game of ruthlessness and barbaric brutality, killing eachother for even the short meal that is the flesh on anothers skin. Put in a lawless society, the players of rust are a reflection of what we do to survive in our environment. Slavery, deception, canabalism, threats, blackmail, murder. In a society ruled by fear, there is no bottom line. \nRust boils down to a single thing. In a hostile world, will you be a survivor or a corpse?",
+      "date": "2026-11-23T14:23:45.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199104178753/recommended/252490/",
+      "helpful": 10
+    },
+    {
+      "id": "243909056",
+      "score": 1,
+      "text": "Truly a demonic game. There is nothing holy about it. I sincerely believe this game was forged by Satan & the Princes to be spiritual murder. Do not touch it for it may steal & feed on the suffering of your mortal soul. I can not say it any more clearly & with any less conviction this game is a Loosh ritual, please do not take part in it. I rebuke the demons that dwell in this game, Yeway is greater. Play Minecraft instead for your own sake.",
+      "date": "2026-12-16T05:51:55.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198159245590/recommended/252490/",
+      "helpful": 5
+    },
+    {
+      "id": "242074440",
+      "score": 5,
+      "text": "I've played MMOs and Tactical RPGs for a long time, so this was a giant change for me. The game is really nice, with a lot of things to do. However the learning curve is very steep, I really recommend starting out with a group or filtering for PVE Servers before you jump into Official Vanilla. Also disable in game voice or lower the volume.",
+      "date": "2026-11-26T22:46:40.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198249344140/recommended/252490/",
+      "helpful": 7
+    },
+    {
+      "id": "242955708",
+      "score": 1,
+      "text": "I used to love this game, but as a solo its ends up to be too much grind...and then constant changes to blueprints just feel like I would need to spend my life in game to progress anywhere",
+      "date": "2026-12-03T02:42:17.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198025130021/recommended/252490/",
+      "helpful": 5
+    },
+    {
+      "id": "243111925",
+      "score": 1,
+      "text": "Rust is a textbook example of a brilliant survival concept ruined by incompetent management and greed.\nInstead of fixing decade-old optimization issues and server lag, Facepunch Studios pumps out overpriced monthly DLCs and pay-to-win skins (like the Arctic Suit or Forest Raiders camo) after removing the command to disable them. Meanwhile, updates like Blueprint Fragments killed solo progression in favor of massive zerg clans, and the game is overrun by cheaters—whom the devs now happily unban for $40 under the \"Ban Second Chances\" program.\nA phenomenal game idea wasted on developers who care more about squeezing money out of a toxic player base than actually fixing their product.",
+      "date": "2026-12-05T10:49:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197978876784/recommended/252490/",
+      "helpful": 4
+    },
+    {
+      "id": "243855630",
+      "score": 1,
+      "text": "Rust is an evil game, it is designed around one of the darkest aspects of human nature -- the primal feeling of pleasure one takes in someone else's misery.",
+      "date": "2026-12-15T12:21:40.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198399724549/recommended/252490/",
+      "helpful": 2
+    },
+    {
+      "id": "243023875",
+      "score": 1,
+      "text": "Pay to win subscription after failing with S&box face punch really living up to the name recently unfortunate",
+      "date": "2026-12-04T03:53:38.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198033494957/recommended/252490/",
+      "helpful": 8
+    },
+    {
+      "id": "243117886",
+      "score": 1,
+      "text": "Gotta say after 2.9k hrs I'm really disappointed to see Rust implement a subscription system. Turned into just yet another money grubbing game like all the others. I remember the days when you could buy a game and get access to everything. I guess the saying is true... Live long enough to see yourself become the villian....",
+      "date": "2026-12-05T12:43:32.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198234844072/recommended/252490/",
+      "helpful": 4
+    },
+    {
+      "id": "243786122",
+      "score": 1,
+      "text": "Do not buy this game. People are more motivated to SECRETLY cheat in Rust than any other game in history. This game has a very big cheating problem that cannot be stopped.",
+      "date": "2026-12-14T10:51:06.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198675121255/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243740202",
+      "score": 5,
+      "text": "Sooo good game but hav3 false bans im got banned but im dont cheating it so sad",
+      "date": "2026-12-13T17:38:58.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199319078037/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243686757",
+      "score": 5,
+      "text": "Woke up thought of rust got graped by old russian men.\nGot guns got happy.\nWoke up raided finally got to sleep in.\n3 hours later i decided to shoot up local school.\nGood game to initiate moves to your girlfriend.",
+      "date": "2026-12-13T01:51:05.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199171464617/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243633805",
+      "score": 1,
+      "text": "this dogshit game i not worth the money. sure the pvp looks cool but every other thing about the game is awful. the balancing, building,w and crafting recipes are just sad not to mention the absolute cess pit of this games community. do not waste your money on this game if it looks fun just watch the videos imo",
+      "date": "2026-12-12T12:17:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199230413219/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243614434",
+      "score": 1,
+      "text": "Game requires more time than anyone with a job can provide. Highly addictive game loop for sure but just not feasible for a normal gamer.",
+      "date": "2026-12-12T05:56:18.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198123775555/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243588620",
+      "score": 1,
+      "text": "Really enjoyed the game when I started playing, got really into it, but after 18 hours of play I was suddenly banned from all servers without explanation. I appealed the ban and asked them to at least just explain why I had been banned, but they wouldn't explain and upheld the ban. \nI know it will sound like I'm hiding something but I genuinely cannot find any rule that I broke. Maybe I was too vanilla? Genuinely don't know. And now I can't get a refund either.\nSo it's a great game, but I can't recommend it - risk spending your money on something you may not be allowed to play for no reason if you dare.",
+      "date": "2026-12-11T21:20:33.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198104644371/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243426187",
+      "score": 5,
+      "text": "you will find a hard time getting use to the game at first but when you get the hang of it , it will blow your mind , cool vibe , engaging atmosphere , 9/10 game",
+      "date": "2026-12-09T18:44:54.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198621143907/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243412644",
+      "score": 5,
+      "text": "Thanks for thousands of hours of door camping, chaotic wipe days, Eoka plays, and all the glorious madness only Rust can deliver. The game itself is phenomenal, so take this account security warning seriously before your run ends as abruptly as mine did.\n\nI haven't touched Rust in months, and the game wasn't even installed on my PC. Still, I woke up to a permanent EAC game ban after a hijacked login session (session token) allowed unauthorized logins from Germany, France, and Sweden to launch the game on my account. Even with screenshots of Steam's official login history showing the foreign logins and proof that the game wasn't installed locally, Facepunch denied the appeal—stating that account holders are strictly liable even when their account is compromised.\n\nTakeaway for everyone still on the island: Don't assume Steam Guard and a password change alone will invalidate a stolen session. Regularly open your Steam Guard settings and hit \"Deauthorize all devices\". Aged Steam accounts with high playtime are prime targets for cheaters in this game, and the developers make zero exceptions.\n\nEnjoy the wipe—and lock down your Steam sessions as tightly as your airlock.",
+      "date": "2026-12-09T15:11:55.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198003768486/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243314454",
+      "score": 5,
+      "text": "great game! so many cheater unfortunately, cant wait for a new ainti cheat",
+      "date": "2026-12-08T07:00:35.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198682704758/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243250272",
+      "score": 1,
+      "text": "this game used to be amazing but the anti cheat doesnt work and i swear 1 in 4 people are cheating in some shape or form just unplayable most days",
+      "date": "2026-12-07T06:23:29.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198423205566/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243213989",
+      "score": 1,
+      "text": "actual slop doesnt matter how many updates they release game will always fucking suck ass",
+      "date": "2026-12-06T17:33:35.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199070362751/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "242891618",
+      "score": 5,
+      "text": "Overall great game really enjoy. Had 6k hrs on console, new to pc and adapted very quickly!",
+      "date": "2026-12-02T03:24:41.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198608676129/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "242874348",
+      "score": 5,
+      "text": "Rust – The Most Miserable Experience Money Can Buy\r\n\r\nI genuinely cannot understand how a game can be simultaneously so addictive, so frustrating, so poorly balanced, and so unbelievably good at destroying someone's mental stability. Rust is not a survival game. It is a full-time unpaid psychological experiment designed to test how much suffering one human being can endure before finally uninstalling the game and questioning every life decision that led them here.\r\n\r\nLet's start with the player base. Calling Rust players toxic would be an understatement. These people don't simply kill you; they make it their personal mission to ruin your entire evening. You could be peacefully collecting wood, minding your own business, building a tiny little base, and suddenly three unemployed radiation-resistant goblins appear out of nowhere, shoot you in the back, steal everything you own, destroy your house, and then spend the next 20 minutes screaming racial slurs through their microphones. Congratulations, you've just experienced the average Rust interaction.\r\n\r\nThe progression system is another masterpiece of terrible decisions. You spend hours farming resources, collecting scrap, researching blueprints, and building a base that you genuinely feel proud of. You finally think, \"Maybe today will be different. Maybe I'll actually enjoy myself.\" And then you wake up the next morning to discover that some basement-dwelling professional door enthusiast has spent the entire night blowing through your walls. Your entire existence has been reduced to a foundation, a sleeping bag, and a painful reminder that you should have played literally anything else.\r\n\r\nAnd the raids. Oh, the raids. There is nothing quite like coming home after a long day, launching Rust, and discovering that someone has turned your carefully constructed home into an archaeological excavation site. Hundreds of hours of progress, gone. Your weapons? Gone. Your resources? Gone. Your dignity? Absolutely fucking gone.\r\n\r\nThe developers somehow managed to create a game where losing everything is considered normal gameplay. Imagine spending your entire weekend building something, only for a random group of people to erase it while you're sleeping. At this point, Rust isn't about survival. It's about accepting that nothing in your life belongs to you.\r\n\r\nLet's also talk about the ridiculous amount of time this game demands. Rust doesn't respect your time. It doesn't respect your sleep schedule. It doesn't respect your responsibilities. It doesn't even respect your will to live. You don't play Rust for two hours. You accidentally sacrifice an entire weekend to a digital wasteland because logging off means potentially losing everything. It's basically a second job, except your salary is depression, disappointment, and a broken mouse.\r\n\r\nThe sound design deserves a special mention. Every single footstep sounds like an approaching natural disaster. Every gunshot makes you question whether you're about to lose another 12 hours of progress. You hear a twig breaking outside your base and suddenly you're sitting completely motionless, holding your breath like you're hiding from an international assassination squad.\r\n\r\nAnd somehow, despite all of this, I keep coming back. That's probably the most concerning part.\r\n\r\nRust has genuinely made me question my mental health. I've experienced levels of frustration that I didn't even know were possible. There have been moments when I've felt more emotionally invested in a virtual wooden door than in actual real-life problems. This game has given me trust issues, sleep deprivation, and enough frustration to fill an entire psychiatric textbook. If emotional damage were a crafting material, I'd have enough to build a monument.\r\n\r\nI swear this game has given me depression. Obviously, that's an exaggeration in the context of this review, but the amount of misery, frustration, and emotional destruction this game can produce is genuinely impressive. I've gone from laughing with friends to staring silently at my monitor, wondering why I willingly put myself through this experience.\r\n\r\nAnd yet, Rust has some of the most incredible moments in gaming. The unexpected alliances, the massive battles, the perfectly executed raids, the ridiculous encounters with random players, and the satisfaction of finally accomplishing something after hours of suffering. That's what makes this game so dangerous. It gives you just enough happiness to convince you that the next wipe will be different.\r\n\r\nIt won't.\r\n\r\nYou'll lose your base again. You'll get door-camped again. You'll be killed by someone with 3,000 hours who apparently hasn't seen daylight since 2019. And you'll probably reinstall the game after uninstalling it for the seventeenth time.\r\n\r\nFinal verdict:\r\n\r\nRust is an absolute masterpiece of psychological warfare disguised as a survival game. It's a toxic relationship in video game form. It takes your time, destroys your progress, tests your pa",
+      "date": "2026-12-01T21:08:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199387060967/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "242807269",
+      "score": 5,
+      "text": "I am currently 100 hours(w another account) and i can say jeffrey ep stein is better for kids than this game.",
+      "date": "2026-11-30T22:33:21.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199218675428/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "242397395",
+      "score": 1,
+      "text": "If you like getting rail by 20 men, This may be the game for you. I have so many hours cuz its an addiction. Not a good one, I loose it all and I need to get it back. AND IT JUST KEEPS REPEATING. DO NOT PLAY",
+      "date": "2026-11-28T11:41:02.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199223263598/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "242200389",
+      "score": 5,
+      "text": "It is recommended that you play with your buddy. It is such an adrenaline-fueled game that you must understand how to build the best defensive base, pvp, and organize your base. 🌷🍀✨",
+      "date": "2026-11-27T15:31:49.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199155282341/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "242127274",
+      "score": 5,
+      "text": "Rust isn't just a game. It's a love-hate relationship. You spend hours building something just to watch it burn overnight. You meet people, make friends, get betrayed, lose everything, and start all over again. Somehow, every wipe feels like a fresh start. I guess that's what makes this game so addictive.\nI HATE THIS GAME. SEE YOU ON THE NEXT WIPE.",
+      "date": "2026-11-27T07:07:45.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198282588491/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "242089764",
+      "score": 1,
+      "text": "no job? NO PROBLEM!! rust is hiring for full time for unpayed employment. dont go to sleep or or you will wake up with all your hard work taken by some russian or china man!",
+      "date": "2026-11-27T01:21:13.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199013428997/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "241973797",
+      "score": 5,
+      "text": "you can tell most people who play this game are unemployed, especially if you're in the same region. but every type of gameplay is fun, and you shouldn't even have to think twice about buying it when it goes on sale.",
+      "date": "2026-11-26T13:45:17.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198351955499/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "241475956",
+      "score": 5,
+      "text": "Pain and suffering with an addiction worse than gambling, 10/10 game",
+      "date": "2026-11-24T19:25:55.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198105903541/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "240641024",
+      "score": 1,
+      "text": "This is an great game, wanted one of my friends to start playing with me but rust gave him 30min to play and we wanted to wait a week to play for fresh wipe but then they vac ban him for no reason, please fix your anti cheat so it doesnt false ban people",
+      "date": "2026-11-20T15:20:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198399238820/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "240612635",
+      "score": 1,
+      "text": "gotta love when people \"ally\" on a server, and then I waste 35 rockets to another person sitting online for 24 hours straight. Community is Hot ASS",
+      "date": "2026-11-20T04:17:26.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199367102912/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "240496045",
+      "score": 1,
+      "text": "90% getting bullied. 10% bullying other people. neither of which are very appealing",
+      "date": "2026-11-18T11:03:41.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198262846064/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243324747",
+      "score": 5,
+      "text": "Rust is the first game that truly glued me to my chair for countless hours. The survival, the adrenaline, the unforgettable moments and the constant grind make it incredibly addictive. No other game has kept me coming back like Rust. An absolute masterpiece. 10/10.",
+      "date": "2026-12-08T11:56:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198747612145/recommended/252490/",
+      "helpful": 2
+    },
+    {
+      "id": "243533706",
+      "score": 5,
+      "text": "I like playing this game with my friends even though I don't actually do much but roleplay",
+      "date": "2026-12-11T05:31:37.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199729480995/recommended/252490/",
+      "helpful": 4
+    },
+    {
+      "id": "243820051",
+      "score": 1,
+      "text": "Don't buy this trash game. Full racism game. Nothing is worth playing anymore. Cheaters 24/7. Basically cs3.",
+      "date": "2026-12-14T21:26:30.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199652340345/recommended/252490/",
+      "helpful": 3
+    },
+    {
+      "id": "240732393",
+      "score": 1,
+      "text": "10/10 survival experience: you don't just get raided in-game, a hacker can raid your fully secured account and get you permanently banned from the entire game with zero chance of an appeal. Great game, just wish the devs' ban policy wasn't as brutal as a naked with a rock. Their 'Facepunch Studios' name is very fitting, because this policy feels like a literal punch to the face.",
+      "date": "2026-11-21T20:04:00.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199232591886/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243756891",
+      "score": 5,
+      "text": "Be prepared to lose your wife , your kids , your mom , everything , you will learn that everything in this game is hard , absolute masterpiece 10/10",
+      "date": "2026-12-13T22:02:58.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199374110152/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243621926",
+      "score": 1,
+      "text": "i absolutely fucking hate this game. played it the first time yesterday and i swear i hated every single one of it the game is absolutely not playable if your starting like me and my friend spend two fucking days trying to build a base just to get fucked over like this game is garbage toxic ass fucking people that dont have anything to do in their life so they end up spending there stupid live playing a single game fuck this game fuck the creater in this game",
+      "date": "2026-12-12T08:41:54.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199488103757/recommended/252490/",
+      "helpful": 4
+    },
+    {
+      "id": "243010573",
+      "score": 1,
+      "text": "I had more fun playing with the steamcmd.exe and rustdedicated.exe to set my server up than i did playing this cancerous game. no idea how anyone enjoys this trash.",
+      "date": "2026-12-03T22:33:51.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197983959584/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243003764",
+      "score": 1,
+      "text": "complety ruined therew game, impossible to play as a solo or duo anymore dont buy this shit, they dont listen to there players and every update makes it worse",
+      "date": "2026-12-03T20:23:47.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199413977457/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "242988047",
+      "score": 1,
+      "text": "Do not buy this game. It's a waste of time and money.!!!!!!\nDo not buy this game. It's a waste of time and money.!!!!!!\nDo not buy this game. It's a waste of time and money.!!!!!!\n\nI got banned from this game for no reason. They won't even give you the reason or a chance to explain yourself. My account was hacked and so was for a lot of other people. Please check yourself about this and only then consider buying this game.\nRest on you.\nThanks",
+      "date": "2026-12-03T15:53:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199171990169/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243129640",
+      "score": 1,
+      "text": "Man if i was reviewing the version of this game that existed 12 months ago it would be nothing but praise. But now, Someone at face punch decided to re invent the wheel and its pushing the loyal player base that's sustained this game away. Maybe even for good. The addition of the most recent id say four updates have made this game impossible to play as a casual or even semi casual player. The changes made has ruined this game, unless you play PVE exclusively. Would not recommend anymore unfortunately.",
+      "date": "2026-12-05T15:48:48.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199190520558/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243083826",
+      "score": 5,
+      "text": "Very challenging game, fun with big groups or at least 1-2 more people! However there is a lot of cheaters they still ban fast and accordingly to protect the community!",
+      "date": "2026-12-05T00:09:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199241221727/recommended/252490/",
+      "helpful": 1
+    },
+    {
+      "id": "243447859",
+      "score": 1,
+      "text": "joined this game got forced to join a group of players that were sacrificing black player models and screaming for the KKK...",
+      "date": "2026-12-10T01:28:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198596456940/recommended/252490/",
+      "helpful": 1
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/252490/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=252490&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

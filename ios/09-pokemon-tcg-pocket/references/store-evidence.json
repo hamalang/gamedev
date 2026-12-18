@@ -1,0 +1,453 @@
+{
+  "key": "ios-6479970832",
+  "platform": "ios",
+  "id": "6479970832",
+  "rank": 9,
+  "title": "Pokémon TCG Pocket",
+  "developer": "The Pokemon Company",
+  "genre": [
+    "Games",
+    "Casual",
+    "Card"
+  ],
+  "store_url": "https://apps.apple.com/us/app/pok%C3%A9mon-tcg-pocket/id6479970832?uo=4",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/36/be/cc36be7e-34a8-367e-5ebb-343175027e2a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "images": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/54/4d/fa544d01-6f83-5ff0-368c-219c24d291b1/C_U30b7_U30ea_U30fc_U30b9_U3099_EN_5.5_U30a4_U30f3_U30c1iPone_8plus__01.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/cf/80/38cf801b-528e-d3ad-ddb9-ebbf834a4826/C_U30b7_U30ea_U30fc_U30b9_U3099_EN_5.5_U30a4_U30f3_U30c1iPone_8plus__02.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/bb/04/fbbb04ff-8e9e-8a40-49bd-488f18371248/C_U30b7_U30ea_U30fc_U30b9_U3099_EN_5.5_U30a4_U30f3_U30c1iPone_8plus__03.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/01/2f/b4012f25-7c4b-7c8f-6178-f4e779074c6f/C_U30b7_U30ea_U30fc_U30b9_U3099_EN_5.5_U30a4_U30f3_U30c1iPone_8plus__04.jpg/392x696bb.jpg"
+  ],
+  "description": "Pokémon Trading Card Game Pocket has players in 150 countries and regions around the world.\nUse your mobile device to enjoy collecting and battling with Pokémon cards anytime, anywhere!\n\n■ Open packs every day to collect cards!\nPlayers can enjoy the experience of collecting with two booster packs available to open every day. Collect different kinds of Pokémon cards, including those with nostalgic illustrations as well as completely new cards exclusive to this game!\n       \n■ Experience a new kind of Pokémon card!\nThis game features immersive cards with illustrations that have a 3D feel. Players can feel like they’ve leapt into the world of the card’s illustration!\nIn addition, Dual-type Pokémon, that have two types, are debuting! Enjoy illustrated effects that are only possible digitally!\n\n■ Special packs are here!\nSpecial packs that can be opened once per week have made their debut.\nYou can obtain the first partner Pokémon from each title in the Pokémon video games!\n\n■ Expand your card collection using the share feature!\nYou can gift ◆‑◆◆◆◆ rarity cards to your friends using the share feature!\n\n■ Trade cards with friends!\nCertain cards can be traded with friends.\nUse the trade feature to collect even more cards!\n       \n■ Show off your collection!\nDisplay your cards with binders or display boards, and showcase them to players around the world! Try building a collection you’re proud to show off!\n       \n■ You can enjoy battling casually—even on auto!\nYou can enjoy battling casually even during short periods of time like during quick breaks!\nPlayers who want to test their skills even more can take on ranked matches.\n\nTerms of Use: https://www.apppokemon.com/tcgp/kiyaku/kiyaku001/rule/",
+  "version": "1.8.1",
+  "updated": "2026-10-29T04:00:09Z",
+  "release_date": "2024-10-30T07:00:00Z",
+  "rating": 4.79351,
+  "rating_count": 721692,
+  "price": 0,
+  "currency": "USD",
+  "content_rating": "4+",
+  "review_method": "美国区 App Store 最近评论 RSS，最多 50 条；不代表总体玩家意见。",
+  "reviews": [
+    {
+      "id": "14920288676",
+      "score": 4,
+      "text": "Extremely fun.\nI enjoy this game quite a lot. However, it’s painfully obvious it makes the AI opponents draw the best cards on the higher difficulties to appear “harder.”",
+      "date": "2026-12-16T06:04:34-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14919760317",
+      "score": 1,
+      "text": "2 cards ruined the whole game\nSleep scam Darkrai and Igglybuff. Definitely needs a ban list at this point",
+      "date": "2026-12-16T03:31:25-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14919178268",
+      "score": 1,
+      "text": "Too much ai art\nNo longer plying due to all the ai art designs throughout the whole app. Long time player and I’m so burnt out from so much ai.",
+      "date": "2026-12-15T23:50:09-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14919170200",
+      "score": 1,
+      "text": "You’re going too far. You’re making it harder for people to open packs.\nIf you make it too hard for people to get packs, people will start not play this game. This was a bad update.",
+      "date": "2026-12-15T23:46:50-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14918719582",
+      "score": 5,
+      "text": "Great app, two small changes I’d love\nLove the game/app I simply wish there was a dark mode available and for the ability to open 10 packs after 1 pack is ready. It would use the exact same amount of pack stamina to open 1 and then 9 so it would make it easier if ready packs could be put towards a 10 pack opening.\nBut seriously, dark mode would be so appreciated!",
+      "date": "2026-12-15T20:38:22-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14918067805",
+      "score": 1,
+      "text": "I won and I did not get my prize\nI won and I did not get my prize",
+      "date": "2026-12-15T16:32:54-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14917466949",
+      "score": 5,
+      "text": "I love this game\nThis game is amazing",
+      "date": "2026-12-15T12:53:56-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14916889073",
+      "score": 5,
+      "text": "Allahu akbar\nIt’s just such a fun game to play in my free time",
+      "date": "2026-12-15T09:48:13-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14915755943",
+      "score": 5,
+      "text": "iPhone Duo Support\nI love this app and have been an avid player/collector since day one launch. The only issue I have with the developers is that they are suuuuuper slow and sometimes downright non-responsive when it comes to updating the format of the game to the newer phones. I understand they don’t want to make a custom format for every single phone that exists, but the absolute least they could do is to format their game to work cleanly on one of apples most popular flagship phones to keep these hideous black bars off the side of the screens for their most loyal players and casual players alike. I would imagine that if someone has a Duo and were to download the game for the first time today, they would be quite turned off by the fact that the game can’t even run at full screen on the outer screen, let alone the inner screen. Please consider rolling out a formatting update for iPhone Duo users as we want to spend more time on the game, but not with these hideous black bars ruining our experience with the app.",
+      "date": "2026-12-15T04:24:34-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14915393772",
+      "score": 1,
+      "text": "Rigged RNG Slop. If I could rate 0⭐️, I would.\nBoy, I sure do love losing half my matches to the AI because half the game is based on coin flips which are heavily rigged in favor of the AI. Not to mention how every solo match past Intermediate devolves into a gankfest where overpowered Mega ex cards clean you out before you can even power up/evolve your Pokemon. And oh? What’s that? You actually won? Cool. NO REWARDS. No hourglasses, no shop tokens, no XP, nothing. What is even the POINT of this game?\n\nYou know how you can “enjoy” this game? Open the app, open your two daily packs, miss a wonder pick, collect your daily rewards, and close the app. That’s it. That’s all this game has to offer.",
+      "date": "2026-12-15T02:19:17-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14915237699",
+      "score": 5,
+      "text": "What i hope to see\nAwesome game currently, but still lacking: a dark mode (the constant bright white everything is torture), V cards, as well as v-maxs and reverse holos (in regular sets that arent the deluxe ones), MORE BINDER STORAGE. GIVE IT TO US. Real sets would be cool, js as, like, a little hint to real life (like that mega venasaur rainbow boarder SIR hinting to the sought after venasaur SIR from 151), and im talking like, full on 151 set in game, if it was more realistic, so like, instead of 10 packs, u could have it so we can buy (with pack hourglasses or poke gold) single packs, blisters, 3-pack blisters, booster bundles, booster boxes, and it would be cool if some promo cards gave, like, shout outs to real sought after cards in real life, like, for example, we all know the 1st edition base set holographic charizard #4, and we all know how that OG card formatting is long forgotten and not used anymore... but imagine u made it a promo in ptcgp. Same exact card as real life, but digital effects and cant be used in battle. That would be cool, right? These are js personal opinion recommendations, but this game has so much more potential, so lets expand it.",
+      "date": "2026-12-15T01:16:05-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14914711116",
+      "score": 5,
+      "text": "Just an idea\nI would love to see a chat message board for trading so we can communicate and tell people what cards we have and want ..That will be cool to see in the future",
+      "date": "2026-12-14T21:23:22-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14914328844",
+      "score": 5,
+      "text": "I recommend this game!\nThis is a really fun game, I play it to wind down and open some packs for free saying that packs irl has went trough the roof! But it’s fun love all the filters.",
+      "date": "2026-12-14T18:45:07-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14914301126",
+      "score": 3,
+      "text": "Deleted my original account, forcing me to make a new account\nI never deleted the app, I offloaded it to make storage and yet when I reinstalled it my account was deleted. I tried every login option available and yet I couldn’t get my original account back, forcing me to make a whole new account and start from scratch. I spent weeks on this game and now I gotta do all that work again just because my original account was deleted",
+      "date": "2026-12-14T18:34:42-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14913819167",
+      "score": 5,
+      "text": "Good game\nNice",
+      "date": "2026-12-14T15:37:23-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14913694948",
+      "score": 4,
+      "text": "Pretty cool!\nI love this game! I’ve seen YouTubers play this and I wanted to try it too! I also collect Pokémon cards irl so this made me amazed! Opening cards are the fun part! But when you’re doing updates, it takes awhile to load. Even when you have normal internet. Well either way, this game so fun! Definitely recommend!",
+      "date": "2026-12-14T14:50:54-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14913582497",
+      "score": 5,
+      "text": "AMAZING\nAWESOME GAME. very fun and cool that you can play with your friends",
+      "date": "2026-12-14T14:09:14-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14913404395",
+      "score": 5,
+      "text": "Yes\nYes",
+      "date": "2026-12-14T13:05:19-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14913160048",
+      "score": 5,
+      "text": "Best game ever\nIt’s amazing and fun and you don’t know what you’re gonna get until you open a pack. It’s just amazing.",
+      "date": "2026-12-14T11:41:35-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14912824446",
+      "score": 5,
+      "text": "So fun\nI collected every card in the game!\n!!!",
+      "date": "2026-12-14T09:53:19-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14912211499",
+      "score": 1,
+      "text": "Ranked rigged matches\nPlay a cringe sleep deck and they will pull optimal cards. Clearly nerd developers",
+      "date": "2026-12-14T06:53:17-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14912202821",
+      "score": 5,
+      "text": "Love this game!!!\nThis game is so much fun!!! I really enjoy it, but i wish there was a way we could either sell or get rid of our extra cards (like shiny rares/golds/ exs)  for something special like hourglasses or shop tickets etc..",
+      "date": "2026-12-14T06:50:49-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14911817995",
+      "score": 4,
+      "text": "Tradable\nMake all cards tradable please cause unless you buy poke gold you won’t really get packs as much as people who have money.",
+      "date": "2026-12-14T05:00:11-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14911613532",
+      "score": 5,
+      "text": "Best game ever\nI like the game, but I just don’t like the part about. You only can open a sertent pack every week.",
+      "date": "2026-12-14T03:56:17-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14910998771",
+      "score": 4,
+      "text": "Feels like it’s missing something\nI haven’t rated this app but feels like something is missing. I think there need to be more missions.\n\nThere needs to be a dark mode!\nThe app is so bright and blinds me at night.\n\n20 card limit is an interesting choice. Feels like it should be 30 with 5 points needed to win. Just a thought.",
+      "date": "2026-12-13T23:49:34-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14910909618",
+      "score": 3,
+      "text": "STOP WITH THE ANIMATION CUTS\nGreat game but it feels like button simulator. There is a button for literally every little thing that doesn’t need to be there",
+      "date": "2026-12-13T23:10:02-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14909443745",
+      "score": 5,
+      "text": "Good Pokémon game\nThis is really really good",
+      "date": "2026-12-13T13:38:40-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14908559306",
+      "score": 2,
+      "text": "Ehhh\nThe ranked battles are actually awful and not really fun anymore from not even getting a chance to play a match because of sleep scams being able to KO pokemon turn 1 is actually ridiculous sometimes or the fact that if your not playing with the ultimate top 3 meta decks than your RNG for a potentially fun deck you build is awful and dont get me started on the lucky ice pops and how an opponent can go from nearly being KO’d to fully restoring their health off simply flipping 10 heads but if i try to use the same method i dont even get a single coin flip my way. The ONLY thing that keeps me invested other than the amount of money already put into this game is the pretty art that comes with each set",
+      "date": "2026-12-13T09:04:56-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14908426871",
+      "score": 5,
+      "text": "Awesome\nSo cool reminds me of playing real Pokémon but if it was in real life at least it’s really good. It does take a little while to update data but still really fun. Enjoy.",
+      "date": "2026-12-13T08:27:44-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14907414856",
+      "score": 5,
+      "text": "AMAZING!!!\nThis game has everything a pokémon collector would love! the artwork is amazing, special packs and a lot more!!",
+      "date": "2026-12-13T03:27:46-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14906943481",
+      "score": 5,
+      "text": "Very fun Pokémon card game!!\nDon’t let this die. Add all the cards. Keep it simple but always add",
+      "date": "2026-12-13T00:28:25-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14906855033",
+      "score": 5,
+      "text": "Good game\nSuch a good game!!!",
+      "date": "2026-12-12T23:52:46-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 1
+    },
+    {
+      "id": "14906696888",
+      "score": 2,
+      "text": "Was crying in my head and disappointed when I found out this: A tweens perspective\nI LOVE this game ( at first ) its cards,and its art,it’s really beautiful.I play this game a lot.There’s just ONE thing I found out about this game. For me, sometimes there’s nothing to do,and I get really bored and either 1. I exit the game and never play it again through out the day, or 2. I exit the game and I don’t play it for months.It always happens to me when I don’t find a game fun anymore. I would also like to have more missions other than login missions because sometimes I just have NO patience to wait until the next day.Edit: also, not trying to be rude or anything but WHY IN THE WHOLE ENTIRE UNIVERSE IS IT POSSIBLE TO HAVE 10 OF THE SAME CARD ITS ABSURD.I have also seen reports of players who play the game a lot getting really trashy cards and it’s true,it’s been happening to me.If play the game a lot I get really trashy cards. If I rarely play the game I get really good cards.I have also heard that the ai in this game cheats, which is also true because one time I was doing a battle and the ai got THREE sweet honey cards, which is impossible because you can ONLY have 2 of the same card in each deck.also, why are we getting less rewards? are we just waiting for a meter to go up or what!?I’m sorry Pokemon, but I’m disappointed.Edit 2: BREAKING NEWS: I was reading more reviews and people have been saying it’s addicting?and it’s basically gambling behind cards???🤨 That’s really sketchy,Pokemon.I guess the bots writing these reviews are just trying to keep this game off of the ground.",
+      "date": "2026-12-12T22:46:22-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14906391935",
+      "score": 5,
+      "text": "I love it\nI LOVE IT bc I can’t afford real pokimon cards so this makes it better",
+      "date": "2026-12-12T20:37:44-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14906317083",
+      "score": 1,
+      "text": "Update Still Bad RUN….\nThe game hasn’t gotten better. I would say worse, they will do everything to “Try” and make the game better but everything they do just makes you want to delete the game. The ai in the game is probably one of the worst around. There need to be bans on cards in ranked in my opinion. Example Makes no sense that an ice pop can heal all the way back to 100% when down to the last few hits. I been playing the game since it came out and the game feels like it only cares about ways to make you spend money. Which YOU SHOULDN’T DO. The odds are awful and will end up building bad habits. Like I said the real card game will always be better than this trash cash grab game.",
+      "date": "2026-12-12T20:08:01-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14906044316",
+      "score": 5,
+      "text": "Rhythm heaven reference\nI see a ad and it had a rhythm heaven reference and it cured my depression",
+      "date": "2026-12-12T18:26:27-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14906029724",
+      "score": 5,
+      "text": "Awsome game\nthis game is so cool that my uncle showed me and its so awsome and im glad i found this game",
+      "date": "2026-12-12T18:21:13-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14905892502",
+      "score": 1,
+      "text": "Unfair\nI hate this game, I hate it, I hate it, I hate it, this sleep meta is driving me insane",
+      "date": "2026-12-12T17:31:39-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14905751984",
+      "score": 5,
+      "text": "I always wanted to play a pokemon game but never found one but I found this one  and its so fun❤️\nAwesome",
+      "date": "2026-12-12T16:40:18-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14905537459",
+      "score": 5,
+      "text": "Pokémon TCG Pocket Deserves to Be Even Bigger!\nThis game brings back the excitement, nostalgia, and thrill of collecting Pokémon cards in an entirely new way. The experience is entertaining, engaging, and keeps you wanting to come back for more.\n\nTo the development team: PLEASE KEEP PUSHING THE LIMITS! Listen to your players, continue improving the experience, introduce exciting new features, and give collectors even more reasons to stay engaged. There is tremendous potential here, and I would love to see this game become something truly extraordinary.\n\nI’m not just collecting cards. I’m building a collection, chasing the excitement, and becoming part of the Pokémon community.\n\nKeep innovating. Keep listening. You have something special here!",
+      "date": "2026-12-12T15:20:34-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14905466437",
+      "score": 1,
+      "text": "BAD\nTo meny ads",
+      "date": "2026-12-12T14:53:50-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14905360504",
+      "score": 1,
+      "text": "Pokémon games\nI tried playing Pokémon TCG pocket and I battled the AI opponent, but then the game started cheating. They only knocked out one Pokémon, but it gave them two points. I hate this game. I wanna delete it. Y’all made this game horrible.",
+      "date": "2026-12-12T14:14:09-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14905320829",
+      "score": 5,
+      "text": "Great game.. but just one thing\nEverything about this game is great! The satisfaction of opening the packs even being able to peak to see if you got a hit! The battles are a fun bite sized version of the original card game and it’s great quick fun! But my only issue is the only way to get more store tickets is hoping that other players give you “thanks” after battles. Even though it cost them nothing I have found that people will not give you thanks out of spite. It’s very sad to go on a 3 game win streak and be so happy just to go to your mailbox to find 0 thanks. Maybe give a shop ticket to any match that last longer than 2 minutes to stop people from abusing the system.",
+      "date": "2026-12-12T13:59:35-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14905178704",
+      "score": 1,
+      "text": "Super angry\nWhy are you always keep on adding smart AI robots and cheating on the different Pokémon company is this serious\n🤬🤬🤬🤬🤬🤬🤬🤬🤬",
+      "date": "2026-12-12T13:08:25-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14905069692",
+      "score": 5,
+      "text": "Best game\nI got too god packs I a ro and got too charzards",
+      "date": "2026-12-12T12:30:15-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14904994529",
+      "score": 1,
+      "text": "Ai is broken and uncontrollable. Cheats to win by non randomized card drops.\nStacked decks. The developers lost control over their ai controller , stacks cards in favor of itself. With holds cards. Will refuse to let you hit it. Blatantly out of developers control. BOT BATTLES RIGGED. SHIFT REWARDS TO HUMAN ON HUMAN GAMES. ERASE AI BATTLES. They are walling it off. I’m sorry for the developers , it’s a hard lesson.12/12/26 Still skewed . Dev is weak , can’t even write a cobol algorithm. Much fail, so suck.",
+      "date": "2026-12-12T12:04:38-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14904619822",
+      "score": 5,
+      "text": "Www\nWww",
+      "date": "2026-12-12T10:05:43-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14904400138",
+      "score": 5,
+      "text": "Love it\nIf you get this you will have so much fun you get to get more cards and even rare ones and take a screenshot and say that you have a card",
+      "date": "2026-12-12T09:02:13-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14903921201",
+      "score": 1,
+      "text": "This game STINKS\nThis game stinks made strictly on luck. \nno skill to win so easy for people to watch a YouTube video and copy a 90% winning deck.",
+      "date": "2026-12-12T06:50:54-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    },
+    {
+      "id": "14902615533",
+      "score": 5,
+      "text": "Amazing\nAmazing",
+      "date": "2026-12-11T23:28:46-07:00",
+      "url": "https://apps.apple.com/us/app/id6479970832?see-all=reviews",
+      "helpful": 0
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Apple 官方游戏畅销榜",
+      "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=50/genre=6014/json"
+    },
+    {
+      "label": "Apple 商店详情",
+      "url": "https://itunes.apple.com/lookup?id=6479970832&country=us"
+    },
+    {
+      "label": "Apple 最近评论 RSS",
+      "url": "https://itunes.apple.com/us/rss/customerreviews/id=6479970832/sortBy=mostRecent/json"
+    },
+    {
+      "label": "App Store",
+      "url": "https://apps.apple.com/us/app/pok%C3%A9mon-tcg-pocket/id6479970832?uo=4"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

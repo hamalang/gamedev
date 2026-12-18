@@ -1,0 +1,457 @@
+{
+  "key": "steam-730",
+  "platform": "steam",
+  "id": "730",
+  "rank": 1,
+  "raw_rank": 1,
+  "title": "Counter-Strike 2",
+  "developer": "Valve",
+  "genre": [
+    "Action",
+    "Free To Play"
+  ],
+  "store_url": "https://store.steampowered.com/app/730/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg?t=1793054556",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/4ef95eed5fcd98c576bf13e024bc6c845b622132/ss_4ef95eed5fcd98c576bf13e024bc6c845b622132.1920x1080.jpg?t=1793054556",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_13bb35638c0267759276f511ee97064773b37a51.1920x1080.jpg?t=1793054556",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_0f8cf82d019c614760fd20801f2bb4001da7ea77.1920x1080.jpg?t=1793054556"
+  ],
+  "description": "  For over two decades, Counter Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter Strike 2.  A free upgrade to CS:GO, Counter Strike 2 marks the largest technical leap in Counter Strike’s history. Built on the Source 2 engine, Counter Strike 2 is modernized with realistic physically-based rendering, state of the art networking, and upgraded Community Workshop tools.  In addition to the classic objective-focused gameplay that Counter Strike pioneered in 1999, Counter Strike 2 features: All-new CS Ratings with the updated Premier modeGlobal and Regional leaderboardsUpgraded and overhauled mapsGame-changing dynamic smoke grenadesTick-rate-independent gameplayRedesigned visual effects and audioAll items from CS:GO moving forward to CS2",
+  "short_description": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2.",
+  "updated": null,
+  "release_date": "Aug 21, 2012",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 590859,
+  "peak_players": 1178163,
+  "rating_summary": {
+    "num_reviews": 50,
+    "review_score": 8,
+    "review_score_desc": "Very Positive",
+    "total_positive": 1306093,
+    "total_negative": 232148,
+    "total_reviews": 1538241
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "242107106",
+      "score": 5,
+      "text": "Before i played this game i was unemployed, homeless, got no bitches, and depressed. Now I am a millionaire with the love of my life, still depressed because no one could ever be happy playing this game. Volvo pls fix.",
+      "date": "2026-11-27T04:08:23.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199128231815/recommended/730/",
+      "helpful": 37
+    },
+    {
+      "id": "241515975",
+      "score": 1,
+      "text": "VAC Live sounds good in theory, but it needs fixing. I never used cheats, played CS since 2005, continuously since CS:GO dropped. Funtime enjoyment on the evenings, always worked well as a Linux gamer. \n  Enduring crazy amounts of rage hackers over the years was worth it for the relaxed MM/Premier vibe to me, but now I guess everyone who can hit a few scout shots on D2 is in danger of getting banned.\n\nThe game is great, but hard to recommend a game you can't play.",
+      "date": "2026-11-24T21:33:00.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197976096488/recommended/730/",
+      "helpful": 32
+    },
+    {
+      "id": "243008993",
+      "score": 5,
+      "text": "When it comes to shooter games, Counter-Strike is one of the best. The mechanics are captivating, all the maps are super cool, and the guns feel truly tactical. My only real complaint about this game is the playerbase. As a European player, and a woman, 99% of all games I play I've dealt with sexism, misogyny, racism, and general unkindness, Usually from Russian or Polish men. I really wish there was a way to filter out specific regions, like in games like Valorant, so I wouldn't have to queue with these people, but unfortunately I can't. I still really recommend this game to anyone wanting a classic shooter game, but if you're a sensitive soul, this game might not be for you.",
+      "date": "2026-12-03T22:01:03.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199093181771/recommended/730/",
+      "helpful": 36
+    },
+    {
+      "id": "240794057",
+      "score": 5,
+      "text": "veri good game to enjoy with full heart, especially to talk frendly and positvly with your bad teamtes and friends. to have such positive converstaions about how they hit 2 out of 17 hits. very pleasent experience, would recomment to my granpa",
+      "date": "2026-11-22T15:47:06.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199735743772/recommended/730/",
+      "helpful": 12
+    },
+    {
+      "id": "242834269",
+      "score": 1,
+      "text": "From my favourite FPS game, to my most hated. It receives no love, no good updates, the cheater and bot problem just grows, the rank system is awful, simply no way to enjoy the game anymore. I have tried coming back a handful of times by now, every time it just ends up being dry and massive loss streaks due to cheaters. There is no reason to keep playing it until a new anti cheat and more consistent updates. Such an amazing game just gone to waste, #hopium for it getting the love it deserves one day. Hackers everywhere? Add chickens! Smh.",
+      "date": "2026-12-01T09:57:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199405206015/recommended/730/",
+      "helpful": 15
+    },
+    {
+      "id": "243535830",
+      "score": 5,
+      "text": "wow, this game, what a game, it is a game, I very much game when playing this game, if not for this game I would be no game, game is life, life is game, we are all but living reflections of ourselves, this game teaches you to see that, please don't play it if you are scared of opening your third eye for it will do scary things to man not ready for it.",
+      "date": "2026-12-11T06:25:22.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199003815913/recommended/730/",
+      "helpful": 10
+    },
+    {
+      "id": "242141794",
+      "score": 5,
+      "text": "Diese ist not gut because so viele Cheater. Valve please reparieren das.",
+      "date": "2026-11-27T09:18:45.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198601070288/recommended/730/",
+      "helpful": 16
+    },
+    {
+      "id": "243188166",
+      "score": 1,
+      "text": "Great game for autistic cheater kids, volvo thank you for bad anti cheat",
+      "date": "2026-12-06T10:35:23.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198596256034/recommended/730/",
+      "helpful": 11
+    },
+    {
+      "id": "240861098",
+      "score": 1,
+      "text": "CS2 is broken solely because it has no anticheat. Every game you play, whether Premier or FACEIT, has a cheater, and on top of that, you waste a lot of time for so few points.",
+      "date": "2026-11-23T15:40:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198844863874/recommended/730/",
+      "helpful": 10
+    },
+    {
+      "id": "240673874",
+      "score": 5,
+      "text": "good if u like staying the same elo and having the best teammates any game can offer",
+      "date": "2026-11-21T01:35:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199167566550/recommended/730/",
+      "helpful": 9
+    },
+    {
+      "id": "243818368",
+      "score": 1,
+      "text": "By far the worst game ever you search for a game get the turkish national team 5 stack in their prime playing better than fnatic in 2014 as enemy team while you get some completely useless trashtalking bots in your team 10/10 would uninstall again.",
+      "date": "2026-12-14T20:56:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198093759719/recommended/730/",
+      "helpful": 8
+    },
+    {
+      "id": "240686205",
+      "score": 1,
+      "text": "got a 31 day ban just for playing in a party with an \"alleged\" cheater\nGreat job, valve, thanks a lot!",
+      "date": "2026-11-21T06:37:22.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198713858174/recommended/730/",
+      "helpful": 4
+    },
+    {
+      "id": "242335373",
+      "score": 5,
+      "text": "**Unmatched Mechanics, Undisputed King of FPS** \r\n\r\nCounter-Strike 2 is hands down the best first-person shooter ever produced. While plenty of other shooters rely on gimmicks, CS2 proves that pure, raw mechanical skill will always reign supreme. The level of precision required—from spray control and counter-strafing to utility lineups and map control—creates a skill ceiling that no other game on the market can touch. \r\n\r\nTo be completely honest, the game does have one major issue: cheaters. Running into hackers can definitely sour a match, and it’s the one thing holding the experience back from total perfection. \r\n\r\nAside from that single flaw, CS2 is a masterpiece. The adrenaline rush of a clutch round and the satisfaction of outsmarting your opponents are second to none. If you are a fan of FPS games, you owe it to yourself to play this. 10/10 recommendation.",
+      "date": "2026-11-28T06:56:50.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198698601844/recommended/730/",
+      "helpful": 11
+    },
+    {
+      "id": "243676903",
+      "score": 5,
+      "text": "Good game, but need new powered anticheat. If this game have a good anticheat it can be the best game in the worl",
+      "date": "2026-12-12T22:41:04.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198705597215/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "240736049",
+      "score": 1,
+      "text": "The game is filled with case farming bots, more than half of all Deathmatch gamemode \"players\" are fully automated bots. Valve doesn't give a shit",
+      "date": "2026-11-21T21:04:22.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197960465565/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "242885203",
+      "score": 1,
+      "text": "Couldn't care less about the cheating, gambling, and toxicity. But the day you came out with pets and decided to give me a all white chicken is the day you lost me not a black, green, blue, yellow well i would've taken a brown chicken over this.",
+      "date": "2026-12-02T00:49:39.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198165130220/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "240632499",
+      "score": 1,
+      "text": "Play for fun, dont play rank cuz everyone is hacking above a certain hours and they dont even hide it.",
+      "date": "2026-11-20T13:18:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198802882499/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "240722863",
+      "score": 1,
+      "text": "Cheating is allowed, and there are absolutely no consequences for it. Playing this game feels like stepping out onto the streets of a country ruled by anarchy.\n\nWere you incredibly lucky and didn't encounter a cheater in your match? Well, say hello to the smurfs instead. You'll never get to play against people who are actually at your skill level.\n\nIf you're reading this, I'm begging you: For your own sake, stay away from this game. Play its alternatives instead.",
+      "date": "2026-11-21T17:32:49.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198043547996/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "242265390",
+      "score": 1,
+      "text": "The game is infested with cheaters, and it has for many years, but I feel that lately cheaters have become more blatant and there's more of them, reports seem to do nothing, I check accounts I've reported from time to time to see if they've been banned, but nothing. \n\nglobal offensive, while not perfect, seemed to have a better system against cheaters, many have called for it, but I'll add to it, something needs to be done.",
+      "date": "2026-11-27T21:22:42.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198598461305/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "241608842",
+      "score": 1,
+      "text": "Fun core gameplay but the lack of a working anti-cheat makes it hard to enjoy",
+      "date": "2026-11-25T06:03:51.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198733995698/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "243163246",
+      "score": 1,
+      "text": "This game is the most bland, boring experience. It pains me to open this game cause my friends want to play it. of this whole store and all the options it is the worst hour and a half of gaming and i just had to review.",
+      "date": "2026-12-06T01:14:35.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199057262120/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243883627",
+      "score": 1,
+      "text": "My frustration with this game has been the way they address cheaters.. There is now a \"VacNet\" program which is basically an AI tool that \"detects irregular gameplay\".. it does a poor job in that it constantly hits false positives... and there is no appeal process. I have 1600 hours on this game; and when I play with my friends that are new (and not prime account holders), we get put into lobbies with newer players. I have been banned twice now (first 24 hours; second 7 days), both times I was using the Scout rifle.. I would avoid that weapon as it seems others are getting banned for using this weapon.",
+      "date": "2026-12-15T20:29:52.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198081355832/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "243916060",
+      "score": 5,
+      "text": "the game is amazing, the community is full of insufferable, miserable assholes",
+      "date": "2026-12-16T09:07:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199103714809/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "240588137",
+      "score": 1,
+      "text": "Broken video game, bans legit players yet they'll let spin botters drop 50 flying awp kills and get no vac live interference",
+      "date": "2026-11-19T19:01:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199567897594/recommended/730/",
+      "helpful": 3
+    },
+    {
+      "id": "243990348",
+      "score": 5,
+      "text": "Counter-Strike 2 is an amazing game. I love the competitive gameplay, realistic graphics, and intense matches. I really enjoy playing with my friends. Highly recommended!",
+      "date": "2026-12-17T12:06:07.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198769724510/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243990190",
+      "score": 5,
+      "text": "I love Counter-Strike 2. The gameplay is exciting, competitive and fun. Great game!",
+      "date": "2026-12-17T12:02:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198718571260/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243940519",
+      "score": 1,
+      "text": "This game became game of cheaters now.... it's pointless to play this game.. no anti-cheat no nothing",
+      "date": "2026-12-16T17:21:10.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199173850986/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243879514",
+      "score": 5,
+      "text": "the best game in the world and the best player in this game is goat s1mple",
+      "date": "2026-12-15T19:20:16.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198661250108/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243861078",
+      "score": 1,
+      "text": "Got banned just because we had a SSG player in our team. Amazing game 10/10 would recommend for anyone that wants to play on bad servers and terrible anti-cheat.",
+      "date": "2026-12-15T14:10:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199224832062/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243745032",
+      "score": 1,
+      "text": "Fun game to play but sadly to many cheaters are in the game and they are busy to add skins for chickens in the game insted of anticheat",
+      "date": "2026-12-13T18:52:07.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198591450921/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243675912",
+      "score": 1,
+      "text": "dogshit game, filled with russian cheating no lifers who rather hack in videogames than go fight for their own country, free jewkrain. Fuck valve",
+      "date": "2026-12-12T22:25:16.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198952470760/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243675495",
+      "score": 1,
+      "text": "this game has made me have a crippling gambling addiction i have spent all of my hard earned money on this game. other than that great game with lots of minorites to make fun of.",
+      "date": "2026-12-12T22:17:49.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198628572770/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243652518",
+      "score": 1,
+      "text": "ass game, fix vac and fix game you fuckin morons",
+      "date": "2026-12-12T16:44:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199475119462/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243402390",
+      "score": 1,
+      "text": "This game has just been neglected, no dev listens to the community, no one cares about the game anymore, the game is worst than tf2 with the bot waves, It's close to unplayable, you can't solo que because you just get apes that can't even aim, other thing, you 5 stack and boom, waller, very fun game, 0 content, 0 enjoyment, 0 anything, Thank you valve for ruining what could have been the best game ever, maybe your next game will not die if you listen to the community, It's so simple what we want",
+      "date": "2026-12-09T12:16:33.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199123564375/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "243400599",
+      "score": 1,
+      "text": "Full of russians and east europe players that dont talk, little to no english and yells into the mic at random! everyone match is a gamble on what you are getting. Cheaters are everywhere!",
+      "date": "2026-12-09T11:38:42.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197983864850/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "243342197",
+      "score": 5,
+      "text": "Great competitive game. I enjoy playing with friends and improving my skills. The gameplay is challenging and fun.",
+      "date": "2026-12-08T16:13:47.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198758836906/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243326044",
+      "score": 5,
+      "text": "CS2 is a competitive tactical FPS with a high skill ceiling. I enjoy the gunplay, teamwork, and competitive matches. There is always something new to learn and improve. Overall, a great game for players who enjoy challenging FPS games.",
+      "date": "2026-12-08T12:23:40.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198599792483/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243309739",
+      "score": 5,
+      "text": "a nice game full of cheaters, has a lot more potential than it currently has, only if anti cheat is fixed",
+      "date": "2026-12-08T04:36:31.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198664847561/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243284677",
+      "score": 5,
+      "text": "this is the game if u want to spend all ur money and argue with albanians russians and french retards. i love this game and i hate it also but best game ever with great anti cheat",
+      "date": "2026-12-07T19:09:20.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199368264284/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243258270",
+      "score": 5,
+      "text": "I guess I'll start off with this, I love Valve's games. They are fun to play and especially with buddies. I have countless hours put into Left 4 Dead 1 & 2, the half-life series, portal, TF2, etc. \r\n\r\nWith that being said, my biggest complaint is the community or a portion of the community and even more specifically the ranked/competitive community. \r\n\r\nTo be blunt I have been VAC lived ~3 times by the time I'm writing this... Oh you must've been cheating you have walls or aim-bot or what have you. Short answer no, no I don't and I never have. \r\n\r\nYou can or even will be punished for doing good, exceptionally good. There are a select maps that I find myself using the scout on, I'm not pro-league status with it or anything but I know how to pull off wall bangs, and no-scopes to a scary accuracy. I know where to place my \"crosshair\" so to speak or where it is on the weapon. On top of this I have map knowledge and common sense to know where an enemy player is going to be or where they are already. \r\n\r\nThese things aren't new or cheating, its pouring hours into a game that I've played for nearly a decade. Both on this account and my account I've had since I was a child.\r\n\r\nYet despite this, I've been labeled a cheater/hacker. With no way to defend myself. I've reached out to steam support a couple of times but they had their hands tied. Which I get there's only so much you can do and if they'd bend the rules for one person they'd have to bend the rules for everyone.\r\n\r\nIt's not necessarily Valve's fault either, it mostly falls on abuse of the VAC live reporting system. Now I can't say I know how it works or anything to that extent. However, I can describe it as best as I can with the knowledge I have and maybe someone can correct me but, it essentially acts as a in-game monitoring system that receives player input and cross-references that with gameplay footage or \"highlights\". Say you're reported for getting headshots or kills through smoke. Players can report it and VAC live picks it up and reviews the incident. If it detects irregularities in gameplay, and it will put a freeze on your account being able to play matches. This in-pair with being with a buddy or with a stack causes the players in queue with you to also receive a Temporary ban. \r\n\r\nAs stated before, I received 3 VAC lives, which resulted in a full month ban of participating in Competitive matches with friends, being marked as irregular gameplay. In return some buddies received a temporary ban as well. \r\n\r\nThat in a nutshell is my biggest gripe with the game. \r\n\r\nSince then every competitive match I've played I have to catch myself playing well, and dumb my playstyle down or hold back in anticipation of a 4th VAC live. \r\n\r\nAgain I don't intend to put blame on Valve, however I feel there needs to be more added to VAC live' anti-cheat software to more accurately apply these bans to real cheaters/hackers instead of the players that are just simply playing well, and irritating the enemy team. \r\n\r\nI enjoy playing the game, but I think I might just take a step back from it for now and honestly might sell my inventory. \r\n\r\nIf you've taken the time to read all of this, thank you. I hope this provides some perspective from the other side of the VAC Live system.",
+      "date": "2026-12-07T10:31:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199178595315/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243240007",
+      "score": 1,
+      "text": "The cheating issue in this game has gotten out of hand. My account was suddenly flagged simply because I was paired with a someone who happened to be cheating in a single match. I am unable to report them properly or file an appeal, even though I was just caught in the crossfire.",
+      "date": "2026-12-07T01:37:11.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198652269707/recommended/730/",
+      "helpful": 2
+    },
+    {
+      "id": "243225830",
+      "score": 5,
+      "text": "Counter-Strike 2 is an amazing game that combines beautiful graphics, intense action, and competitive gameplay. The maps look great, the weapon mechanics feel satisfying, and every match offers a unique experience. What makes CS2 special is its competitive environment, where skill, teamwork, strategy, and quick reactions really matter. Whether you play casually with friends or aim to reach the highest ranks, there is always something to improve and enjoy. The game can be challenging and sometimes frustrating, but that's part of what makes every victory feel rewarding. Overall, CS2 is a beautiful, exciting, and highly competitive game worth playing.",
+      "date": "2026-12-06T20:41:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198213417427/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243218157",
+      "score": 1,
+      "text": "Most unoptimized game I have ever played besides GTA pc ports. I've spent more time trying to get this game working rather than actually playing. The only reason I continue to try is because I've been a CS fan since cs 1.6 days. But for a new comer, I just couldn't recommend this game.\nMy specs \nProcessor\t13th Gen Intel(R) Core(TM) i7-13700HX (2.10 GHz)\nInstalled RAM\t16.0 GB (15.7 GB usable)\nGraphics card\tNVIDIA GeForce RTX 4050 Laptop GPU (6 GB)\nIntel(R) UHD Graphics (128 MB)",
+      "date": "2026-12-06T18:38:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199629115915/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243201215",
+      "score": 5,
+      "text": "Aside from the cheaters, this game is great.\n\nNot as great as Counter Strike Global Offensive but there is no alternative in the market better than CS2.\nValorant is for people looking for e-daters.",
+      "date": "2026-12-06T14:20:07.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199569203177/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243192778",
+      "score": 5,
+      "text": "it's a very good game the only issue i face sometimes is ping too much high sometimes except that everything is crazy",
+      "date": "2026-12-06T12:02:32.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199775874691/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243188464",
+      "score": 1,
+      "text": "the hit registration and the anti cheat suck you cant even headshot consistently even after turning off damage prediction all of the teammates come from the same motherfucking country i cant understand anyone just dont play this game",
+      "date": "2026-12-06T10:41:02.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198710972045/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243091847",
+      "score": 1,
+      "text": "i bought this game ten years ago and i didnt know anything about computers so i never had the chance to play it in the last 4 weeks i really started to get into it and the only thing i hate is the fact that when i play casuals i get kicked or voted to be kicked becasue im not veary good i have had a better experince playing wingman but the wait time is crazy i think that people shouldent be so quick to jugde. im goijing to keep trying to play the game but im loseing intrest not that it matters",
+      "date": "2026-12-05T03:11:13.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198156409600/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243081620",
+      "score": 5,
+      "text": "When i say it i speak from the bottom of my heart, people that spend more then 500 Hours on this game are genuine anomaly or forced to play this ass, you hit headshots by rolling a dice, at least there is almost no woman in this game",
+      "date": "2026-12-04T23:24:24.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199649694070/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "243045419",
+      "score": 5,
+      "text": "really good game if you want to learn russian and spend your savings",
+      "date": "2026-12-04T13:27:14.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198690449453/recommended/730/",
+      "helpful": 1
+    },
+    {
+      "id": "242968315",
+      "score": 5,
+      "text": "After all these years, it is still the best and most competitive shooter game",
+      "date": "2026-12-03T08:45:02.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198773654642/recommended/730/",
+      "helpful": 1
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/730/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=730&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

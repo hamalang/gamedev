@@ -1,0 +1,55 @@
+{
+  "key": "steam-1422450",
+  "platform": "steam",
+  "id": "1422450",
+  "rank": 6,
+  "raw_rank": 6,
+  "title": "Deadlock",
+  "developer": "Valve",
+  "genre": [
+    "Action"
+  ],
+  "store_url": "https://store.steampowered.com/app/1422450/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.1920x1080.jpg?t=1790716179",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/1a5a68e51d6aff5e2910410f84854c4c39af68cc/ss_1a5a68e51d6aff5e2910410f84854c4c39af68cc.1920x1080.jpg?t=1790716179",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/52159118573367c304c43fc9ed85588c0c518a19/ss_52159118573367c304c43fc9ed85588c0c518a19.1920x1080.jpg?t=1790716179",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/ac02851ede518092df55746dbc98a199c91d7411/ss_ac02851ede518092df55746dbc98a199c91d7411.1920x1080.jpg?t=1790716179"
+  ],
+  "description": "EARLY DEVELOPMENT BUILDDeadlock is still in early development stages with lots of temporary art and experimental gameplay.LIMITED ACCESSAccess to Deadlock is currently limited to friend invites via our playtesters.",
+  "short_description": "Deadlock is a multiplayer game in early development.",
+  "updated": null,
+  "release_date": "To be announced",
+  "price": null,
+  "currency": "USD",
+  "is_free": false,
+  "players": 164391,
+  "peak_players": 182991,
+  "rating_summary": {
+    "num_reviews": 0,
+    "review_score": 0,
+    "review_score_desc": "No user reviews",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [],
+  "review_error": "Valve 未返回公开评价样本；见商店/社区讨论。",
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1422450/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=1422450&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

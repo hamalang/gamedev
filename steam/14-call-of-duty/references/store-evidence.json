@@ -1,0 +1,456 @@
+{
+  "key": "steam-1938090",
+  "platform": "steam",
+  "id": "1938090",
+  "rank": 14,
+  "raw_rank": 14,
+  "title": "Call of Duty®",
+  "developer": "Treyarch, Raven Software, Beenox, High Moon Studios, Sledgehammer Games, Infinity Ward, Activision Shanghai, Demonware",
+  "genre": [
+    "Action"
+  ],
+  "store_url": "https://store.steampowered.com/app/1938090/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/23af6cf41e2d09620caa07700a4cb3288dbcbaa8/header.jpg?t=1797010951",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797010951",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1797010951",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1797010951",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/c487faffcf6ee3dab12f7973265fc0608c621275/ss_c487faffcf6ee3dab12f7973265fc0608c621275.1920x1080.jpg?t=1797010951"
+  ],
+  "description": "The Call of Duty® experience supports Modern Warfare® 4, Black Ops 7 and Call of Duty®: Warzone™.Call of Duty®: Modern Warfare® 4 brings players Warfare Without Limits.In Call of Duty®: Black Ops 7, Treyarch and Raven Software are bringing players the biggest Black Ops ever.Call of Duty®: Warzone™ is the massive free-to-play combat arena, featuring Battle Royale and Resurgence.Call of Duty® Points (CP*) are the in-game currency that can be used in Modern Warfare® 4, Black Ops 7, Black Ops 6, Modern Warfare® III, Modern Warfare® II and Call of Duty®: Warzone™ to obtain new content.Call of Duty®: Modern Warfare® 4, Call of Duty®: Black Ops 7, Call of Duty®: Black Ops 6, Call of Duty®: Modern Warfare® III, Call of Duty®: Modern Warfare® II or Call of Duty®: Warzone™ required to redeem. Sold / downloaded separately.CP purchased may also be used to obtain in-game content in certain Call of Duty® games with CP functionality enabled*. Each game sold separately.",
+  "short_description": "The Call of Duty® experience supports Modern Warfare® 4, Black Ops 7 and Call of Duty®: Warzone™.",
+  "updated": null,
+  "release_date": "Oct 27, 2022",
+  "price": null,
+  "currency": "USD",
+  "is_free": false,
+  "players": 58987,
+  "peak_players": 66572,
+  "rating_summary": {
+    "num_reviews": 50,
+    "review_score": 5,
+    "review_score_desc": "Mixed",
+    "total_positive": 142055,
+    "total_negative": 104432,
+    "total_reviews": 246487
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [
+    {
+      "id": "240578645",
+      "score": 1,
+      "text": "DESYNC, GHOST BULLETS, MW4 = HUGE CRAP..\nGreat gunplay ruined by terrible servers. Half of my magazine doesn't register, and I constantly die behind cover. Unplayable until they fix the netcode..\n\nA quick update: instead of fixing the servers or adding a new map for Battle Royale (the current one was designed ONLY for the DMZ mode), the developers are adding pink skins to the in-game store… so…\nAs for comments like \"you don't know how to play, so don't judge the game\" – in the previous Call of Duty, I reached the TOP250 RANKED PLAY, and I play in lobbies at that exact skill level.\nAs far as I’m concerned, this discussion is over.",
+      "date": "2026-11-19T16:03:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199694049327/recommended/1938090/",
+      "helpful": 119
+    },
+    {
+      "id": "243303818",
+      "score": 1,
+      "text": "Took 1100 Cod Points away from account that was included in Vault Edition \"technical error\" SBMM ruins casual experience. Good game at core, decisions made by devs make game not gud",
+      "date": "2026-12-08T01:59:43.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198071050164/recommended/1938090/",
+      "helpful": 72
+    },
+    {
+      "id": "242809857",
+      "score": 1,
+      "text": "the skill based match making ruins it can never play a chill game every game just feels like ranked pure sweat lobbies",
+      "date": "2026-11-30T23:27:41.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199547868417/recommended/1938090/",
+      "helpful": 53
+    },
+    {
+      "id": "243635250",
+      "score": 5,
+      "text": "When a clown spawns into Shipment, he doesn't become a king. Shipment becomes a circus.",
+      "date": "2026-12-12T12:41:29.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198606911561/recommended/1938090/",
+      "helpful": 28
+    },
+    {
+      "id": "241931195",
+      "score": 1,
+      "text": "Aim assist power is being reduced for PC controller players.... I didn't like it,, why are PlayStation consoles so powerful????\n\nSo I will rate it 4.90/10",
+      "date": "2026-11-26T09:40:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199469187241/recommended/1938090/",
+      "helpful": 36
+    },
+    {
+      "id": "240724370",
+      "score": 1,
+      "text": "The aim assist is insane and every match feels like it just wants to keep you at a 1kd. \nYou cannot go two games in a row doing well. It feels like every match is specifically made to keep you at a 1kd and you just get absolutely demolished, or demolish the next lobby.  \nOn top of the fact half the time it feels like your bullets go through people and others do the same. The hit registration is so buns and inconsistent it feels rigged. \n\nOn top of the fact that half the time when you load up the game the graphics look like glossed over silly putty and you have to restart your game 2-3 times to get it to actually load in. (This is after you spend time downloading shaders and doing that restart)\n\nCampaign was great. Multiplayer is absolute bunz. Hard skip on this garbage.",
+      "date": "2026-11-21T17:55:43.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198258904817/recommended/1938090/",
+      "helpful": 13
+    },
+    {
+      "id": "243311658",
+      "score": 1,
+      "text": "Regretting getting this this time around. I got the vault edition as a birthday present which included blackcell. I ran through it loving the game despite its issues as I've been playing since the early days of COD. Logging on today to find that I had 1100 cod points taken absolutely blew my mind. First off, how are you accidentally granting extra points and second, how are you only just noticing this and taking them? And let me be clear, I don't think I actually had 1100 extra granted, because I got the 1100 from the blackcell, then worked through the pass for the 2000, bought the one 4.99 bundle for 500 more, plus I had some from the previous stuff I had done on COD. I had enough to get one bundle and the next seasons basic pass. MOST companies would have admitted it was an error on their end and rode the good PR to the bank, but it would appear Activision is incapable and as I saw someone reference before \"it's scummy like Mr. Krabs forcing a guy to un-watch a movie.\". I will continue to play the game because I'm not for wasting other peoples money, but I will not be spending a single dime further in this game.\n\nEdit - 12/14/2026 \n\nThey have reversed the decision to take the points from people and while I am happy about that, I stand by what I said and will be leaving this review as-is so people know what they can expect from Activision and still not spend any money further with them.",
+      "date": "2026-12-08T05:33:55.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198252650804/recommended/1938090/",
+      "helpful": 21
+    },
+    {
+      "id": "243414946",
+      "score": 1,
+      "text": "I don't recommend buying a game from a company that can just go into your account and take away your assets.\r\n\r\nThe game itself plays fine, which makes what Activision is doing outside the match even worse. In a single day, they quietly removed 1,000 COD Points from my account without any proof, transaction history, or log. There is no balance ledger for players to verify anything - you're just expected to blindly trust them when they subtract currency you earned or paid for.\r\n\r\nIt’s a terrible move, and if companies get away with this now, it sets a precedent where they can just steal your points, scores, or digital assets whenever they want.",
+      "date": "2026-12-09T15:47:09.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198059361121/recommended/1938090/",
+      "helpful": 12
+    },
+    {
+      "id": "243349873",
+      "score": 1,
+      "text": "Took cod points away from players over a month later because of a mistake THEY made, and are now sending players into the negative or removing bundles. Aren't even telling players the exact number taken away. Can't even eat a $10 mistake that wasn't properly communicated to players. Other companies have given out currency for less.",
+      "date": "2026-12-08T18:05:01.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198103201017/recommended/1938090/",
+      "helpful": 9
+    },
+    {
+      "id": "242490348",
+      "score": 1,
+      "text": "Ich habe selten so viel Geld und Lebenszeit in etwas gesteckt, das sich so wenig über mich freut. Vollpreis bezahlt, und trotzdem sehe ich mehr Shop-Banner als Spielszenen. Jedes Update ist ungefähr so groß wie die Festplatte der NASA, und danach läuft trotzdem weniger als vorher.\n\nDie Server haben die Zuverlässigkeit einer Wettervorhersage für den übernächsten Monat. Ich habe gestorben, bevor ich überhaupt gelandet bin. Die Trefferabfrage arbeitet nach dem Prinzip „Glaube versetzt Berge“: Ich treffe nach meinem Glauben, das Spiel sieht das anders.\n\nDas Matchmaking stellt mich zuverlässig gegen Leute, die offenbar seit 2009 nichts anderes tun. Der eine Mitspieler, den ich bekomme, läuft im ersten Gefecht gegen eine Wand und bleibt dort.\n\nSkins für 20 Euro, Battle Pass, noch ein Pass für den Pass. Irgendwann kaufe ich mir einen Skin, der genauso aussieht, wie ich mich nach einer Runde fühle.\n\nFazit: Ich deinstalliere es nach jeder Runde und installiere es am nächsten Abend wieder. Das ist keine Empfehlung, das ist eine Abhängigkeit. Finger weg.",
+      "date": "2026-11-28T21:42:40.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198377225328/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "242204488",
+      "score": 1,
+      "text": "Campaign was a fun once off, DMZ was fun while it lasted. It's too repetitive and losing your operator is to expensive, turns into a mindless gameloop with a shop selling you advantages to win over other players in the game. I did not play Activision games in a long time, this reminds me why",
+      "date": "2026-11-27T15:53:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197966448459/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "242314085",
+      "score": 5,
+      "text": "I really enjoyed the Campaign and Warzone. The gameplay is fun, but still loyal to Lucia, so I only play when I have some spare time. vnce, ch4, one I hope I get the chance to play with you guys someday.",
+      "date": "2026-11-28T04:04:59.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198132722698/recommended/1938090/",
+      "helpful": 4
+    },
+    {
+      "id": "243358154",
+      "score": 1,
+      "text": "They stole everyones CoD points. If you have blackcell and diddn't spend the the points, they straight up jacked 1000 from your account, and left you a notification and told you they took from your account. They actually spent time to update the game to steal your currency. I came back during black ops 7, bought blackcell on that game too. After they now stole my cod points, I am making a promise to never ever under any circumstance purchase another call of duty, or support them in any way. I am deleting the launcher, deleting every shred of call of duty from my life. Uninstalling black ops 2 from my playstation, and Black ops 3 is broken in the trash. Do not ever blatantly steal from your audience.",
+      "date": "2026-12-08T20:08:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198084669328/recommended/1938090/",
+      "helpful": 9
+    },
+    {
+      "id": "240620314",
+      "score": 1,
+      "text": "I got a chat ban for saying some \"colorful\" language. aka Call of duty's staple feature, I can't condone purchasing a game like this with any type of moderation like this, especially when numerous other people are doing the same.",
+      "date": "2026-11-20T08:15:01.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197997553052/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "243865970",
+      "score": 5,
+      "text": "Don't trust people who blame auto aim in MP, I played it for over 20 hours and I can say it is fun. You can go over 1.0 K/D if you want. Singleplayer is impressive so if you enjoy most of cod single you have To play it. It is really fun game I have met like 1 cheater which I reported instantly and probably the guy is now shadowbanned. DMZ is good but with friends without it it can Be hard if you want to play PVP. PVE is chill and it is like better Delta Force extraction with bigger maps. Worth to buy this game.",
+      "date": "2026-12-15T15:34:00.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199177125890/recommended/1938090/",
+      "helpful": 2
+    },
+    {
+      "id": "243015074",
+      "score": 1,
+      "text": "DISCLAIMER: I have not paid full price for any COD game. I only own MW19 and MW22 which I bought on a huge sale. During the year of any specific COD, I exclusively play Warzone (and the DMZ beta in 2022/23).\n\nI came for Modern Warfare 2019. It devolved into this. Through many failed titles (Vanguard, MW22, BO7) this game has fallen so low that it's just slop at this point. Would recommend as a time-killer but there are plenty of other games out there. This one isn't worth it, unless you're already invested in it :(\n\nI like the realism of Modern Warfare but any time I say that, people hound me for wanting a mil-sim. That's not it. 2019 struck gold for its balance between arcade and realism. It kept the game quick, fresh, and traditional while giving the most beautiful usage of the IW engine we've ever seen. Animations, models, and assets were all detailed and passionate, while the game mechanics were faithful. Yes I know about minimap red dots and how bad the SBMM, squad spawns, and maps were. Some people say that this was the last best COD, and some people say its the beginning of the downfall. It's both. Anyway wrong game.\n\nThat should be the COD standard at this point. MW4 is definitely the closest sibling to 2019, but it's just... boring. It's the same old stuff that we've had for like 3 years, since BO6. They keep using the same assets and color palette as previous games and it gets stale. It is stale. There used to be identity between these games, but it's just become a new campaign and new guns. The look and feel has not changed.\n\nAll this being said, I still like playing this game. It can be fun, especially with friends.",
+      "date": "2026-12-04T00:12:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199102684256/recommended/1938090/",
+      "helpful": 2
+    },
+    {
+      "id": "241846336",
+      "score": 1,
+      "text": "From the wise words of my favourite scholar GaleLovesFeet, I think he summarized this game perfectly: \n\nEvery recent COD, unless you are mentally retarded and loyal to the franchise like a mutt, are ♥♥♥♥♥♥♥ horrible. This game has potential. However, at this point I hate it and want to pull my hair out everytime I play. There are tons of bugs that shouldn't be present in a game that costs AAA prices. Additionally, randomly when loading into the game it shows artifacts that last until you uninstall and reinstall, meaning having to uninstall a nearly 300gb game and reinstalling. Waste of money\n\nIm not going to waste my time writing a longer review, but this game really should and could be better.",
+      "date": "2026-11-25T23:03:54.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198048826797/recommended/1938090/",
+      "helpful": 2
+    },
+    {
+      "id": "243387002",
+      "score": 1,
+      "text": "They just stole 1100 COD points from me. I don't care if they did their math wrong. I spent X amount for a pack so I can have enough for the next season. Others who already spent it are not being penalized, but I am for their mistake?",
+      "date": "2026-12-09T05:57:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198069819409/recommended/1938090/",
+      "helpful": 5
+    },
+    {
+      "id": "242946829",
+      "score": 1,
+      "text": "PvE was a mistake and took a huge part of the risk reward factor and the mode isn't designed around it.\r\n\r\nFor example the Irratiated container is a rare item, it's special when you get one since it demands you go to a irrtiated area to open it dense with a,i and a player could be watching you get in and out.\r\n\r\nSo much of the game is risk evaluation and it's missing if I can just take my Irratiated container spend as much time as I need clearing the a.i and then walk out like nothing happend.\r\n\r\nDmz alread doesn't have a ton of external rewards like skins, in some ways it feels like they made everything free or at least, very simple to unlock.",
+      "date": "2026-12-02T23:05:29.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198159438799/recommended/1938090/",
+      "helpful": 6
+    },
+    {
+      "id": "242983196",
+      "score": 1,
+      "text": "The recent PVE only update just completely ruined the whole DMZ and there is just no incentive to continue playing, sorry...",
+      "date": "2026-12-03T14:28:46.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197961683424/recommended/1938090/",
+      "helpful": 4
+    },
+    {
+      "id": "243346380",
+      "score": 1,
+      "text": "took away COD points THEY accidentally gave out. What kind of selfish company can't own their mistake and just give players some extra money. SBMM is aggressive and exhausting makes it difficult to play with friends of different skill levels. Hit reg is incredibly inconsistent and frustrating. Only saving grace is the campaign.",
+      "date": "2026-12-08T17:13:12.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198093950604/recommended/1938090/",
+      "helpful": 6
+    },
+    {
+      "id": "240479084",
+      "score": 1,
+      "text": "The game isn't good. The game has bad hit detection and horrible gun play. The game has no actual skill to any of it. All the guns have zero recoil and take minimal effort. The player base sucks and is full of sweaty losers. That's not the games fault but what is is the match filler match making system. If your good you get punished for it by getting morons on your team. COD is dead and this game sucks.",
+      "date": "2026-11-18T03:18:57.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199583596039/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "243303951",
+      "score": 1,
+      "text": "Scummy cunts took all my cod points that I paid for and earned from the battlepass! might refund the game!",
+      "date": "2026-12-08T02:03:19.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198124329669/recommended/1938090/",
+      "helpful": 7
+    },
+    {
+      "id": "242992753",
+      "score": 1,
+      "text": "Tired of the heavy updates, game is not playable anymore",
+      "date": "2026-12-03T17:15:25.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198351791562/recommended/1938090/",
+      "helpful": 2
+    },
+    {
+      "id": "243370354",
+      "score": 1,
+      "text": "**A great game ruined by corporate greed, questionable development decisions, and a complete disregard for consumer trust.**\n\nModern Warfare 4 is a genuinely good game at its core. The gunplay, animations, sound design, and overall foundation have incredible potential. Unfortunately, the decisions made by Activision and its development teams make it increasingly difficult to enjoy.\n\nAfter purchasing the Vault Edition, I received 1,100 COD Points through the included BlackCell content. Those points were later removed from my account due to a supposed “technical error,” despite promotional material advertising 1,100 COD Points with BlackCell. Retroactively removing premium content after customers have already paid is unacceptable. Your customers should not have to suffer the consequences of mistakes made by a multibillion-dollar company.\n\nSBMM continues to destroy the casual multiplayer experience. Public matches feel like ranked matches without any of the incentives. Having one good game feels like a punishment rather than an accomplishment. Disbanding lobbies also removes the social experience that made older Call of Duty titles so memorable.\n\nEven more concerning is the community-circulated data suggesting that players who purchase cosmetic bundles may receive more favorable matchmaking. While this hasn't been conclusively proven, the fact that players are questioning whether spending money influences the difficulty of their lobbies speaks volumes about how much consumer trust Activision has lost.\n\nThen there's the increasingly predictable weapon-balancing cycle:\n\n- Release an excessively overpowered weapon.\n- Sell cosmetic bundles featuring that weapon.\n- Capitalize on its popularity.\n- Eventually “rebalance” the weapon.\n- Introduce the next overpowered weapon and repeat the process.\n\nIt's difficult not to question whether weapon balancing is genuinely about improving gameplay or simply manufacturing another opportunity to generate revenue.\n\nBeyond monetization, the community continues to express frustration with numerous fundamental issues:\n\n- Inconsistent hit registration, server desync, and packet bursts.\n- Poor spawn logic and questionable multiplayer map designs.\n- Inconsistent time-to-kill and controversial aim-assist balancing.\n- PC optimization, performance inconsistencies, and stability issues.\n- Cheating and concerns surrounding the effectiveness of RICOCHET.\n- Excessive emphasis on bundles, cosmetics, and battle passes in an already full-priced game.\n\nMeanwhile, AI-powered voice moderation can punish players for profanity in an M-rated game that actively contains profanity, graphic violence, and disturbing themes. There's a significant difference between addressing genuine harassment and policing ordinary mature language in a game marketed toward adults.\n\nWhat happened to prioritizing fun? What happened to creating memorable multiplayer experiences? What happened to earning desirable cosmetics through accomplishments rather than constantly being encouraged to open your wallet?\n\nModern Warfare 2019 was the last Call of Duty that genuinely made me excited to play. Despite its own flaws, it had an atmosphere, identity, and level of immersion that I haven't experienced in another Call of Duty since. Modern Warfare 4 felt like the closest I was ever going to get to experiencing that again, which makes its current state even more disappointing.\n\nI wanted to love this game. I wanted to come home from work, hop online with friends, and enjoy Call of Duty again without feeling like every aspect of my experience was being manipulated to maximize engagement and spending.\n\nInstead, Call of Duty increasingly feels like a monetization platform with a video game attached to it. Player retention seems more important than player satisfaction, and selling the next cosmetic bundle seems more important than addressing longstanding community concerns.\n\nAfter investing years into this franchise, I no longer feel invested in its future. I'm tired of giving Activision the benefit of the doubt, purchasing another full-priced game, and hoping things will improve, only to watch the same problems carry over year after year.\n\nI don't regret the memories I've made playing Call of Duty. I regret believing that the franchise would eventually return to what made those memories possible.\n\n**I don't hate Call of Duty. I miss Call of Duty.**\n\nUnfortunately, Modern Warfare 4 is probably where my journey with this franchise ends. Not because I've outgrown Call of Duty or stopped enjoying its core gameplay, but because I've lost faith in the people responsible for its future.\n\nCall of Duty doesn't have a gameplay problem nearly as much as it has a leadership, monetization, and consumer trust problem.\n\nA franchise with decades of history, an incredibly passionate community, and nearly limitless potential, slowly sacrificing its identity in pursuit of another dollar.\n\n**A good game buried beneath terrible decisions.**\n\n**Not recommend",
+      "date": "2026-12-08T23:35:59.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198847335015/recommended/1938090/",
+      "helpful": 5
+    },
+    {
+      "id": "240817962",
+      "score": 1,
+      "text": "Terrible brainrot slop. Netcode is ass, aim assist is rampant. Spawns in this game are some of the most ridiculous I've ever seen. A lot of the \"best plays\" involve people just straight up getting lucky with spawn killing. Not to mention the maps are designed to be your usual meatgrinder. Community is also terrible on objective gamemodes. Most of the players in this game would be actually fraud-checked if they actually removed aim assist and people actually had to aim. Highly recommend avoiding if you're a MnK player.\n\nCampaign is pretty good though so kudos to them on that.",
+      "date": "2026-11-22T21:58:05.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198002487659/recommended/1938090/",
+      "helpful": 4
+    },
+    {
+      "id": "240764925",
+      "score": 1,
+      "text": "game is ass/garbage, IW is a bunch of retards. please put another 30$ bundle and not fix servers, dicks!",
+      "date": "2026-11-22T07:19:43.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198816747535/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "243310627",
+      "score": 1,
+      "text": "so we just taking everything away now?????? No old camos, cant use old guns in wz, and now removing cod points?",
+      "date": "2026-12-08T05:02:03.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198744393570/recommended/1938090/",
+      "helpful": 5
+    },
+    {
+      "id": "240670432",
+      "score": 1,
+      "text": "Modern warfare used to be a shining light to look forward to. However, this one has lost touch with that and feels like it can not decide whether it wants to be slow or fast paced. Also, SBMM along with the Ai aim bots, ( Titan 2) completely ruin the game. It is easy to notice when a player is using one, usually the player jump firing every corner before you come around it. Per usual the anti cheat does nothing about it. You will be better off playing a older title, or sticking with BO7.",
+      "date": "2026-11-21T00:14:08.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198249180836/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "243704924",
+      "score": 1,
+      "text": "You can't kick someone out of a dmz session everytime you feel like updating the game",
+      "date": "2026-12-13T08:14:17.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199089239599/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "241419213",
+      "score": 1,
+      "text": "I wouldn't recommend it.\n\nThe hit registration is terrible. Only about half of my shots actually register, sometimes even less. At medium range, gunfights are basically a coin toss. It doesn't matter if you shoot first or catch someone from behind. Maybe you're lucky and live closer to the servers. Maybe you won't have these issues.\n\nSemi-auto fire is inconsistent too. The game ignores about half of your clicks. You press the fire button 10 times, and your pistol (for example) only fires 5 shots. You might not notice this at the firing range, but in an actual match? Don't even bother.\n\nSometimes the game won't even let you in. And it's not because of long queues. The game just gets stuck on the login screen. I have enough time to watch a whole video before it finally takes me to the mode selection screen. And by then, there's enough time to watch another one.\n\nMaybe you'll get lucky and experience fewer of these issues, or perhaps none at all. I'm just warning you about what you're getting yourself into.\n\nI'll play through what I paid for. This time, I'm just too stubborn to drop the game and walk away.",
+      "date": "2026-11-24T17:02:48.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198028326724/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "241842968",
+      "score": 1,
+      "text": "Every recent COD, unless you are mentally retarded and loyal to the franchise like a mutt, are fucking horrible. This game has potential. However, at this point I hate it and want to pull my hair out everytime I play. There are tons of bugs that shouldn't be present in a game that costs AAA prices. \n\nIm not going to waste my time writing a longer review, but this game really should and could be better.",
+      "date": "2026-11-25T22:42:44.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198341737479/recommended/1938090/",
+      "helpful": 2
+    },
+    {
+      "id": "243368084",
+      "score": 1,
+      "text": "You make a mistake, you own it. They make a mistake, they take 3 MONTHS to recognize it and then take it back and we all know it's just a ploy to pad their profit margins because when did it happen? Right before the end of the fiscal year. They have the capital to eat it. They know it. You know it. Get bent, Activision.",
+      "date": "2026-12-08T22:54:58.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198014871371/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "243324122",
+      "score": 1,
+      "text": "What a morons... First they added SBMM, which make mp unplayable, and now they remove 1100 cod point because of some shitty issue? This is the first time i've seen such stupid people, who makes a good base for a game and then ruin it with their greed and unwillingness to listen to their players.",
+      "date": "2026-12-08T11:42:05.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198858462533/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "243322252",
+      "score": 1,
+      "text": "Just had my COD Points removed and the math ain't mathing people I know who also have the game had cod points removed and the math also doesn't add up so taking away real money currency without making sure that it shouldn't be there is inexcusable and just feels like a scam.",
+      "date": "2026-12-08T10:56:35.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198091176431/recommended/1938090/",
+      "helpful": 4
+    },
+    {
+      "id": "243865362",
+      "score": 1,
+      "text": "[h1]Disappointing. Either infested with cheaters or completely broken aim assist.[/h1]\r\n\r\nAfter Cold War, I already said I would never buy another Call of Duty title because the SBMM had become absolutely ridiculous. And let's not forget how suspiciously convenient it was that after purchasing a bundle, you suddenly seemed to get a few good matches again. Funny how that works, isn't it?\r\n\r\nWhen the beta came around, I thought MW4 actually looked pretty good, so I decided to give Call of Duty another chance. I was genuinely hyped for this game, only to end up massively disappointed.\r\n\r\nI join a match and get destroyed by people who spend the entire game sitting in corners, holding angles and camping. Some of the killcams look absolutely ridiculous. You can clearly see what appears to be aim lock snapping towards my head, and when I die, the aim suddenly makes unnatural movements.\r\n\r\nOn top of that, apparently I get hit by seven bullets, yet I'm dead almost instantly?\r\n\r\nEven the PC players in my lobbies seem to be using controllers. I wonder why that could possibly be...\r\n\r\nThen there's Call of Duty's absolutely terrible marketing and communication. To give credit where it's due, they did make a mistake with the BlackCell Pass, accidentally granting players 1,000 additional COD Points. They later removed those points, leaving some players effectively with a negative balance, even though the game displayed 0. After a lot of justified backlash, they eventually returned the points.\r\n\r\n[h1]Now, let's talk about SBMM.[/h1]\r\n\r\n[b]Skill-Based Matchmaking is a great concept and a nice feature to have. BUT KEEP IT IN RANKED MODES, NOT CASUAL PLAYLISTS![/b]\r\n\r\nIf you absolutely insist on using SBMM, EOMM or whatever you want to call your matchmaking system, at least stop tuning it so aggressively that every single player is practically forced towards a 1.0 K/D.\r\n\r\nAnd here's another example: I had a match where I was absolutely dominating and ended up with an exceptionally good K/D. This happened shortly after purchasing the Winter Pass.\r\n\r\nSuddenly, I no longer needed four shots to kill someone. I needed seven, while everyone else seemed to kill me in just four.\r\n\r\n[b]In the middle of the same match![/b]\r\n\r\nHow is that even supposed to make sense?\r\n\r\nAnd now I'm probably going to get all the usual comments from people sitting in corners with their controllers, relying on aim assist and telling me that I'm simply bad at the game.\r\n\r\n[b]Here's the thing: You're not necessarily better than anyone else. You're just fortunate enough not to notice how heavily the matchmaking experience can be manipulated against certain players.[/b]\r\n\r\nYou have no idea how frustrating it is until you've experienced it yourself.\r\n\r\n[h1]Call of Duty could be an amazing game again, but as long as matchmaking, questionable aim assist, potential cheating and questionable game mechanics remain this way, I simply cannot recommend it.[/h1]",
+      "date": "2026-12-15T15:23:49.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198836972433/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "243961154",
+      "score": 1,
+      "text": "This fucking game does not want to load up anymore. You fucked up this game and it's entire franchise. I will never breath another dollar to this game again.",
+      "date": "2026-12-16T23:37:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197968914020/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "243943483",
+      "score": 1,
+      "text": "Activision banned me bacause i installed a multi frame gen  to get more frames as i have a rtx3080. Why would they ban me for that when i have never even used cheats ever. Dont buy the game , period as they can ban you at will  without refunding you. They should be ashamed of their behaviour.",
+      "date": "2026-12-16T18:13:59.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198271605464/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "243696877",
+      "score": 1,
+      "text": "JUST REMOVE FUCKING SBMM!!! I'm literally uninstalling the game. Ever since I reached Divergence, my lobbies have become completely UNPLAYABLE. Every damn match feels like a fucking esports tournament. I just want to enjoy the game without sweating my ass off 24/7. REMOVE THIS BULLSHIT SBMM ALREADY!!!",
+      "date": "2026-12-13T05:23:27.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199193099654/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "243474945",
+      "score": 1,
+      "text": "Warzone: A \"realistic military game\" with Nicky Minaj, duck face, turtles, beavis and butthead and other cartoon skins from MW2, MW3, BO6 totally destroy this as a serious military game. Also to much sliding and glowing/animated weapons is not realistic.",
+      "date": "2026-12-10T12:14:15.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198748844659/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "243435813",
+      "score": 1,
+      "text": "They took all my COD points!!!!!!! \r\nI bought the biggest Vault Edition for 99euro + did al season 1 Battle Pass + 100% wager!!!!",
+      "date": "2026-12-09T21:27:26.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198022598397/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "243388092",
+      "score": 1,
+      "text": "It's CoD. It's fun for a few hours, and then they tweak the matchmaking settings to milk you for all the microtransactions you're worth. Everyone's K/D is 0.95 to 1.05. No deviation allowed. If you're already sucked in, it's too late for you. If you're contemplating buying this... just give your money to a homeless person and you'll feel better about it.",
+      "date": "2026-12-09T06:25:49.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198066712297/recommended/1938090/",
+      "helpful": 2
+    },
+    {
+      "id": "243101132",
+      "score": 1,
+      "text": "This game was not designed with me in mind. They should make it so I win, but I lose. Rockstar games, please fix your game. Please implement the win feature.",
+      "date": "2026-12-05T06:50:29.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199377758024/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "243013863",
+      "score": 1,
+      "text": "I had to download nearly 300GB, sign 3 different end user agreements and for some reason disclose my age so I could play the solo campaign (that's all I want\\uninstall after)\n\nI normally don't review games if I don't have anything nice to say but that is absolute nonsense.",
+      "date": "2026-12-03T23:44:00.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198817073410/recommended/1938090/",
+      "helpful": 2
+    },
+    {
+      "id": "242997103",
+      "score": 1,
+      "text": "unless you want to wast your life on non ranked multiplayer but still have skill based match making. then have to wait 4 mouths for them to finaily decide to add it in well after there player count falls completly come out with the whole game at launch or drop the dang price.",
+      "date": "2026-12-03T18:30:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198448329929/recommended/1938090/",
+      "helpful": 2
+    },
+    {
+      "id": "242893044",
+      "score": 1,
+      "text": "At this point I have 375 hours in the game and I'm on Prestige Level 3, but that's as far as I'm going to go.  I assumed that the multiplayer experience would get better as they ironed out the bugs in the game, but if anything its getting worse.  The netcode at this point is objectively terrible.  When you're the one suffering from it, you can easily put 5-7 rounds directly into an enemy only a few feet away and register no hit markers.  It makes entire matches pointless because short of using claymores and other passive weapons, you won't be getting very many kills at all.  \r\n\r\nThe map designs and spawn issues are also unbelievably frustrating.  It is not uncommon to literally be spawned directly in front of an enemy's claymore or bouncing mine and die before you can take a single step.  It's also not uncommon to be spawned directly in front of an enemy who immediately shoots you.  There is no skill in many of these maps.  It is simply pure random chance and that makes it largely pointless.\r\n\r\nFurther, and this is purely just a subjective complaint, the over-the-top, unrealistic character designs continue to plague this franchise with this installment.",
+      "date": "2026-12-02T04:03:07.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198256309861/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "242887846",
+      "score": 1,
+      "text": "shitty customer service on activision wont heklp you access account please dont buy this game",
+      "date": "2026-12-02T01:52:56.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199097932070/recommended/1938090/",
+      "helpful": 3
+    },
+    {
+      "id": "242799726",
+      "score": 1,
+      "text": "spawns are some of the worst i've ever seen in this game. Playing on PC is just playing with a handicap the way controller players get their hands held. this game is just another goyslop trash cod game im getting my money back.",
+      "date": "2026-11-30T20:20:36.000Z",
+      "url": "https://steamcommunity.com/profiles/76561198094187702/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "242679817",
+      "score": 1,
+      "text": "Campaign will not launch. I have over 100 games on steam all work with no issues but this POS game.",
+      "date": "2026-11-29T23:12:24.000Z",
+      "url": "https://steamcommunity.com/profiles/76561197970451076/recommended/1938090/",
+      "helpful": 1
+    },
+    {
+      "id": "242573781",
+      "score": 1,
+      "text": "cant even play multiplayer because of the damn bios firmware shit do not recommend wasting your money on this shit",
+      "date": "2026-11-29T10:49:23.000Z",
+      "url": "https://steamcommunity.com/profiles/76561199859816753/recommended/1938090/",
+      "helpful": 1
+    }
+  ],
+  "review_error": null,
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/1938090/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=1938090&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}

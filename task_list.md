@@ -1,0 +1,76 @@
+# Req2 game development task list
+
+Source snapshot: 2026-12-18. One task per platform is developed in each batch; the batch pauses for user review before the next batch.
+Each task folder contains the matching store evidence and research profile. Tasks are ordered by the captured platform rank.
+
+| Platform | Rank | Game | Task directory | Status |
+|---|---:|---|---|---|
+| Steam | 1 | Counter-Strike 2 | steam/01-counter-strike-2 | in progress — batch 1 |
+| Steam | 2 | Path of Exile 2 | steam/02-path-of-exile-2 | queued |
+| Steam | 3 | Dota 2 | steam/03-dota-2 | queued |
+| Steam | 4 | ROB RUN | steam/04-rob-run | queued |
+| Steam | 5 | Bongo Cat | steam/05-bongo-cat | queued |
+| Steam | 6 | Deadlock | steam/06-deadlock | queued |
+| Steam | 7 | Team Fortress 2 | steam/07-team-fortress-2 | queued |
+| Steam | 8 | PUBG: BATTLEGROUNDS | steam/08-pubg-battlegrounds | queued |
+| Steam | 9 | Rust | steam/09-rust | queued |
+| Steam | 10 | AION 2 | steam/10-aion-2 | queued |
+| Steam | 11 | Tom Clancy's Rainbow Six Siege | steam/11-tom-clancy-s-rainbow-six-siege | queued |
+| Steam | 12 | Warframe | steam/12-warframe | queued |
+| Steam | 13 | Marvel Rivals | steam/13-marvel-rivals | queued |
+| Steam | 14 | Call of Duty® | steam/14-call-of-duty | queued |
+| Steam | 15 | Slay the Spire 2 | steam/15-slay-the-spire-2 | queued |
+| Steam | 16 | War Thunder | steam/16-war-thunder | queued |
+| Steam | 17 | Apex Legends™ | steam/17-apex-legendstm | queued |
+| Steam | 18 | Overwatch® | steam/18-overwatch | queued |
+| Steam | 19 | Geometry Dash | steam/19-geometry-dash | queued |
+| Steam | 20 | VRChat | steam/20-vrchat | queued |
+| iOS | 1 | MONOPOLY GO! | ios/01-monopoly-go | completed — batch 1, awaiting batch review |
+| iOS | 2 | Royal Match | ios/02-royal-match | queued |
+| iOS | 3 | Gossip Harbor®: Merge & Story | ios/03-gossip-harbor-merge-story | queued |
+| iOS | 4 | Roblox | ios/04-roblox | queued |
+| iOS | 5 | Candy Crush Saga | ios/05-candy-crush-saga | queued |
+| iOS | 6 | Royal Kingdom | ios/06-royal-kingdom | queued |
+| iOS | 7 | Kingshot | ios/07-kingshot | queued |
+| iOS | 8 | Whiteout Survival | ios/08-whiteout-survival | queued |
+| iOS | 9 | Pokémon TCG Pocket | ios/09-pokemon-tcg-pocket | queued |
+| iOS | 10 | Last Z: Survival Shooter | ios/10-last-z-survival-shooter | queued |
+| iOS | 11 | Total Battle: War Strategy | ios/11-total-battle-war-strategy | queued |
+| iOS | 12 | Township | ios/12-township | queued |
+| iOS | 13 | Gardenscapes | ios/13-gardenscapes | queued |
+| iOS | 14 | Toon Blast | ios/14-toon-blast | queued |
+| iOS | 15 | Free Fire: Winterlands | ios/15-free-fire-winterlands | queued |
+| iOS | 16 | Last War:Survival | ios/16-last-war-survival | queued |
+| iOS | 17 | Pokémon GO | ios/17-pokemon-go | queued |
+| iOS | 18 | Genshin Impact | ios/18-genshin-impact | queued |
+| iOS | 19 | NYT Games: Wordle & Crossword | ios/19-nyt-games-wordle-crossword | queued |
+| iOS | 20 | Tasty Travels: Merge Game | ios/20-tasty-travels-merge-game | queued |
+| Google Play | 1 | MONOPOLY GO! | google/01-monopoly-go | in progress — batch 1 |
+| Google Play | 2 | Roblox | google/02-roblox | queued |
+| Google Play | 3 | Candy Crush Saga | google/03-candy-crush-saga | queued |
+| Google Play | 4 | Gossip Harbor: Merge & Story | google/04-gossip-harbor-merge-story | queued |
+| Google Play | 5 | Royal Match | google/05-royal-match | queued |
+| Google Play | 6 | Township | google/06-township | queued |
+| Google Play | 7 | Coin Master | google/07-coin-master | queued |
+| Google Play | 8 | Royal Kingdom | google/08-royal-kingdom | queued |
+| Google Play | 9 | Kingshot | google/09-kingshot | queued |
+| Google Play | 10 | Evony: The King's Return | google/10-evony-the-king-s-return | queued |
+| Google Play | 11 | Whiteout Survival | google/11-whiteout-survival | queued |
+| Google Play | 12 | Disney Solitaire | google/12-disney-solitaire | queued |
+| Google Play | 13 | Total Battle: Strategy Games | google/13-total-battle-strategy-games | queued |
+| Google Play | 14 | Pokémon GO | google/14-pokemon-go | queued |
+| Google Play | 15 | Toon Blast | google/15-toon-blast | queued |
+| Google Play | 16 | Last War:Survival Game | google/16-last-war-survival-game | queued |
+| Google Play | 17 | Last Z: Survival Shooter | google/17-last-z-survival-shooter | queued |
+| Google Play | 18 | Dice Dreams™️ | google/18-dice-dreamstm | queued |
+| Google Play | 19 | RAID: Shadow Legends | google/19-raid-shadow-legends | queued |
+| Google Play | 20 | Gardenscapes | google/20-gardenscapes | queued |
+
+## Batch review protocol
+
+After all three tasks in a batch have an analysis and playable implementation, mark the batch awaiting user review. Start the next batch only after the user accepts the current batch.
+Each game task is assigned to its own subagent. The coordinator owns this file and tracks status.
+
+## Fidelity note
+
+The collected references do not include original game source code, full asset libraries, multiplayer services, or backend rules. Implementations should reproduce the documented core loop and user-visible behavior as closely as the available evidence allows, and record unknowns in each task analysis. A true 100% equivalence cannot be verified from these references alone.

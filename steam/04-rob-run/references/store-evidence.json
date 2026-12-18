@@ -1,0 +1,60 @@
+{
+  "key": "steam-4262460",
+  "platform": "steam",
+  "id": "4262460",
+  "rank": 4,
+  "raw_rank": 4,
+  "title": "ROB RUN",
+  "developer": "Kefir",
+  "genre": [
+    "Action",
+    "Massively Multiplayer",
+    "RPG",
+    "Simulation",
+    "Free To Play",
+    "Early Access"
+  ],
+  "store_url": "https://store.steampowered.com/app/4262460/",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+  "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/258546065bdba3f2dc14b476a6c0ba8caaf5b367/ss_258546065bdba3f2dc14b476a6c0ba8caaf5b367.1920x1080.jpg?t=1795595062",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/021a08079176959be882c88607b13727f49c470f/ss_021a08079176959be882c88607b13727f49c470f.1920x1080.jpg?t=1795595062",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/838584dd1348b5a85f8e9bc840fbfe2b689f556c/ss_838584dd1348b5a85f8e9bc840fbfe2b689f556c.1920x1080.jpg?t=1795595062",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/58c183d67d59bf7cfd5ab0554b452d4e4e371102/ss_58c183d67d59bf7cfd5ab0554b452d4e4e371102.1920x1080.jpg?t=1795595062"
+  ],
+  "description": "ONLY REAL PLAYERSEvery cop and every criminal is a living breathing human with their own agenda. And with 15,000 players around you, any situation can quickly get out of control. The cops are everywhere, and they pose a real threat. So, if an open fight is too dangerous, you can always find another way to get what you want.CLANS AND POWERYou can survive on your own, but you can only thrive by working together. Create your own crime family or join an existing clan. Assign roles, organize raids, take control of territories, wage gang wars, and negotiate truces. In a place where anyone can betray you, reliable allies are your most valuable asset.NO ROOM FOR ERRORYou risk losing absolutely everything every minute. Someone can easily take what's yours, but the same is true the other way around. To survive, you have to be able to plan, make quick decisions, and pull the trigger at the right moment.BRUTAL CRIMINAL UNDERWORLDBank robberies, raids on rivals' hideouts, police chases, and bloody shootouts. Every day is a struggle for resources and influence. The only things that can get you anywhere are strength and cunning.YOUR HOME IS YOUR CASTLECreate your own hideout. Build and upgrade your base, store loot and vehicles, and place workbenches and safes. But remember: the more lavish your refuge, the more intruders you're going to have.TILL THE SERVER WIPES US OUTIn just one week, you can go from being a regular thug to the boss of the server's largest organization. And then start over — with new experience, allies, and a more ambitious plan to seize power.",
+  "short_description": "ROB RUN is a brutal crime sandbox featuring thousands of players. Rise above everyone through the grit, the grime, and the struggle. Break free and take yourself from squalor by any means.",
+  "updated": null,
+  "release_date": "Nov 4, 2026",
+  "price": 0,
+  "currency": "USD",
+  "is_free": true,
+  "players": 271433,
+  "peak_players": 368985,
+  "rating_summary": {
+    "num_reviews": 0,
+    "review_score": 0,
+    "review_score_desc": "No user reviews",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "review_method": "Valve IUserReviewsService 英文默认排序最多 50 条公开评价；以返回时间范围为准，非随机抽样。赞/踩为推荐/不推荐。",
+  "reviews": [],
+  "review_error": "Valve 未返回公开评价样本；见商店/社区讨论。",
+  "sources": [
+    {
+      "label": "Valve 官方并发榜 API",
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+    },
+    {
+      "label": "Steam 商店",
+      "url": "https://store.steampowered.com/app/4262460/"
+    },
+    {
+      "label": "Valve 英文玩家评价 API",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?appid=4262460&language=english&num_per_page=50"
+    }
+  ],
+  "collected_at": "2026-12-18T00:14:07.057Z"
+}
