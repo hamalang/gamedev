@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123e54">
+  <title>Gossip Harbor · Brimwave Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">☼</span><div><small>GOSSIP HARBOR</small><strong>Brimwave Café</strong></div></div>
+      <button class="icon-button" id="settings" aria-label="打开设置">⚙</button>
+    </header>
+
+    <section class="resource-strip" aria-label="资源">
+      <div class="resource energy"><span>⚡</span><div><small>能量</small><b id="energy">24/50</b></div><button id="energy-plus" aria-label="领取能量">＋</button></div>
+      <div class="resource coins"><span>◈</span><div><small>金币</small><b id="coins">220</b></div></div>
+      <div class="resource gems"><span>◆</span><div><small>红宝石</small><b id="gems">5</b></div></div>
+    </section>
+
+    <section class="story-card" aria-label="剧情任务">
+      <div class="story-art"><span class="wave wave-a"></span><span class="wave wave-b"></span><span class="sun">☼</span><span class="cafe-icon">☕</span></div>
+      <div class="story-copy"><span class="eyebrow">BRIMWAVE ISLAND · CHAPTER <b id="chapter">1</b></span><h1 id="story-title">修好海湾咖啡馆</h1><p id="story-copy">Quinn 回到岛上，先从一杯咖啡开始。</p><div class="progress-track"><i id="story-progress"></i></div><small><b id="story-points">0</b> / 3 条线索</small></div>
+      <button id="story-button" class="story-button" aria-label="查看剧情">›</button>
+    </section>
+
+    <section class="orders" aria-label="顾客订单">
+      <div class="section-heading"><div><span class="eyebrow">TODAY'S ORDERS</span><h2>顾客想吃什么？</h2></div><span class="order-count" id="order-count">0 / 3</span></div>
+      <div id="order-list" class="order-list"></div>
+    </section>
+
+    <section class="merge-panel" aria-label="合并棋盘">
+      <div class="section-heading board-heading"><div><span class="eyebrow">MERGE BOARD</span><h2>厨房工作台</h2></div><span id="selection-hint">选择两个同类物品</span></div>
+      <div id="merge-board" class="merge-board" role="grid" aria-label="六乘五合并棋盘"></div>
+      <p class="board-tip">点击相同等级的食材进行合并，合出更丰盛的菜品。</p>
+    </section>
+
+    <section class="action-dock" aria-label="经营操作">
+      <button class="action-card generator" id="generate-food"><span>☕</span><b>厨房车</b><small>消耗 2 能量</small></button>
+      <button class="action-card" id="renovate-button"><span>✦</span><b>翻修餐厅</b><small id="renovate-cost">180 金币</small></button>
+      <button class="action-card" id="friends-button"><span>♧</span><b>岛民消息</b><small>查看线索</small></button>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="modal-backdrop" id="modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="关闭">×</button><div class="modal-icon" id="modal-icon">☼</div><span class="eyebrow" id="modal-eyebrow">ISLAND NOTES</span><h2 id="modal-title"></h2><p id="modal-copy"></p><div id="modal-actions" class="modal-actions"></div></section></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
