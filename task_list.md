@@ -45,7 +45,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | iOS | 18 | Genshin Impact | ios/18-genshin-impact | queued |
 | iOS | 19 | NYT Games: Wordle & Crossword | ios/19-nyt-games-wordle-crossword | queued |
 | iOS | 20 | Tasty Travels: Merge Game | ios/20-tasty-travels-merge-game | queued |
-| Google Play | 1 | MONOPOLY GO! | google/01-monopoly-go | in progress — batch 1 |
+| Google Play | 1 | MONOPOLY GO! | google/01-monopoly-go | completed — batch 1, awaiting batch review |
 | Google Play | 2 | Roblox | google/02-roblox | queued |
 | Google Play | 3 | Candy Crush Saga | google/03-candy-crush-saga | queued |
 | Google Play | 4 | Gossip Harbor: Merge & Story | google/04-gossip-harbor-merge-story | queued |

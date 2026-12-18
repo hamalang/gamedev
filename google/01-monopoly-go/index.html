@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#087b78">
+  <title>MONOPOLY GO! — 本地玩法原型</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="profile-mark" aria-hidden="true">M</div>
+      <div class="player-name"><span>TYCOON CLUB</span><strong>城市开拓者 <small>LV. 8</small></strong></div>
+      <button class="wallet" id="wallet" aria-label="现金余额"><span>现金</span><strong id="money">$0</strong><b>＋</b></button>
+      <button class="settings-button" id="settings" aria-label="设置">⚙</button>
+    </header>
+
+    <section class="season-card" aria-label="限时活动进度">
+      <div class="season-art" aria-hidden="true"><span>✧</span><b>市集<br>庆典</b></div>
+      <div class="season-copy">
+        <div class="season-heading"><strong>海湾嘉年华</strong><span id="event-points">0 / 40</span></div>
+        <p>掷骰收集徽章，解锁城镇奖励</p>
+        <div class="progress-track"><i id="event-progress"></i></div>
+      </div>
+      <button class="season-reward" id="event-reward" aria-label="查看活动奖励">★</button>
+    </section>
+
+    <section class="stats-row" aria-label="玩家资源">
+      <div class="stat-card dice-stat"><span class="stat-icon">◇</span><div><small>骰子</small><strong id="dice">0</strong></div><button id="dice-plus" aria-label="补充骰子">＋</button></div>
+      <div class="stat-card"><span class="stat-icon">★</span><div><small>净资产</small><strong id="net-worth">0</strong></div></div>
+      <div class="stat-card"><span class="stat-icon">⬡</span><div><small>护盾</small><strong id="shields">0</strong></div></div>
+    </section>
+
+    <section class="board-section">
+      <div class="board-title"><div><span class="eyebrow">MY BOARD</span><h1 id="city-title">海湾新城</h1></div><div class="board-stamp"><span>BOARD</span><strong id="board-number">01</strong></div></div>
+      <div class="board-wrap">
+        <div class="board" id="board" aria-label="棋盘"></div>
+      </div>
+      <div class="board-caption"><span>🏙 <b id="landmark-count">0 / 3</b> 地标建成</span><span>城市进度 <b id="city-progress-label">0%</b></span></div>
+      <div class="city-progress"><i id="city-progress"></i></div>
+    </section>
+
+    <section class="roll-panel">
+      <div class="roll-topline"><span>选择掷骰倍率</span><span class="roll-tip">倍率越高，奖励越丰厚</span></div>
+      <div class="multipliers" id="multipliers" role="group" aria-label="掷骰倍率"></div>
+      <button class="roll-button" id="roll-button"><span class="roll-cubes" aria-hidden="true"></span><span class="roll-label">掷骰前进</span><span class="roll-cost" id="roll-cost">消耗 1 颗骰子</span></button>
+      <div class="dice-result" id="dice-result" aria-live="polite"><span class="die" id="die-one">1</span><span class="die" id="die-two">1</span><b id="roll-message">掷出双骰，开启新一轮</b></div>
+    </section>
+
+    <nav class="bottom-nav" aria-label="主菜单">
+      <button class="active" id="nav-board"><span>⌂</span><small>棋盘</small></button>
+      <button id="nav-album"><span>▣</span><small>贴纸册</small><i class="nav-dot" id="album-dot"></i></button>
+      <button id="nav-events"><span>✦</span><small>活动</small></button>
+      <button id="nav-friends"><span>♧</span><small>好友</small></button>
+    </nav>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="关闭">×</button>
+      <div class="modal-kicker" id="modal-kicker">CITY GUIDE</div>
+      <h2 id="modal-title"></h2>
+      <div id="modal-content"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </section>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
