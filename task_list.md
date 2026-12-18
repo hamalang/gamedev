@@ -48,7 +48,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | Google Play | 1 | MONOPOLY GO! | google/01-monopoly-go | completed — batch 1 reviewed |
 | Google Play | 2 | Roblox | google/02-roblox | completed — batch 2 reviewed |
 | Google Play | 3 | Candy Crush Saga | google/03-candy-crush-saga | completed — batch 3 reviewed |
-| Google Play | 4 | Gossip Harbor: Merge & Story | google/04-gossip-harbor-merge-story | in progress — batch 4 |
+| Google Play | 4 | Gossip Harbor: Merge & Story | google/04-gossip-harbor-merge-story | completed — batch 4 |
 | Google Play | 5 | Royal Match | google/05-royal-match | queued |
 | Google Play | 6 | Township | google/06-township | queued |
 | Google Play | 7 | Coin Master | google/07-coin-master | queued |

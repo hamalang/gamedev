@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#123c55">
+  <title>Gossip Harbor · Brimwave Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">🌊</span><div><small>GOSSIP HARBOR</small><strong>Brimwave Café</strong></div></div>
+      <button id="settings" class="icon-button" aria-label="打开设置">⚙</button>
+    </header>
+    <section class="resource-row" aria-label="资源">
+      <div class="resource energy"><span>⚡</span><div><small>能量</small><b id="energy">24/24</b></div><button id="energy-plus" aria-label="领取能量">＋</button></div>
+      <div class="resource coins"><span>◆</span><div><small>金币</small><b id="coins">160</b></div></div>
+      <div class="resource stars"><span>★</span><div><small>星星</small><b id="stars">3</b></div></div>
+    </section>
+    <section class="story-card" aria-label="故事进度">
+      <div class="story-art"><span class="sun"></span><span class="bird">⌁</span><span class="palms">♧</span></div>
+      <div class="story-copy"><span class="eyebrow">BRIMWAVE ISLAND · CHAPTER 1</span><h1>谁在破坏餐厅？</h1><p id="story-line">Quinn 发现后门的锁被人动过了。</p><div class="story-progress"><i id="story-progress"></i></div><small><b id="clues">0</b> / 4 条线索</small></div>
+      <button id="story-button" class="round-button" aria-label="查看故事">💬</button>
+    </section>
+    <section class="main-grid">
+      <div class="merge-column">
+        <div class="section-heading"><div><span class="eyebrow">MERGE BOARD</span><h2>海滨厨房</h2></div><span class="capacity"><b id="occupied">0</b>/30 格</span></div>
+        <div id="board" class="board" role="grid" aria-label="5乘6合并棋盘"></div>
+        <div class="board-actions"><button id="generator" class="primary-button"><span>🍳</span> 搜索食材 <small>消耗 2 ⚡</small></button><button id="clear-selection" class="secondary-button">清除选择</button></div>
+        <p class="tip">选择两个相同等级的食材合并。完成订单可修复餐厅并推进故事。</p>
+      </div>
+      <aside class="side-column">
+        <section class="panel orders"><div class="section-heading compact"><div><span class="eyebrow">CUSTOMER ORDERS</span><h2>今日菜单</h2></div><span class="badge" id="orders-done">0/3</span></div><div id="orders-list" class="orders-list"></div></section>
+        <section class="panel renovation"><div class="section-heading compact"><div><span class="eyebrow">REBUILD THE CAFÉ</span><h2>餐厅翻修</h2></div><span class="badge" id="renovation-level">0/3</span></div><div class="renovation-art"><span class="awning">☼</span><span class="counter">▰</span><span class="plant">♧</span></div><p id="renovation-copy">用星星擦亮旧招牌，海风会带来新客人。</p><button id="renovate" class="secondary-button">修复下一处 · 2 ★</button></section>
+        <section class="panel log-panel"><div class="section-heading compact"><div><span class="eyebrow">ISLAND MESSAGES</span><h2>海港传闻</h2></div></div><ol id="log" class="log"></ol></section>
+      </aside>
+    </section>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="modal" class="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button id="modal-close" class="modal-close" aria-label="关闭">×</button><span class="eyebrow">HARBOR NOTE</span><h2 id="modal-title"></h2><p id="modal-copy"></p><div id="modal-actions" class="modal-actions"></div></section></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

@@ -11,4 +11,8 @@
 - references/store-evidence.json: collected store description, screenshots, metadata, and review sample.
 - references/research-profile.json: current product analysis, when available.
 
-Implementation and analysis files for this task belong in this directory.
+## Prototype
+
+Serve this directory with python3 -m http.server 8000, then open http://127.0.0.1:8000/ in a modern browser. The mobile-first original-art prototype implements a 6×5 merge board, three ingredient chains, energy-limited generation, customer orders, coins, clues, restaurant renovation, story notes, and local browser saving.
+
+The implementation is an evidence-based single-player slice. It does not use original assets, accounts, network services, advertising, purchases, or the complete live event/economy rules. See analysis.md for the evidence and limitations.
