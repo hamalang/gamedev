@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#246b4b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23efbc69'/%3E%3Ccircle cx='32' cy='34' r='19' fill='%23f5bbc1'/%3E%3Cellipse cx='32' cy='40' rx='10' ry='7' fill='%23e98d9a'/%3E%3Ccircle cx='25' cy='31' r='2' fill='%23523b43'/%3E%3Ccircle cx='39' cy='31' r='2' fill='%23523b43'/%3E%3C/svg%3E">
+  <title>Coin Master — Village Spin Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Coin Master prototype home">
+        <span class="brand-pig" aria-hidden="true"><i></i><i></i><b></b><em></em></span>
+        <span class="brand-copy"><strong>COIN MASTER</strong><small>Village adventure · local prototype</small></span>
+      </a>
+      <div class="wallet-row" aria-label="Player resources">
+        <div class="wallet-item coins"><span class="resource-symbol">◆</span><span><small>Coins</small><b id="coin-count">0</b></span></div>
+        <div class="wallet-item spins"><span class="resource-symbol">↻</span><span><small>Spins</small><b id="spin-count">0</b></span><button id="spin-plus" class="plus-button" aria-label="Claim a local spin bonus">+</button></div>
+        <div class="wallet-item shields"><span class="resource-symbol">⬡</span><span><small>Shields</small><b id="shield-count">0 / 3</b></span></div>
+        <button id="settings-button" class="settings-button" aria-label="Settings">⚙</button>
+      </div>
+    </header>
+
+    <section class="event-strip" aria-label="Village festival progress">
+      <div class="event-icon" aria-hidden="true">✦</div>
+      <div class="event-copy"><div class="event-heading"><strong>Village Festival</strong><span><b id="festival-count">0</b> / 8 spins</span></div><div class="progress-track"><i id="festival-progress"></i></div><small>Spin to collect festival stars. Values are illustrative.</small></div>
+      <button class="event-prize" id="festival-claim" disabled aria-label="Claim festival reward">✦<small>Claim</small></button>
+    </section>
+
+    <div class="main-grid">
+      <div class="play-column">
+        <section class="village-card" aria-labelledby="village-title">
+          <div class="village-art">
+            <div class="scene-label"><span class="eyebrow">YOUR VILLAGE</span><span class="village-badge">VILLAGE <b id="village-number">01</b></span></div>
+            <div class="sun-disc" aria-hidden="true"></div><div class="cloud cloud-one" aria-hidden="true"></div><div class="cloud cloud-two" aria-hidden="true"></div>
+            <div class="hill hill-back" aria-hidden="true"></div><div class="hill hill-front" aria-hidden="true"></div>
+            <div class="village-scene-buildings" id="scene-buildings" aria-hidden="true"></div>
+            <div class="scene-ground" aria-hidden="true"></div>
+            <div class="scene-footer"><div><h1 id="village-title">Sunny Shore</h1><span id="village-subtitle">A bright new start</span></div><div class="village-stars"><span>★</span><b id="village-levels">0 / 15</b><small>UPGRADES</small></div></div>
+          </div>
+          <div class="village-progress-row"><span><b id="village-progress-label">0%</b> village complete</span><div class="progress-track"><i id="village-progress"></i></div><span id="next-village-label">Next: Coconut Cove</span></div>
+        </section>
+
+        <section class="spin-card" aria-labelledby="spin-heading">
+          <div class="section-heading spin-heading"><div><span class="eyebrow">SPIN FOR YOUR FORTUNE</span><h2 id="spin-heading">The prize wheel</h2></div><span class="bet-label">Bet <b id="bet-label">×1</b></span></div>
+          <div class="wheel-wrap">
+            <div class="wheel-pointer" aria-hidden="true">▼</div>
+            <div class="reel-window" id="reel-window" aria-label="Three reel result">
+              <div class="reel" id="reel-one"><span>◆</span></div><div class="reel" id="reel-two"><span>◆</span></div><div class="reel" id="reel-three"><span>◆</span></div>
+            </div>
+            <div class="reel-caption"><span>REEL 1</span><span>REEL 2</span><span>REEL 3</span></div>
+          </div>
+          <div class="bet-row"><span>Choose your bet</span><div id="bet-options" class="bet-options" role="group" aria-label="Spin bet"></div></div>
+          <button id="spin-button" class="spin-button"><span class="spin-button-icon" aria-hidden="true">↻</span><span><b>SPIN</b><small id="spin-cost">1 spin</small></span><span class="spin-button-arrow">›</span></button>
+          <p class="spin-note">Three matching symbols award the featured result. Matching pairs give a smaller reward; other results return a few coins. All odds and amounts are made for this prototype.</p>
+          <button id="odds-button" class="odds-button">View illustrative reel odds</button>
+          <div id="result-message" class="result-message" aria-live="polite">Your next spin could help build a village.</div>
+        </section>
+
+        <section class="side-activity-grid" aria-label="Village activities">
+          <article class="activity-card expedition-card">
+            <div class="activity-top"><span class="activity-icon expedition-icon">⌁</span><span class="activity-tag">LOCAL DEMO</span></div>
+            <h2>Mossy Trail Expedition</h2><p>Pitch in coins to help your crew uncover a shared treasure.</p>
+            <div class="crew-row" aria-label="Simulated expedition crew"><span>P</span><span>F</span><span>G</span><b>3 crew members</b></div>
+            <div class="activity-progress"><span><b id="expedition-progress-label">0</b> / 5 contributions</span><div class="progress-track"><i id="expedition-progress"></i></div></div>
+            <button id="expedition-button" class="secondary-button">Contribute 100 coins</button>
+          </article>
+          <article class="activity-card album-card">
+            <div class="activity-top"><span class="activity-icon album-icon">▤</span><button id="open-album" class="link-button">View album ›</button></div>
+            <h2>Card collection</h2><p>Find cards in spins or open a village chest.</p>
+            <div class="album-summary"><div class="card-stack" aria-hidden="true"><i>★</i><i>✿</i><i>☀</i></div><div><strong id="card-count">0 / 6</strong><small>cards collected</small></div></div>
+            <button id="chest-button" class="secondary-button">Open card chest · 500</button>
+          </article>
+        </section>
+      </div>
+
+      <aside class="build-column">
+        <section class="build-card" aria-labelledby="build-heading">
+          <div class="section-heading build-heading"><div><span class="eyebrow">GROW YOUR VILLAGE</span><h2 id="build-heading">Village buildings</h2></div><span class="build-count"><b id="built-count">0</b> / 3</span></div>
+          <p class="build-intro">Turn your coin wins into a village worth showing off.</p>
+          <div id="building-list" class="building-list"></div>
+          <div class="build-footnote"><span>★</span><p>Finish every building to unlock the next village.</p></div>
+        </section>
+        <section class="rival-card">
+          <div class="rival-heading"><div><span class="eyebrow">NEIGHBOR VILLAGE</span><h2>Maple's hideout</h2></div><span class="rival-avatar">M</span></div>
+          <div class="rival-art" aria-hidden="true"><div class="rival-cloud"></div><div class="rival-house">⌂</div><div class="rival-fence">⌁　⌁　⌁</div></div>
+          <div class="rival-status"><span><i id="target-shield-dot"></i><b id="target-shield-label">1 shield ready</b></span><span class="rival-online"><i></i> Local rival</span></div>
+          <button id="attack-button" class="attack-button" disabled><span>⚒</span> Attack with a spin result</button>
+          <small class="local-disclaimer">A shield can block one local demo attack.</small>
+        </section>
+        <section class="raid-card">
+          <div class="raid-title"><span class="raid-icon">✧</span><div><span class="eyebrow">TREASURE RAID</span><h2>Find the buried coins</h2></div></div>
+          <p id="raid-description">Earn a raid result from the wheel to dig for treasure.</p>
+          <button id="raid-button" class="raid-button" disabled>Start a raid</button>
+          <div class="raid-spots" id="raid-spots" aria-label="Raid treasure spots"></div>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="disclosure"><span class="disclosure-mark">i</span><p>This is an independent local prototype made with original CSS art. Spin rates, rewards, costs, attacks, cards, festival goals, expedition rules, and recovery bonuses are invented demonstration values, not Coin Master data. No purchases, ads, accounts, online play, friend connections, or live events are included.</p><button id="reset-button" class="reset-button">Reset local progress</button></footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" aria-label="Close dialog">×</button>
+      <div id="modal-art" class="modal-art" aria-hidden="true">✦</div>
+      <span id="modal-kicker" class="eyebrow">VILLAGE NOTICE</span>
+      <h2 id="modal-title"></h2>
+      <div id="modal-content" class="modal-content"></div>
+      <div id="modal-actions" class="modal-actions"></div>
+    </section>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

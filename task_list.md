@@ -51,7 +51,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | Google Play | 4 | Gossip Harbor: Merge & Story | google/04-gossip-harbor-merge-story | completed — batch 4 reviewed |
 | Google Play | 5 | Royal Match | google/05-royal-match | completed — batch 5 reviewed |
 | Google Play | 6 | Township | google/06-township | completed — batch 6 reviewed |
-| Google Play | 7 | Coin Master | google/07-coin-master | in progress — batch 7 |
+| Google Play | 7 | Coin Master | google/07-coin-master | completed — batch 7 awaiting review |
 | Google Play | 8 | Royal Kingdom | google/08-royal-kingdom | queued |
 | Google Play | 9 | Kingshot | google/09-kingshot | queued |
 | Google Play | 10 | Evony: The King's Return | google/10-evony-the-king-s-return | queued |
