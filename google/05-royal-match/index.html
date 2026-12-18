@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#163d72">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23f5c94d'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-size='44' fill='%23163d72'%3ER%3C/text%3E%3C/svg%3E">
+  <title>Royal Match · King Robert's Castle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Royal Match home">
+        <span class="brand-crest" aria-hidden="true"><span>R</span><i>★</i></span>
+        <span class="brand-name"><strong>ROYAL MATCH</strong><small>King Robert's Castle</small></span>
+      </a>
+      <nav class="top-actions" aria-label="Game sections">
+        <button id="event-open" class="nav-button"><span>♛</span><b>Events</b><i id="event-dot"></i></button>
+        <button id="team-open" class="nav-button"><span>♕</span><b>Team</b></button>
+        <button id="settings-open" class="settings-button" aria-label="Settings">⚙</button>
+      </nav>
+    </header>
+
+    <section class="resource-bar" aria-label="Resources">
+      <div class="resource health-resource"><span class="resource-icon heart-icon">♥</span><span class="resource-copy"><small>Lives</small><b id="lives">5/5</b></span><button id="lives-plus" aria-label="More lives">＋</button></div>
+      <div class="resource coin-resource"><span class="resource-icon coin-icon">◆</span><span class="resource-copy"><small>Coins</small><b id="coins">0</b></span><button id="coins-plus" aria-label="Free coin bonus">＋</button></div>
+      <div class="resource star-resource"><span class="resource-icon star-icon">★</span><span class="resource-copy"><small>Stars</small><b id="stars">0</b></span><button id="stars-plus" aria-label="Spend stars on castle">＋</button></div>
+    </section>
+
+    <div class="game-layout">
+      <div class="play-column">
+        <section class="castle-card" aria-label="Castle progress">
+          <div class="castle-scene" aria-hidden="true">
+            <svg viewBox="0 0 400 190" role="img" aria-label="Illustrated royal castle">
+              <defs>
+                <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#80c9ed"/><stop offset="1" stop-color="#e6f6ff"/></linearGradient>
+                <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fff8dc"/><stop offset="1" stop-color="#e3bd68"/></linearGradient>
+              </defs>
+              <rect width="400" height="190" rx="18" fill="url(#sky)"/>
+              <circle cx="335" cy="36" r="21" fill="#fff2aa"/>
+              <path d="M0 148 Q90 124 172 151 T400 142 V190 H0" fill="#7fbe7a"/>
+              <path d="M115 87h171v74H115z" fill="url(#wall)" stroke="#b98d43" stroke-width="3"/>
+              <path d="M102 87 200 43l99 44z" fill="#db6954" stroke="#a74641" stroke-width="3"/>
+              <path d="M72 97h57v64H72zM270 97h57v64h-57z" fill="#fff2c9" stroke="#b98d43" stroke-width="3"/>
+              <path d="M66 97 100 64l35 33zM264 97l35-33 35 33z" fill="#527db0" stroke="#315b8e" stroke-width="3"/>
+              <path d="M88 111h23v28H88zM286 111h23v28h-23zM164 76h24v27h-24zM215 76h24v27h-24z" rx="9" fill="#83c6e8" stroke="#fff0bf" stroke-width="4"/>
+              <path d="M184 161v-36a17 17 0 0 1 34 0v36z" fill="#765046"/>
+              <path d="M200 43V19m0 0 27 8-27 8" stroke="#425f91" stroke-width="4" fill="#f4d455"/>
+              <path d="M100 64V42m0 0 23 7-23 7" stroke="#425f91" stroke-width="3" fill="#f4d455"/>
+              <path d="M300 64V42m0 0 23 7-23 7" stroke="#425f91" stroke-width="3" fill="#f4d455"/>
+              <path d="M12 161h90m184 0h102" stroke="#558a60" stroke-width="4"/>
+            </svg>
+            <span class="castle-ribbon">KING ROBERT'S CASTLE</span>
+          </div>
+          <div class="castle-copy">
+            <div class="castle-heading"><div><span class="eyebrow">YOUR ROYAL HOME</span><h1 id="room-title">The King's Bedroom</h1></div><span id="room-badge" class="room-badge">1/4</span></div>
+            <p id="room-copy">Bring a little sparkle back to the royal chambers.</p>
+            <div class="castle-progress-track"><i id="castle-progress"></i></div>
+            <button id="decorate-open" class="decorate-button">✦ <span>Restore the castle</span> <small id="decorate-cost">1 star</small></button>
+          </div>
+        </section>
+
+        <section class="level-card" aria-labelledby="level-title">
+          <div class="level-heading">
+            <div><span class="eyebrow">ROYAL ARENA</span><h2 id="level-title">Level 1</h2></div>
+            <div class="moves-pill"><span class="moves-label">MOVES</span><b id="moves">24</b></div>
+          </div>
+          <div class="mission-row">
+            <span class="mission-king" aria-hidden="true">♔</span>
+            <div><strong>Help King Robert!</strong><small>Clear the board goals before your moves run out.</small></div>
+          </div>
+          <div class="goals-row" aria-label="Level goals">
+            <div class="goal-card"><span class="goal-icon grass-goal">✿</span><span><small>Clear grass</small><b id="grass-goal">12</b></span></div>
+            <div class="goal-card"><span class="goal-icon crate-goal">▧</span><span><small>Break crates</small><b id="crate-goal">6</b></span></div>
+            <div class="goal-card goal-note"><span class="goal-icon">✦</span><span><small>Win for</small><b>1 star</b></span></div>
+          </div>
+          <div class="board-frame">
+            <div id="board" class="board" role="grid" aria-label="Match three puzzle board"></div>
+          </div>
+          <div class="controls-row">
+            <div class="booster-list" aria-label="Boosters">
+              <button id="hammer" class="booster-button" aria-pressed="false"><span class="booster-art hammer-art">⚒</span><b>Hammer</b><small id="hammer-count">1</small></button>
+              <button id="shuffle" class="booster-button"><span class="booster-art shuffle-art">⤨</span><b>Shuffle</b><small id="shuffle-count">1</small></button>
+              <button id="extra-move" class="booster-button"><span class="booster-art move-art">＋</span><b>Extra move</b><small id="extra-count">1</small></button>
+            </div>
+            <button id="restart-level" class="restart-button" aria-label="Restart level">↺</button>
+          </div>
+          <p id="board-help" class="board-help">Tap a candy, then an adjacent candy to swap. Match 3 or more!</p>
+        </section>
+      </div>
+
+      <aside class="side-rail" aria-label="Castle and event progress">
+        <section class="side-card event-card">
+          <div class="side-card-title"><div><span class="eyebrow">LIMITED TIME</span><h2>King's Cup</h2></div><span class="side-icon crown-icon">♛</span></div>
+          <p>Win levels to collect crowns and climb the royal race.</p>
+          <div class="event-progress-label"><span>Your crowns</span><b><span id="event-points">0</span> / 5</b></div>
+          <div class="progress-track"><i id="event-progress"></i></div>
+          <button id="event-details" class="text-button">View event rewards <span>›</span></button>
+        </section>
+        <section class="side-card team-card">
+          <div class="side-card-title"><div><span class="eyebrow">PLAY TOGETHER</span><h2>Royal Friends</h2></div><span class="side-icon team-icon">♟</span></div>
+          <div class="team-members"><span>♕</span><span>♙</span><span>♙</span><span class="add-member">＋</span><div><b id="team-label">3 friends online</b><small>Team Battle · 2/5 wins</small></div></div>
+          <button id="request-life" class="team-button">Ask team for a life <span>♥</span></button>
+          <small class="local-note">Local demo · team activity is simulated</small>
+        </section>
+        <section class="side-card daily-card">
+          <div class="side-card-title"><div><span class="eyebrow">DAILY REWARD</span><h2>A royal welcome</h2></div><span class="side-icon gift-icon">✧</span></div>
+          <p>Claim a little gift for today's adventure.</p>
+          <button id="daily-claim" class="daily-button">Claim 50 coins <span>◆</span></button>
+        </section>
+        <section class="side-card tip-card">
+          <span class="tip-crown">♛</span><div><b>Royal tip</b><p>Make a line of four to create a Rocket. Match five for a Light Ball!</p></div>
+        </section>
+      </aside>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="modal" class="modal-backdrop" hidden>
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button id="modal-close" class="modal-close" aria-label="Close dialog">×</button>
+        <div id="modal-art" class="modal-art" aria-hidden="true">♔</div>
+        <span id="modal-eyebrow" class="eyebrow">ROYAL NOTICE</span>
+        <h2 id="modal-title">Welcome</h2>
+        <p id="modal-copy"></p>
+        <div id="modal-actions" class="modal-actions"></div>
+      </section>
+    </div>
+    <script src="game.js"></script>
+  </main>
+</body>
+</html>
