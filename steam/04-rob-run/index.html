@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#13171b">
+  <title>ROB RUN · Sunder City</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#city" aria-label="ROB RUN Sunder City"><span class="brand-mark">▣</span><span><b>ROB RUN</b><small>SUNDER CITY / SEASON 01</small></span></a>
+      <div class="server-status"><i></i><span>LIVE CITY</span><b id="wipe-clock">06d 14h</b></div>
+      <button id="help-button" class="icon-button" aria-label="打开操作指南">?</button>
+    </header>
+    <section class="resource-strip" aria-label="城市状态">
+      <div class="resource cash"><span>◆</span><div><small>现金</small><b id="cash">$420</b></div><button id="cash-plus" aria-label="领取街头补给">＋</button></div>
+      <div class="resource heat"><span>⌁</span><div><small>警方热度</small><b id="heat">18%</b></div></div>
+      <div class="resource influence"><span>✦</span><div><small>影响力</small><b id="influence">12</b></div></div>
+      <div class="resource season"><span>↻</span><div><small>服务器周期</small><b id="season">第 1 周</b></div></div>
+    </section>
+    <section class="layout" id="city">
+      <section class="city-column">
+        <div class="city-heading"><div><span class="eyebrow">SUNDER CITY / EAST WARD</span><h1>每条街都有代价</h1></div><div class="crew-pill"><span id="clan-badge">独行</span><b id="clan-name">无组织</b></div></div>
+        <div class="map-wrap">
+          <canvas id="city-map" width="960" height="580" aria-label="Sunder City 犯罪沙盒地图"></canvas>
+          <div id="map-toast" class="map-toast" role="status" aria-live="polite"></div>
+          <div id="map-overlay" class="map-overlay"><span class="signal">▣</span><p class="eyebrow">NO ROOM FOR ERROR</p><h2>进入 Sunder City</h2><p>侦察街区，带走资源，回到藏身处。</p><button class="primary-button" id="enter-button">开始巡街 <span>→</span></button></div>
+          <div class="map-hint">WASD / 方向键移动 <span>·</span> 点击地点互动 <span>·</span> 空格脱离追捕</div>
+        </div>
+        <div class="status-footer"><div><b id="player-status">街头打手</b><span id="player-subtitle">风险正在累积</span></div><div class="meter"><i id="rep-fill"></i></div><span id="rep-label">12 / 100 声望</span></div>
+      </section>
+      <aside class="panel">
+        <section class="panel-card profile-card"><div class="avatar">◉</div><div><span class="eyebrow">UNDERWORLD ID</span><h2>Rook <small id="rank-label">街头打手</small></h2><p id="profile-copy">先活过今晚，再谈统治。</p></div><button id="reset-button" class="icon-button" aria-label="重置本地赛季">↺</button></section>
+        <section class="panel-card contract-card"><div class="section-title"><div><span class="eyebrow">ACTIVE CONTRACT</span><h3 id="contract-title">银行踩点</h3></div><span id="contract-badge" class="badge">READY</span></div><p id="contract-copy">观察警察路线，然后决定是否动手。</p><div class="contract-progress"><i id="contract-fill"></i></div><button id="contract-button" class="primary-button wide">开始抢劫 · 风险中等</button></section>
+        <section class="panel-card clan-card"><div class="section-title"><div><span class="eyebrow">CLAN / TERRITORY</span><h3>组织与地盘</h3></div><span id="clan-level" class="badge">LV 0</span></div><div class="clan-stats"><span>成员 <b id="clan-members">1</b></span><span>领地 <b id="territory">0</b></span><span>仓库 <b id="stash">0</b></span></div><div class="button-row"><button id="clan-button" class="secondary-button">加入犯罪家族</button><button id="truce-button" class="secondary-button">谈判停战</button></div></section>
+        <section class="panel-card base-card"><div class="section-title"><div><span class="eyebrow">YOUR HOME IS YOUR CASTLE</span><h3>藏身处</h3></div><span id="base-level" class="badge">LV 1</span></div><div class="base-grid"><div><span>保险箱</span><b id="safe-level">1</b></div><div><span>工作台</span><b id="bench-level">1</b></div><div><span>车辆位</span><b id="garage-level">1</b></div></div><button id="upgrade-button" class="secondary-button wide">升级藏身处 · $180</button></section>
+        <section class="panel-card log-card"><div class="section-title"><div><span class="eyebrow">FIELD NOTES</span><h3>城市记录</h3></div></div><ol id="event-log" class="event-log"></ol></section>
+        <footer class="panel-foot"><span>ROB RUN / EARLY ACCESS SLICE</span><span id="save-state">LOCAL SAVE</span></footer>
+      </aside>
+    </section>
+  </main>
+  <div id="modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title"><section class="modal"><button id="modal-close" class="modal-x" aria-label="关闭">×</button><span class="eyebrow">FIELD GUIDE</span><h2 id="modal-title">在城市里活下来</h2><div id="modal-content"></div><button id="modal-ok" class="primary-button">明白了</button></section></div>
+  <script src="game.js"></script>
+</body>
+</html>

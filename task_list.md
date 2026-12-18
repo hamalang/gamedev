@@ -8,7 +8,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | Steam | 1 | Counter-Strike 2 | steam/01-counter-strike-2 | completed — batch 1 reviewed |
 | Steam | 2 | Path of Exile 2 | steam/02-path-of-exile-2 | completed — batch 2 reviewed |
 | Steam | 3 | Dota 2 | steam/03-dota-2 | completed — batch 3 reviewed |
-| Steam | 4 | ROB RUN | steam/04-rob-run | in progress — batch 4 |
+| Steam | 4 | ROB RUN | steam/04-rob-run | completed — batch 4 |
 | Steam | 5 | Bongo Cat | steam/05-bongo-cat | queued |
 | Steam | 6 | Deadlock | steam/06-deadlock | queued |
 | Steam | 7 | Team Fortress 2 | steam/07-team-fortress-2 | queued |
