@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#263b45">
+  <title>Whiteout Survival · Frosthaven</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23263b45'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-size='25' font-family='serif' fill='%23ffc777'%3E%E2%98%80%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-emblem" aria-hidden="true"><span>✦</span><b>W</b></div>
+        <div class="brand-copy"><small>FROSTHAVEN · DAY <b id="day-number">01</b></small><h1>WHITEOUT <span>SURVIVAL</span></h1></div>
+      </div>
+      <button class="profile-button" id="alliance-button" aria-label="Open alliance board"><span class="profile-mark">W</span><i>+</i></button>
+    </header>
+
+    <section class="resource-ribbon" aria-label="Settlement resources">
+      <div class="resource-item"><span class="resource-icon food-icon">◆</span><span><b id="food-count">420</b><small>Rations</small></span></div>
+      <div class="resource-item"><span class="resource-icon wood-icon">▰</span><span><b id="wood-count">310</b><small>Timber</small></span></div>
+      <div class="resource-item"><span class="resource-icon coal-icon">⬟</span><span><b id="coal-count">180</b><small>Coal</small></span></div>
+      <div class="resource-item"><span class="resource-icon steel-icon">▦</span><span><b id="steel-count">120</b><small>Steel</small></span></div>
+      <button class="resource-item gem-item" id="gem-info" aria-label="About frost gems"><span class="resource-icon gem-icon">✦</span><span><b id="gem-count">10</b><small>Gems</small></span></button>
+    </section>
+
+    <section class="screen town-screen" id="town-screen">
+      <div class="settlement-scene">
+        <div class="sky-glow"></div><div class="mountains mountain-back"></div><div class="mountains mountain-front"></div>
+        <div class="aurora aurora-one"></div><div class="aurora aurora-two"></div>
+        <div class="scene-weather"><span class="weather-dot"></span> WHITEOUT WARNING <b>−28°</b></div>
+        <div class="scene-title"><small>OUR LAST LIGHT</small><h2>Keep the fire alive.</h2><p>Every warm meal makes this place a home.</p></div>
+        <div class="settlement-art" aria-label="A small settlement in a snowy mountain valley">
+          <div class="smoke smoke-one"></div><div class="smoke smoke-two"></div>
+          <div class="pine pine-one"><i></i><b></b><span></span></div><div class="pine pine-two"><i></i><b></b><span></span></div><div class="pine pine-three"><i></i><b></b><span></span></div>
+          <div class="hut hut-one"><i></i><b></b><span></span></div><div class="hut hut-two"><i></i><b></b><span></span></div>
+          <div class="furnace-house"><i></i><b></b><span>✦</span><em></em></div>
+          <div class="snowbank"></div><div class="footprints">· · · · ·</div>
+        </div>
+        <div class="scene-status"><span class="status-pip"></span><b id="settlement-status">SETTLEMENT STABLE</b><span>•</span><span id="people-summary">16 survivors</span></div>
+      </div>
+
+      <section class="hearth-card panel-card">
+        <div class="hearth-topline"><div><small class="eyebrow">CENTRAL HEARTH</small><h2>Furnace <span>Lv. <b id="furnace-level">1</b></span></h2></div><div class="heat-readout"><span class="heat-icon">♨</span><b id="heat-value">68°</b><small>inside</small></div></div>
+        <div class="heat-track"><i id="heat-meter"></i></div>
+        <div class="hearth-foot"><span><b id="heat-copy">Warmth holding</b><small>Coal keeps the settlement safe.</small></span><button id="upgrade-furnace" class="primary-button"><span>Improve</span><small id="furnace-cost">130 wood · 80 steel</small></button></div>
+        <div class="build-progress" id="build-progress" hidden><span id="build-label">Furnace work in progress</span><b id="build-timer">0:00</b><div class="progress-track"><i id="build-meter"></i></div></div>
+      </section>
+
+      <div class="section-heading"><div><small class="eyebrow">THE PEOPLE</small><h2>Everyone has a part</h2></div><button class="text-link" id="crew-info">Crew report <span>›</span></button></div>
+      <section class="survivor-card panel-card">
+        <div class="survivor-summary"><div class="survivor-portrait">♟</div><div><b><span id="assigned-total">14</span> assigned</b><small><span id="idle-total">2</span> survivors resting · <span id="capacity-label">16 / 20</span> capacity</small></div><div class="morale-badge"><span>☺</span><b id="morale-value">82%</b><small>MORALE</small></div></div>
+        <div class="role-list">
+          <article class="role-row"><span class="role-symbol lumber">⚒</span><div class="role-label"><b>Woodcutters</b><small>Timber from the forest</small></div><div class="role-stepper"><button data-role="woodcutters" data-delta="-1" aria-label="Remove woodcutter">−</button><b id="woodcutters-count">4</b><button data-role="woodcutters" data-delta="1" aria-label="Add woodcutter">+</button></div></article>
+          <article class="role-row"><span class="role-symbol hunter">➶</span><div class="role-label"><b>Hunters</b><small>Fresh food and warm hides</small></div><div class="role-stepper"><button data-role="hunters" data-delta="-1" aria-label="Remove hunter">−</button><b id="hunters-count">4</b><button data-role="hunters" data-delta="1" aria-label="Add hunter">+</button></div></article>
+          <article class="role-row"><span class="role-symbol cook">♨</span><div class="role-label"><b>Chefs</b><small>Meals lift everyone's spirits</small></div><div class="role-stepper"><button data-role="cooks" data-delta="-1" aria-label="Remove cook">−</button><b id="cooks-count">3</b><button data-role="cooks" data-delta="1" aria-label="Add cook">+</button></div></article>
+          <article class="role-row"><span class="role-symbol medic">✚</span><div class="role-label"><b>Care team</b><small>Help survivors recover</small></div><div class="role-stepper"><button data-role="medics" data-delta="-1" aria-label="Remove medic">−</button><b id="medics-count">1</b><button data-role="medics" data-delta="1" aria-label="Add medic">+</button></div></article>
+        </div>
+        <div class="production-note"><span>↗</span> Supplies gather while you are away.</div>
+      </section>
+
+      <div class="section-heading"><div><small class="eyebrow">RESTORE THE TOWN</small><h2>Build for tomorrow</h2></div><span class="section-count"><b id="town-progress">1</b> / 4</span></div>
+      <section class="project-grid">
+        <article class="project-card"><div class="project-art shelter-art">⌂</div><div class="project-copy"><small>HOUSING</small><b>Warm shelter</b><span id="shelter-level">1 restored · 20 beds</span></div><button class="project-button" id="build-shelter">Restore <small>100 wood · 30 steel</small></button></article>
+        <article class="project-card"><div class="project-art kitchen-art">♨</div><div class="project-copy"><small>PROVISIONS</small><b>Cookhouse</b><span id="kitchen-level">1 restored · meals ready</span></div><button class="project-button" id="build-kitchen">Improve <small>75 wood · 25 steel</small></button></article>
+      </section>
+      <button class="cache-card" id="claim-cache"><span class="cache-icon">✦</span><span><b>Supply cache</b><small id="cache-copy">Collect the day’s salvaged supplies</small></span><strong>COLLECT <i>›</i></strong></button>
+
+      <div class="section-heading task-heading"><div><small class="eyebrow">TODAY'S TASKS</small><h2>Small steps, warmer days</h2></div><span class="task-progress"><b id="task-count">0</b> / 3</span></div>
+      <section class="task-list panel-card">
+        <div class="task-row" id="task-collect"><span class="task-check">✓</span><span><b>Gather supplies</b><small>Collect from your crew or cache</small></span><em>+ 40 points</em></div>
+        <div class="task-row" id="task-hearth"><span class="task-check">✓</span><span><b>Improve the furnace</b><small>Raise the hearth for everyone</small></span><em>+ 60 points</em></div>
+        <div class="task-row" id="task-expedition"><span class="task-check">✓</span><span><b>Send an expedition</b><small>Explore beyond the snowline</small></span><em>+ 50 points</em></div>
+      </section>
+    </section>
+
+    <section class="screen hero-screen" id="hero-screen" hidden>
+      <div class="page-banner hero-banner"><small class="eyebrow">HOPE GOES FURTHER</small><h2>Heroes of the frontier</h2><p>Choose who leads your next journey. The whole team grows together.</p></div>
+      <section class="hero-power panel-card"><span class="power-emblem">⚔</span><div><small>SQUAD STRENGTH</small><b id="squad-power">120</b></div><button id="train-heroes" class="secondary-button">Train shared level <small>40 food · 25 steel</small></button></section>
+      <div class="section-heading"><div><small class="eyebrow">YOUR ROSTER</small><h2>One level, every hero</h2></div><span class="section-count">Lv. <b id="hero-level">1</b></span></div>
+      <div id="hero-roster" class="hero-roster"></div>
+      <div class="shared-note"><span>✦</span><p><b>Shared training</b><br>All heroes share one level, so you can change your lineup without starting over.</p></div>
+    </section>
+
+    <section class="screen frontier-screen" id="frontier-screen" hidden>
+      <div class="page-banner frontier-banner"><small class="eyebrow">BEYOND THE SETTLEMENT</small><h2>Find a little more hope</h2><p>One tap can bring back supplies, a rare catch, or a buried surprise.</p></div>
+      <section class="expedition-card panel-card"><div class="expedition-scene"><div class="expedition-moon">☾</div><div class="expedition-ridge"></div><div class="expedition-flag">⚑</div></div><div class="expedition-body"><div class="card-title-row"><div><small class="eyebrow">SCOUTING PARTY</small><h3 id="expedition-title">Whisperwood trail</h3></div><span class="expedition-state" id="expedition-state">READY</span></div><p id="expedition-copy">Send your hero team to search for food, timber, and coal.</p><div class="expedition-reward"><span>⌛ <b>8 sec</b></span><span>◆ +80</span><span>▰ +60</span><span>⬟ +30</span></div><div class="expedition-progress" id="expedition-progress" hidden><div class="progress-track"><i id="expedition-meter"></i></div><small id="expedition-timer">Returning soon…</small></div><button class="primary-button wide-button" id="send-expedition">Send expedition <span>➜</span></button></div></section>
+      <div class="activity-grid">
+        <article class="activity-card fishing-card"><div class="activity-art fishing-art"><span>✦</span><i></i><b>≈</b></div><div class="activity-copy"><small class="eyebrow">A QUIET MOMENT</small><h3>Ice fishing</h3><p>Try your luck at the frozen lake. A good catch keeps the cooks busy.</p><div class="activity-bottom"><span><b id="fishing-count">3</b> casts left today</span><button id="fish-button" class="secondary-button small">Cast a line</button></div></div></article>
+        <article class="activity-card treasure-card"><div class="activity-art treasure-art"><span>⌕</span><i>✦</i><b>▧</b></div><div class="activity-copy"><small class="eyebrow">UNDER THE SNOW</small><h3>Hidden supplies</h3><p>Pick three places to dig and see what the blizzard left behind.</p><div class="activity-bottom"><span id="treasure-status">One cache ready</span><button id="treasure-button" class="secondary-button small">Start digging</button></div></div></article>
+      </div>
+      <section class="alliance-card panel-card"><div class="alliance-seal">✦</div><div><small class="eyebrow">ALLIANCE OUTPOST</small><h3>Neighbors stand together</h3><p>Send a local supply request to simulate the help an alliance can offer.</p></div><button id="request-help" class="secondary-button small">Request help</button></section>
+      <div class="local-disclaimer">Frontier missions, fishing catches, treasure, and alliance help are local demonstrations.</div>
+    </section>
+
+    <nav class="bottom-nav" aria-label="Settlement navigation">
+      <button class="nav-tab active" data-view="town-screen"><span>⌂</span><small>Settlement</small></button>
+      <button class="nav-tab" data-view="hero-screen"><span>♙</span><small>Heroes</small></button>
+      <button class="nav-tab" data-view="frontier-screen"><span>⚑</span><small>Frontier</small></button>
+    </nav>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" aria-label="Close dialog">×</button>
+      <div class="dialog-art" id="dialog-art">✦</div><small class="eyebrow" id="modal-kicker">FROSTHAVEN NOTICE</small><h2 id="modal-title"></h2><div id="modal-content" class="dialog-content"></div><div id="modal-actions" class="dialog-actions"></div>
+    </section>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
