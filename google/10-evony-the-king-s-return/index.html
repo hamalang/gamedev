@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17252d">
+  <title>Evony: The King's Return — Governor's Ledger</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317252d'/%3E%3Cpath d='M7 24h18M9 21V9h4v12m3 0V6h4v15m3 0v-9h2v9' stroke='%23e8c77b' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="crest">♜</span><div><p class="eyebrow">THE GOVERNOR'S LEDGER</p><h1>Seven Kingdoms <small>PROVINCE <b id="province-level">01</b></small></h1></div></div>
+      <div class="top-actions"><span class="status"><i></i> LOCAL REALM</span><button id="profile-button" class="icon-button" aria-label="Governor profile">G</button></div>
+    </header>
+
+    <section class="resource-ribbon" aria-label="Empire resources">
+      <div class="resource"><span class="resource-icon food">◆</span><div><small>Food</small><b id="food">920</b></div></div>
+      <div class="resource"><span class="resource-icon wood">▰</span><div><small>Wood</small><b id="wood">740</b></div></div>
+      <div class="resource"><span class="resource-icon stone">⬟</span><div><small>Stone</small><b id="stone">520</b></div></div>
+      <div class="resource"><span class="resource-icon iron">▦</span><div><small>Iron</small><b id="iron">260</b></div></div>
+      <div class="resource"><span class="resource-icon gold">✦</span><div><small>Gold</small><b id="gold">150</b></div></div>
+      <div class="resource"><span class="resource-icon might">⚔</span><div><small>Might</small><b id="might">1,240</b></div></div>
+    </section>
+
+    <section class="season-banner">
+      <div class="season-mark">VII</div><div><p class="eyebrow">THE ROAD TO THE CROWN</p><h2>Build, command, and protect your realm</h2><p>Improve a building, muster guards, and return from a frontier march to advance the realm.</p></div>
+      <div class="season-progress"><span><b id="season-points">0</b> / 8 realm marks</span><div class="meter"><i id="season-meter"></i></div></div>
+    </section>
+
+    <section class="views">
+      <section id="city-view" class="view active" aria-label="City view">
+        <div class="hero-grid">
+          <article class="city-card">
+            <div class="city-art"><div class="city-sky"></div><div class="city-mountain m1"></div><div class="city-mountain m2"></div><div class="city-wall"></div><div class="city-tower t1">♜</div><div class="city-tower t2">♜</div><div class="city-flag">✦</div></div>
+            <div class="city-card-body"><div><p class="eyebrow">YOUR CAPITAL</p><h2 id="city-name">Aurora Haven</h2><p id="city-subtitle">A new banner rises over the eastern road.</p></div><span class="civilization-pill" id="civilization-pill">EUROPEAN</span></div>
+            <div class="city-stats"><span><b id="city-level">3</b><small>City level</small></span><span><b id="population">18 / 24</b><small>Population</small></span><span><b id="queue-count">0 / 2</b><small>Queues</small></span></div>
+          </article>
+          <article class="orders-card"><div class="panel-head"><div><p class="eyebrow">GOVERNOR'S ORDERS</p><h2>Next decisions</h2></div><button id="collect-orders" class="small-button">GUIDE</button></div><div id="orders-list" class="orders-list"></div></article>
+        </div>
+
+        <div class="section-heading"><div><p class="eyebrow">CAPITAL ADMINISTRATION</p><h2>City buildings</h2></div><button id="collect-production" class="text-button">Collect production <span>＋</span></button></div>
+        <div id="building-grid" class="building-grid"></div>
+
+        <div class="lower-grid">
+          <article class="panel research-panel"><div class="panel-head"><div><p class="eyebrow">GOVERNOR'S ACADEMY</p><h2>Research queue</h2></div><span class="chip" id="research-status">READY</span></div><div class="research-row"><span class="research-icon">⌁</span><div><b id="research-name">Field Logistics</b><small id="research-copy">Improve gathering speed for frontier marches.</small><div class="progress-track"><i id="research-progress"></i></div></div><button id="research-button" class="primary-button">Research <small>80 gold</small></button></div></article>
+          <article class="panel troop-panel"><div class="panel-head"><div><p class="eyebrow">MUSTER</p><h2>Troops at the walls</h2></div><span class="chip green" id="troop-status">READY</span></div><div class="troop-line"><span class="troop-emblem">♞</span><div><b>Frontier guard</b><small><span id="troop-count">40</span> trained · 4 power each</small></div><button id="train-button" class="secondary-button">Train <small>40 food · 20 wood</small></button></div></article>
+        </div>
+      </section>
+
+      <section id="world-view" class="view" aria-label="World map view" hidden>
+        <div class="view-heading"><div><p class="eyebrow">THE WORLD MAP</p><h2>Seven kingdoms frontier</h2><p>Send a march to a nearby resource, scout a ruin, or test the local watch. A march resolves locally after a short timer.</p></div><span class="map-season">SEASON 01 · EASTERN MARCH</span></div>
+        <div class="world-layout"><article class="map-panel"><div id="world-map" class="world-map" role="grid" aria-label="World map"></div><div class="map-legend"><span><i class="legend-city"></i>Your capital</span><span><i class="legend-resource"></i>Resource</span><span><i class="legend-ruin"></i>Ruin</span><span><i class="legend-enemy"></i>Watchtower</span></div></article><aside class="march-panel panel"><div class="panel-head"><div><p class="eyebrow">MARCH LEDGER</p><h2>Active orders</h2></div><span class="chip" id="march-status">IDLE</span></div><div id="march-list" class="march-list"></div><div class="scout-note"><span>✧</span><p>World-map combat, matchmaking, live chat and server events are not connected in this local prototype.</p></div></aside></div>
+      </section>
+
+      <section id="generals-view" class="view" aria-label="Generals view" hidden>
+        <div class="view-heading"><div><p class="eyebrow">HALL OF GENERALS</p><h2>Command your history</h2><p>Choose a governor for the city and a captain for your next march. Shared local levels keep the roster easy to test.</p></div><button id="recruit-button" class="primary-button">Recruit a general <small>60 gold</small></button></div>
+        <div id="general-grid" class="general-grid"></div>
+        <article class="panel combo-panel"><div class="panel-head"><div><p class="eyebrow">COMMAND COMBO</p><h2 id="combo-title">Balanced council</h2></div><span class="chip green" id="combo-might">+0 might</span></div><p id="combo-copy">Assign a general to the capital and one to a march to make the next order more effective.</p></article>
+      </section>
+
+      <section id="alliance-view" class="view" aria-label="Alliance view" hidden>
+        <div class="view-heading"><div><p class="eyebrow">ALLIANCE HALL</p><h2>Local council board</h2><p>Practice the coordination loop with simulated neighbors. Contributions are saved locally.</p></div><button id="alliance-help" class="primary-button">Send aid <small>100 food</small></button></div>
+        <div class="alliance-layout"><article class="alliance-card panel"><div class="alliance-crest">✦</div><div><p class="eyebrow">THE LANTERN LEAGUE</p><h2>Friends of the eastern road</h2><p>Rank 4 · 12 local governors · weekly aid goal</p></div><div class="alliance-meter"><span><b id="aid-points">0</b> / 600 aid points</span><div class="meter"><i id="aid-meter"></i></div></div></article><article class="panel chat-panel"><div class="panel-head"><div><p class="eyebrow">COUNCIL NOTES</p><h2>Recent messages</h2></div><span class="chip">LOCAL</span></div><div id="chat-log" class="chat-log"></div><form id="chat-form" class="chat-form"><input id="chat-input" maxlength="90" placeholder="Write a local council note…" aria-label="Council note"><button class="small-button" type="submit">POST</button></form></article></div>
+      </section>
+    </section>
+
+    <nav class="bottom-nav" aria-label="Empire navigation"><button class="nav-tab active" data-view="city-view"><span>⌂</span><small>City</small></button><button class="nav-tab" data-view="world-view"><span>◈</span><small>World</small></button><button class="nav-tab" data-view="generals-view"><span>♞</span><small>Generals</small></button><button class="nav-tab" data-view="alliance-view"><span>✦</span><small>Alliance</small></button></nav>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="modal-backdrop" class="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true"><button id="modal-close" class="modal-close" aria-label="Close">×</button><p class="eyebrow" id="modal-kicker">GOVERNOR'S NOTE</p><h2 id="modal-title"></h2><div id="modal-content"></div></section></div>
+    <p class="disclosure">Independent local prototype with original CSS art. Economy, timers, battle results, queues and progression are demonstration values; no purchases, ads, accounts, multiplayer or live service are connected.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
