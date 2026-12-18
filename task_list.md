@@ -6,7 +6,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | Platform | Rank | Game | Task directory | Status |
 |---|---:|---|---|---|
 | Steam | 1 | Counter-Strike 2 | steam/01-counter-strike-2 | completed — batch 1 reviewed |
-| Steam | 2 | Path of Exile 2 | steam/02-path-of-exile-2 | completed — batch 2 |
+| Steam | 2 | Path of Exile 2 | steam/02-path-of-exile-2 | completed — batch 2, awaiting batch review |
 | Steam | 3 | Dota 2 | steam/03-dota-2 | queued |
 | Steam | 4 | ROB RUN | steam/04-rob-run | queued |
 | Steam | 5 | Bongo Cat | steam/05-bongo-cat | queued |
@@ -26,7 +26,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | Steam | 19 | Geometry Dash | steam/19-geometry-dash | queued |
 | Steam | 20 | VRChat | steam/20-vrchat | queued |
 | iOS | 1 | MONOPOLY GO! | ios/01-monopoly-go | completed — batch 1 reviewed |
-| iOS | 2 | Royal Match | ios/02-royal-match | completed — batch 2 |
+| iOS | 2 | Royal Match | ios/02-royal-match | completed — batch 2, awaiting batch review |
 | iOS | 3 | Gossip Harbor®: Merge & Story | ios/03-gossip-harbor-merge-story | queued |
 | iOS | 4 | Roblox | ios/04-roblox | queued |
 | iOS | 5 | Candy Crush Saga | ios/05-candy-crush-saga | queued |
@@ -46,7 +46,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | iOS | 19 | NYT Games: Wordle & Crossword | ios/19-nyt-games-wordle-crossword | queued |
 | iOS | 20 | Tasty Travels: Merge Game | ios/20-tasty-travels-merge-game | queued |
 | Google Play | 1 | MONOPOLY GO! | google/01-monopoly-go | completed — batch 1 reviewed |
-| Google Play | 2 | Roblox | google/02-roblox | completed — batch 2 |
+| Google Play | 2 | Roblox | google/02-roblox | completed — batch 2, awaiting batch review |
 | Google Play | 3 | Candy Crush Saga | google/03-candy-crush-saga | queued |
 | Google Play | 4 | Gossip Harbor: Merge & Story | google/04-gossip-harbor-merge-story | queued |
 | Google Play | 5 | Royal Match | google/05-royal-match | queued |
