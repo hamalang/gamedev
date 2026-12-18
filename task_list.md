@@ -11,7 +11,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | Steam | 4 | ROB RUN | steam/04-rob-run | completed — batch 4 reviewed |
 | Steam | 5 | Bongo Cat | steam/05-bongo-cat | completed — batch 5 reviewed |
 | Steam | 6 | Deadlock | steam/06-deadlock | completed — batch 6 reviewed |
-| Steam | 7 | Team Fortress 2 | steam/07-team-fortress-2 | in progress — batch 7 |
+| Steam | 7 | Team Fortress 2 | steam/07-team-fortress-2 | completed — batch 7 awaiting review |
 | Steam | 8 | PUBG: BATTLEGROUNDS | steam/08-pubg-battlegrounds | queued |
 | Steam | 9 | Rust | steam/09-rust | queued |
 | Steam | 10 | AION 2 | steam/10-aion-2 | queued |
