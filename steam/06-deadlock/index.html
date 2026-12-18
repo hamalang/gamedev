@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1114">
+  <meta name="description" content="An original-art local prototype of an experimental multiplayer playtest access and feedback loop.">
+  <link rel="icon" href="data:,">
+  <title>Deadlock — Experimental Build</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="Deadlock experimental build home">
+        <span class="wordmark-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>DEADLOCK</span><small>TEST BUILD</small>
+      </a>
+      <div class="top-status"><span class="live-dot"></span> EXPERIMENTAL <span class="status-divider">/</span> LIMITED ACCESS</div>
+      <button class="top-help" type="button" id="about-button">About this prototype <span aria-hidden="true">↗</span></button>
+    </header>
+
+    <main id="top">
+      <section class="view active" id="access-view" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> EARLY DEVELOPMENT BUILD</p>
+            <h1 id="hero-title">A world<br>still <em>in motion.</em></h1>
+            <p class="hero-lede">Deadlock is a multiplayer game in early development. Its gameplay is experimental, its art is temporary, and access is currently limited to friend invitations from playtesters.</p>
+            <div class="tag-row"><span>GAMEPLAY · EXPERIMENTAL</span><span>ART · WORK IN PROGRESS</span></div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="art-grid"></div><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div>
+              <div class="art-beacon"><span></span></div>
+              <div class="art-line line-a"></div><div class="art-line line-b"></div>
+              <span class="art-label label-a">SECTOR · UNDEFINED</span><span class="art-label label-b">BUILD STATE: ITERATING</span>
+              <span class="art-coord">00 / 00</span>
+            </div>
+          </div>
+
+          <aside class="access-card" aria-labelledby="access-title">
+            <div class="card-topline"><span>PLAYTEST ACCESS</span><span class="lock-mark" aria-hidden="true">⌑</span></div>
+            <h2 id="access-title">Enter the build</h2>
+            <p class="card-copy">In the captured store description, access is by invitation from current playtesters. This local preview simulates that entry flow.</p>
+            <div class="access-fields">
+              <label for="invite-code">LOCAL INVITE TOKEN</label>
+              <div class="input-row"><input id="invite-code" type="text" autocomplete="off" placeholder="Create a local token below" aria-describedby="invite-hint"><button id="accept-invite" type="button" class="icon-button" aria-label="Accept local invite token">→</button></div>
+              <p class="field-hint" id="invite-hint">Tokens are stored only in this browser. They do not grant actual game access.</p>
+            </div>
+            <div class="access-actions">
+              <button class="button button-primary" type="button" id="local-preview">Open local preview <span aria-hidden="true">↗</span></button>
+              <button class="button button-secondary" type="button" id="make-invite">Create a local invite <span aria-hidden="true">＋</span></button>
+            </div>
+            <div class="invite-result" id="invite-result" hidden aria-live="polite"></div>
+            <div class="card-foot"><span class="tiny-square"></span> LOCAL DEMO · NO NETWORK CONNECTION</div>
+          </aside>
+        </div>
+
+        <div class="fact-strip" aria-label="Confirmed store snapshot facts">
+          <article><span class="fact-index">01</span><div><h3>Early development</h3><p>Content and presentation may change.</p></div></article>
+          <article><span class="fact-index">02</span><div><h3>Experimental gameplay</h3><p>The captured description names no specific match rules.</p></div></article>
+          <article><span class="fact-index">03</span><div><h3>Limited access</h3><p>The snapshot says current access is through playtester friend invites.</p></div></article>
+        </div>
+      </section>
+
+      <section class="view" id="lab-view" aria-labelledby="lab-title" hidden>
+        <div class="view-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> LOCAL PLAYTEST SESSION</p><h1 id="lab-title">Experimental room</h1></div>
+          <div class="session-pill"><span class="live-dot"></span> LOCAL BUILD <span class="pill-separator">·</span> <span id="elapsed">00:00</span></div>
+        </div>
+        <div class="lab-layout">
+          <section class="arena-panel panel" aria-label="Experimental movement lab">
+            <div class="panel-heading"><div><span class="panel-kicker">TEST AREA 00</span><h2>Movement lab</h2></div><span class="panel-state"><i></i> UNSPECIFIED CONTENT</span></div>
+            <div class="arena-frame">
+              <div class="arena" id="arena" tabindex="0" role="application" aria-label="Movement area. Use WASD or arrow keys to move. Press E to record a nearby probe.">
+                <div class="arena-vignette"></div><div class="arena-grid"></div>
+                <div class="map-path path-one"></div><div class="map-path path-two"></div><div class="map-path path-three"></div>
+                <div class="map-node node-a" aria-hidden="true"></div><div class="map-node node-b" aria-hidden="true"></div><div class="map-node node-c" aria-hidden="true"></div>
+                <button class="probe probe-a" type="button" data-probe="readability" aria-label="Move to probe 1, readability"><span class="probe-ring"></span><span class="probe-number">01</span><span class="probe-label">READABILITY</span><span class="probe-check" aria-hidden="true">✓</span></button>
+                <button class="probe probe-b" type="button" data-probe="response" aria-label="Move to probe 2, response"><span class="probe-ring"></span><span class="probe-number">02</span><span class="probe-label">RESPONSE</span><span class="probe-check" aria-hidden="true">✓</span></button>
+                <button class="probe probe-c" type="button" data-probe="interaction" aria-label="Move to probe 3, interaction"><span class="probe-ring"></span><span class="probe-number">03</span><span class="probe-label">INTERACTION</span><span class="probe-check" aria-hidden="true">✓</span></button>
+                <div class="player-marker" id="player-marker" aria-label="Your test avatar"><span class="player-shadow"></span><span class="player-body"><i></i></span><span class="player-chevron"></span></div>
+                <div class="map-coordinates">LOCAL SIMULATION <span>·</span> NO LIVE MATCH</div>
+              </div>
+            </div>
+            <div class="arena-bottom"><div class="legend"><span><i class="legend-player"></i> YOU</span><span><i class="legend-probe"></i> TEST PROBE</span></div><div class="node-count"><span id="probe-count">0</span> / 3 RECORDED</div></div>
+          </section>
+
+          <aside class="lab-sidebar">
+            <section class="panel instruction-panel"><span class="panel-kicker">SESSION TASK</span><h2>Visit each probe.</h2><p>This generic movement lab is invented for the prototype. It does not represent Deadlock's undocumented match mechanics.</p>
+              <div class="probe-list">
+                <button class="probe-row" type="button" data-goto="readability"><span class="row-index">01</span><span><b>Readability</b><small>Can you identify the target?</small></span><span class="row-state">GO</span></button>
+                <button class="probe-row" type="button" data-goto="response"><span class="row-index">02</span><span><b>Response</b><small>Does movement feel clear?</small></span><span class="row-state">GO</span></button>
+                <button class="probe-row" type="button" data-goto="interaction"><span class="row-index">03</span><span><b>Interaction</b><small>Is the response noticeable?</small></span><span class="row-state">GO</span></button>
+              </div>
+              <button class="button button-primary record-button" type="button" id="record-nearby" disabled>Record nearby probe <span aria-hidden="true">↗</span></button>
+            </section>
+            <section class="panel controls-panel"><div class="controls-header"><span class="panel-kicker">CONTROLS</span><span>KEYBOARD / TOUCH</span></div><div class="controls-content"><div class="key-cluster"><kbd>W</kbd><div><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div></div><span class="control-or">OR</span><div class="touch-pad" aria-label="Movement buttons"><button type="button" data-step="up" aria-label="Move up">↑</button><div><button type="button" data-step="left" aria-label="Move left">←</button><button type="button" data-step="down" aria-label="Move down">↓</button><button type="button" data-step="right" aria-label="Move right">→</button></div></div></div><p class="control-hint">Move on the board; press <kbd>E</kbd> or tap record when close to a probe.</p></section>
+            <div class="sidebar-actions"><button type="button" class="text-button" id="leave-lab">← Leave session</button><button type="button" class="text-button text-button-danger" id="reset-lab">Reset local session</button></div>
+          </aside>
+        </div>
+        <div class="evidence-note"><span>ⓘ</span><p>The store snapshot does not identify its gameplay rules. This local room is a neutral demonstration of joining an experiment, trying an interaction, and recording feedback.</p></div>
+      </section>
+
+      <section class="view" id="report-view" aria-labelledby="report-title" hidden>
+        <div class="report-wrap panel">
+          <div class="report-success"><span class="success-mark">✓</span><span class="panel-kicker">SESSION CLOSED · SAVED LOCALLY</span></div>
+          <h1 id="report-title">Test note recorded.</h1>
+          <p class="report-sub">Your local session has ended. The notes below are stored in this browser only; nothing was sent to Valve or another player.</p>
+          <div class="report-summary"><div><span class="panel-kicker">PROBES COMPLETED</span><strong id="report-probes">0 / 3</strong></div><div><span class="panel-kicker">SESSION LENGTH</span><strong id="report-time">00:00</strong></div></div>
+          <label class="report-label" for="feedback-note">WHAT DID YOU NOTICE?</label>
+          <textarea id="feedback-note" rows="4" maxlength="500" placeholder="Write a short note about this experimental interaction…"></textarea>
+          <p class="field-hint">Prototype feedback field. This is not connected to a real playtest channel.</p>
+          <div class="report-actions"><button class="button button-primary" type="button" id="save-note">Save local note <span aria-hidden="true">✓</span></button><button class="button button-secondary" type="button" id="new-session">Start another preview</button></div>
+          <p class="saved-note" id="saved-note" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>DEADLOCK · EARLY DEVELOPMENT SNAPSHOT</span><span>ORIGINAL-ART LOCAL PROTOTYPE <i>·</i> NO LIVE SERVICES</span></footer>
+  </div>
+  <dialog class="about-dialog" id="about-dialog" aria-labelledby="about-title"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button><p class="eyebrow">PROJECT NOTE</p><h2 id="about-title">Built from the evidence available.</h2><p>The captured store description confirms early development, experimental gameplay, temporary art, multiplayer intent, and limited friend-invite access. It does not describe match rules. The movement lab is a clearly labeled local placeholder, not a depiction of Deadlock's real gameplay.</p><button class="button button-primary">Got it</button></form></dialog>
+</body>
+</html>
