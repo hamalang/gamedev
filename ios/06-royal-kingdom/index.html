@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#31255f">
+  <title>Royal Kingdom · Crownfall Vale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#map" aria-label="Royal Kingdom home">
+        <span class="brand-crown" aria-hidden="true">♛</span>
+        <span><b>ROYAL</b><small>KINGDOM</small></span>
+      </a>
+      <button id="profile-button" class="profile-button" type="button" aria-label="Open player profile"><span>♙</span><i>1</i></button>
+    </header>
+
+    <section class="resource-strip" aria-label="Player resources">
+      <button class="resource-card hearts" id="lives-button" type="button" aria-label="Lives">
+        <span class="resource-icon">♥</span><span><b id="lives-count">5</b><small>Lives</small></span><em>+</em>
+      </button>
+      <button class="resource-card coins" id="coins-button" type="button" aria-label="Coins">
+        <span class="resource-icon">◉</span><span><b id="coins-count">720</b><small>Coins</small></span><em>+</em>
+      </button>
+      <button class="calendar-button" id="calendar-button" type="button" aria-label="Daily calendar reward"><span>▦</span><small>Daily<br>calendar</small><i id="calendar-dot"></i></button>
+    </section>
+
+    <section id="map-screen" class="screen map-screen" aria-label="Kingdom map">
+      <div class="map-heading">
+        <div><p class="eyebrow">KING RICHARD'S REALM</p><h1>Crownfall Vale</h1><p class="heading-note">A kingdom is built one victory at a time.</p></div>
+        <div class="shield-badge" aria-label="Royal emblem"><span>♜</span><i>✦</i></div>
+      </div>
+
+      <section class="kingdom-scene" aria-label="Kingdom progress">
+        <div class="scene-sky"><span class="sun"></span><span class="bird bird-one">⌁</span><span class="bird bird-two">⌁</span></div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="castle" aria-hidden="true"><div class="keep-roof"></div><div class="keep"><span class="window"></span><span class="door"></span><span class="banner">♛</span></div><div class="tower tower-left"><i></i></div><div class="tower tower-right"><i></i></div><div class="wall wall-left"></div><div class="wall wall-right"></div></div>
+        <div id="landmarks" class="landmarks" aria-label="Restored landmarks"></div>
+        <div class="scene-flag flag-left">⚑</div><div class="scene-flag flag-right">⚑</div>
+        <div class="scene-label"><span class="region-tag">DISTRICT 01</span><b id="district-name">Parliament Square</b><small id="district-progress">The Dark King's scouts are near.</small></div>
+      </section>
+
+      <section class="route-card" aria-label="Current level">
+        <div class="route-heading"><div><p class="eyebrow">THE ROYAL ROAD</p><h2>Level <span id="map-level">1</span></h2></div><div class="star-total"><span>★</span><b id="star-total">0</b><small>Stars</small></div></div>
+        <div class="level-path" aria-hidden="true"><span class="path-line"></span><span class="level-node complete">✓</span><span class="level-node current" id="current-node">1</span><span class="level-node locked" id="next-node">2</span><span class="level-node locked">3</span></div>
+        <div class="level-info"><div><b id="level-title">A Royal Welcome</b><small id="level-brief">Clear the garden and crates to begin your journey.</small></div><span class="difficulty">✦ <span id="best-stars">0</span>/3</span></div>
+        <button id="play-level" class="primary-button play-button" type="button"><span>Play level <b id="play-number">1</b></span><i>➜</i></button>
+      </section>
+
+      <section class="build-card" aria-label="Build the kingdom">
+        <div class="builder-icon">⚒</div><div class="build-copy"><p class="eyebrow">A TASK FOR THE BUILDER</p><h2 id="task-name">Repair the fountain</h2><small>Use stars to restore this landmark.</small></div>
+        <button id="build-button" class="build-button" type="button"><span>★ <b id="task-cost">1</b></span><small>Build</small></button>
+      </section>
+
+      <section class="adventure-row" aria-label="Kingdom activities">
+        <button id="dark-king-button" class="activity-card dark-card" type="button"><span class="activity-orb">☾</span><span><small>STORY CHAPTER</small><b>The Dark King</b><i>Prepare your realm ›</i></span></button>
+        <button id="event-button" class="activity-card event-card" type="button"><span class="activity-orb">♛</span><span><small>LIMITED EVENT</small><b>King's Journey</b><i>Daily challenge ›</i></span></button>
+      </section>
+
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-screen="map" type="button" aria-current="page"><span>⌂</span><small>Kingdom</small></button>
+        <button class="nav-item" data-panel="Events" type="button"><span>✦</span><small>Events</small></button>
+        <button class="nav-item" data-panel="Collection" type="button"><span>♙</span><small>Collection</small></button>
+        <button class="nav-item" data-panel="Team" type="button"><span>⚑</span><small>Team</small></button>
+      </nav>
+    </section>
+
+    <section id="game-screen" class="screen game-screen" aria-label="Match three level" hidden>
+      <header class="game-header"><button id="back-button" class="icon-button" type="button" aria-label="Return to kingdom">‹</button><div><p class="eyebrow">ROYAL PUZZLE</p><h1>Level <span id="game-level">1</span></h1></div><button id="pause-button" class="icon-button pause-icon" type="button" aria-label="Pause puzzle">Ⅱ</button></header>
+      <section class="goal-panel" aria-label="Level goals">
+        <div class="goal-item grass-goal"><span class="goal-token">✿</span><span><b id="grass-left">16</b><small>Garden</small></span></div>
+        <div class="goal-item crate-goal"><span class="goal-token">▧</span><span><b id="crates-left">6</b><small>Crates</small></span></div>
+        <div class="moves-goal"><small>Moves</small><b id="moves-left">24</b></div>
+        <div class="score-goal"><small>Score</small><b id="score-value">0</b></div>
+      </section>
+      <div class="mission-line"><span class="mini-crown">♛</span><span id="mission-text">Clear garden tiles and break the wooden crates.</span><span class="streak-tag" id="streak-tag" hidden>WIN STREAK</span></div>
+      <section class="board-wrap" aria-label="Puzzle board"><div id="board" class="board" role="grid" aria-label="Eight by eight match three puzzle"></div></section>
+      <p id="game-status" class="game-status" role="status" aria-live="polite">Match three or more royal gems to reach the goal.</p>
+      <section class="booster-dock" aria-label="Puzzle boosters">
+        <button id="hammer-button" class="booster" type="button"><span class="booster-icon hammer">⚒</span><span><b>Hammer</b><small>×<i id="hammer-count">2</i></small></span></button>
+        <button id="shuffle-button" class="booster" type="button"><span class="booster-icon shuffle">⟳</span><span><b>Shuffle</b><small>Free</small></span></button>
+        <button id="extra-button" class="booster" type="button"><span class="booster-icon extra">+5</span><span><b>Extra moves</b><small>1,900 coins</small></span></button>
+      </section>
+      <button id="quit-button" class="quiet-button" type="button">Leave level</button>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal" class="modal-backdrop" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close dialog">×</button>
+      <div id="modal-art" class="modal-art" aria-hidden="true">♛</div><p id="modal-eyebrow" class="eyebrow">CROWNfall VALE</p>
+      <h2 id="modal-title">Welcome, noble builder</h2><p id="modal-copy" class="modal-copy"></p><div id="modal-actions" class="modal-actions"></div>
+    </section>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

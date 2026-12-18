@@ -30,7 +30,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | iOS | 3 | Gossip Harbor®: Merge & Story | ios/03-gossip-harbor-merge-story | completed — batch 3 reviewed |
 | iOS | 4 | Roblox | ios/04-roblox | completed — batch 4 reviewed |
 | iOS | 5 | Candy Crush Saga | ios/05-candy-crush-saga | completed — batch 5 reviewed |
-| iOS | 6 | Royal Kingdom | ios/06-royal-kingdom | in progress — batch 6 |
+| iOS | 6 | Royal Kingdom | ios/06-royal-kingdom | completed — batch 6 |
 | iOS | 7 | Kingshot | ios/07-kingshot | queued |
 | iOS | 8 | Whiteout Survival | ios/08-whiteout-survival | queued |
 | iOS | 9 | Pokémon TCG Pocket | ios/09-pokemon-tcg-pocket | queued |
