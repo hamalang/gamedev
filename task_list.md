@@ -9,8 +9,8 @@ Each task folder contains the matching store evidence and research profile. Task
 | Steam | 2 | Path of Exile 2 | steam/02-path-of-exile-2 | completed — batch 2 reviewed |
 | Steam | 3 | Dota 2 | steam/03-dota-2 | completed — batch 3 reviewed |
 | Steam | 4 | ROB RUN | steam/04-rob-run | completed — batch 4 reviewed |
-| Steam | 5 | Bongo Cat | steam/05-bongo-cat | completed — batch 5, awaiting batch review |
-| Steam | 6 | Deadlock | steam/06-deadlock | queued |
+| Steam | 5 | Bongo Cat | steam/05-bongo-cat | completed — batch 5 reviewed |
+| Steam | 6 | Deadlock | steam/06-deadlock | in progress — batch 6 |
 | Steam | 7 | Team Fortress 2 | steam/07-team-fortress-2 | queued |
 | Steam | 8 | PUBG: BATTLEGROUNDS | steam/08-pubg-battlegrounds | queued |
 | Steam | 9 | Rust | steam/09-rust | queued |
@@ -29,8 +29,8 @@ Each task folder contains the matching store evidence and research profile. Task
 | iOS | 2 | Royal Match | ios/02-royal-match | completed — batch 2 reviewed |
 | iOS | 3 | Gossip Harbor®: Merge & Story | ios/03-gossip-harbor-merge-story | completed — batch 3 reviewed |
 | iOS | 4 | Roblox | ios/04-roblox | completed — batch 4 reviewed |
-| iOS | 5 | Candy Crush Saga | ios/05-candy-crush-saga | completed — batch 5, awaiting batch review |
-| iOS | 6 | Royal Kingdom | ios/06-royal-kingdom | queued |
+| iOS | 5 | Candy Crush Saga | ios/05-candy-crush-saga | completed — batch 5 reviewed |
+| iOS | 6 | Royal Kingdom | ios/06-royal-kingdom | in progress — batch 6 |
 | iOS | 7 | Kingshot | ios/07-kingshot | queued |
 | iOS | 8 | Whiteout Survival | ios/08-whiteout-survival | queued |
 | iOS | 9 | Pokémon TCG Pocket | ios/09-pokemon-tcg-pocket | queued |
@@ -49,8 +49,8 @@ Each task folder contains the matching store evidence and research profile. Task
 | Google Play | 2 | Roblox | google/02-roblox | completed — batch 2 reviewed |
 | Google Play | 3 | Candy Crush Saga | google/03-candy-crush-saga | completed — batch 3 reviewed |
 | Google Play | 4 | Gossip Harbor: Merge & Story | google/04-gossip-harbor-merge-story | completed — batch 4 reviewed |
-| Google Play | 5 | Royal Match | google/05-royal-match | completed — batch 5, awaiting batch review |
-| Google Play | 6 | Township | google/06-township | queued |
+| Google Play | 5 | Royal Match | google/05-royal-match | completed — batch 5 reviewed |
+| Google Play | 6 | Township | google/06-township | in progress — batch 6 |
 | Google Play | 7 | Coin Master | google/07-coin-master | queued |
 | Google Play | 8 | Royal Kingdom | google/08-royal-kingdom | queued |
 | Google Play | 9 | Kingshot | google/09-kingshot | queued |
