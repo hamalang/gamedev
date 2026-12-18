@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#121923">
+  <title>Ancient Rift · Dota 2 Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✦</span><span><b>ANCIENT RIFT</b><small>LANE WARFARE PROTOTYPE</small></span></div>
+    <div class="match-status"><i id="match-dot"></i><span id="match-state">PRACTICE VS BOTS</span></div>
+    <button class="icon-button" id="help-button" aria-label="Open controls">?</button>
+  </header>
+  <section class="layout">
+    <section class="play-column">
+      <div class="scorebar">
+        <div class="team-pill radiant"><span>RADIANT</span><b id="radiant-score">0</b></div>
+        <div class="objective"><small id="objective-label">PUSH THE ENEMY ANCIENT</small><b id="objective-progress">0 / 3 towers</b></div>
+        <div class="team-pill dire"><b id="dire-score">0</b><span>DIRE</span></div>
+      </div>
+      <div class="arena-wrap">
+        <canvas id="game" width="960" height="560" aria-label="Ancient Rift lane battle"></canvas>
+        <div class="arena-vignette" aria-hidden="true"></div>
+        <div id="start-overlay" class="overlay"><span class="sigil">✦</span><p class="eyebrow">THE ANCIENTS CALL</p><h1>Enter the Ancient Rift</h1><p>Farm the lanes, coordinate a push, and break the enemy core.</p><button class="primary-button" id="start-button">START PRACTICE MATCH <span>→</span></button></div>
+        <div id="result-overlay" class="overlay hidden"><span id="result-icon" class="sigil">✦</span><p id="result-kicker" class="eyebrow">MATCH RESULT</p><h1 id="result-title">Ancient destroyed</h1><p id="result-copy">Your lane pressure won the day.</p><button class="primary-button" id="restart-button">PLAY AGAIN <span>↻</span></button></div>
+        <div id="arena-toast" class="arena-toast"></div>
+        <div class="arena-hint">WASD move · Click attack · Q/W/E/R cast · 1/2/3 choose lane</div>
+      </div>
+      <div class="combat-footer">
+        <div class="vital-block"><div class="vital-icon life">♥</div><div class="vital-info"><div><b>HEALTH</b><span id="life-label">100 / 100</span></div><div class="meter"><i id="life-fill"></i></div></div></div>
+        <div class="combat-center"><div class="xp-head"><span>EXPERIENCE</span><span id="xp-label">0 / 100</span></div><div class="meter xp-meter"><i id="xp-fill"></i></div></div>
+        <div class="vital-block"><div class="vital-icon mana">✧</div><div class="vital-info"><div><b>MANA</b><span id="mana-label">100 / 100</span></div><div class="meter"><i id="mana-fill"></i></div></div></div>
+      </div>
+    </section>
+    <aside class="side-panel">
+      <section class="hero-card"><div class="hero-avatar">◈</div><div><span class="eyebrow">RIFT WARDEN</span><h2>Vesper <small id="level-label">LEVEL 1</small></h2><p id="hero-subtitle">Ranged carry · adaptable</p></div><button id="reset-button" class="icon-button" aria-label="Reset local progress">↺</button></section>
+      <section class="panel-section"><div class="section-title"><div><span class="eyebrow">ABILITIES</span><h3>Spell kit</h3></div><span id="skill-points" class="badge">0 POINTS</span></div><div id="ability-list" class="ability-list"></div></section>
+      <section class="panel-section"><div class="section-title"><div><span class="eyebrow">LANE CONTROL</span><h3>Choose a route</h3></div><span id="lane-label" class="badge">MID</span></div><div id="lane-list" class="lane-list"></div></section>
+      <section class="panel-section shop-section"><div class="section-title"><div><span class="eyebrow">QUICKBUY</span><h3>Items</h3></div><span class="gold-badge">◆ <b id="gold-label">250</b></span></div><div id="shop-list" class="shop-list"></div></section>
+      <section class="panel-section objective-section"><div class="section-title"><div><span class="eyebrow">NEUTRAL OBJECTIVE</span><h3>Grove Titan</h3></div><span id="roshan-state" class="badge">SLEEPING</span></div><p id="roshan-copy">Defeat the titan for a team-wide gold surge.</p><button id="roshan-button" class="secondary-button">CONTEST THE GROVE</button></section>
+      <section class="log-section"><div class="section-title"><div><span class="eyebrow">MATCH LOG</span><h3>Field notes</h3></div></div><ol id="combat-log" class="combat-log"></ol></section>
+      <footer class="panel-foot"><span>ANCIENT RIFT</span><span id="save-state">LOCAL PRACTICE</span></footer>
+    </aside>
+  </section>
+</main>
+<div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title"><section class="modal"><button id="modal-close" class="modal-x" aria-label="Close">×</button><span class="eyebrow">FIELD GUIDE</span><h2 id="modal-title">How to play</h2><div id="modal-content"></div><button id="modal-ok" class="primary-button">UNDERSTOOD</button></section></div>
+<script src="game.js"></script>
+</body>
+</html>

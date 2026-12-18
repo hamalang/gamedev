@@ -1,0 +1,108 @@
+(function () {
+  'use strict';
+  var KEY = 'ancient-rift-dota2-v1';
+  var canvas = document.getElementById('game');
+  var ctx = canvas.getContext('2d');
+  var W = canvas.width, H = canvas.height;
+  var lanes = [{ id: 'top', name: 'TOP', y: 140 }, { id: 'mid', name: 'MID', y: 280 }, { id: 'bottom', name: 'BOT', y: 420 }];
+  var skills = [
+    { id: 'q', name: 'Sun Spear', key: 'Q', cost: 18, damage: 74, cooldown: 2.6, desc: 'Piercing ranged bolt' },
+    { id: 'w', name: 'Verdant Pulse', key: 'W', cost: 30, damage: 54, cooldown: 5, desc: 'Area burst and heal' },
+    { id: 'e', name: 'Rift Step', key: 'E', cost: 24, damage: 34, cooldown: 7, desc: 'Blink strike and haste' },
+    { id: 'r', name: 'Ancient Breaker', key: 'R', cost: 80, damage: 240, cooldown: 22, desc: 'Heavy core damage' }
+  ];
+  var items = [
+    { id: 'blade', name: 'Gleaming Edge', desc: '+18 attack damage', cost: 180, icon: '⚔', effect: function () { hero.damage += 18; } },
+    { id: 'vital', name: 'Vitality Cloak', desc: '+80 max health', cost: 220, icon: '♥', effect: function () { hero.maxHp += 80; hero.hp += 80; } },
+    { id: 'aether', name: 'Aether Lens', desc: '+45 max mana', cost: 260, icon: '✧', effect: function () { hero.maxMana += 45; hero.mana += 45; } }
+  ];
+  var hero, saved, running = false, ended = false, last = 0, elapsed = 0, waveTimer = 1.2, toastTimer = 0, selectedSkill = 'q';
+  var creeps = [], shots = [], effects = [], keys = {}, mouse = { x: 520, y: 280 };
+  var towers = [], enemyAncient, radiantAncient, titan, titanActive = false;
+
+  function freshSave() { return { gold: 250, xp: 0, level: 1, skillPoints: 0, kills: 0, towerKills: 0, purchases: [], lane: 'mid', titanClaimed: false }; }
+  saved = freshSave();
+  try { var raw = JSON.parse(localStorage.getItem(KEY)); if (raw && raw.purchases) saved = Object.assign(freshSave(), raw); } catch (e) { /* use defaults */ }
+
+  function resetWorld() {
+    hero = { x: 120, y: 280, r: 16, hp: 120, maxHp: 120, mana: 100, maxMana: 100, speed: 190, damage: 34, attackCd: 0, lane: saved.lane || 'mid', blink: 0 };
+    towers = [];
+    lanes.forEach(function (lane) { towers.push({ team: 'radiant', lane: lane.id, x: 205, y: lane.y, hp: 500, maxHp: 500, alive: true }); towers.push({ team: 'dire', lane: lane.id, x: 755, y: lane.y, hp: 500, maxHp: 500, alive: true }); });
+    enemyAncient = { team: 'dire', x: 885, y: 280, hp: 900, maxHp: 900, alive: true };
+    radiantAncient = { team: 'radiant', x: 75, y: 280, hp: 900, maxHp: 900, alive: true };
+    titan = { x: 480, y: 75, r: 28, hp: 420, maxHp: 420, alive: true, attackCd: 0 };
+    creeps = []; shots = []; effects = []; ended = false; titanActive = false;
+    skills.forEach(function (skill) { skill.ready = 0; });
+    applyPurchases();
+  }
+  function applyPurchases() { (saved.purchases || []).forEach(function (id) { var item = items.find(function (entry) { return entry.id === id; }); if (item) item.effect(); }); }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(saved)); document.getElementById('save-state').textContent = 'SAVED LOCALLY'; } catch (e) {} }
+  function fmt(n) { return Math.floor(n).toLocaleString('en-US'); }
+  function toast(text) { var box = document.getElementById('arena-toast'); box.textContent = text; box.classList.add('show'); toastTimer = 2.3; }
+  function log(text, cls) { var li = document.createElement('li'); li.textContent = text; if (cls) li.className = cls; var host = document.getElementById('combat-log'); host.prepend(li); while (host.children.length > 5) host.lastChild.remove(); }
+  function xpGoal() { return 100 + (saved.level - 1) * 55; }
+  function maxLife() { return hero.maxHp; }
+  function skillLevel(skill) { return Math.min(3, Math.max(1, Math.floor((saved.level + 1) / 2))); }
+  function ui() {
+    document.getElementById('gold-label').textContent = fmt(saved.gold);
+    document.getElementById('level-label').textContent = 'LEVEL ' + saved.level;
+    document.getElementById('skill-points').textContent = saved.skillPoints + ' POINT' + (saved.skillPoints === 1 ? '' : 'S');
+    document.getElementById('lane-label').textContent = hero.lane.toUpperCase();
+    document.getElementById('life-label').textContent = Math.ceil(hero.hp) + ' / ' + maxLife();
+    document.getElementById('mana-label').textContent = Math.floor(hero.mana) + ' / ' + hero.maxMana;
+    document.getElementById('life-fill').style.width = Math.max(0, hero.hp / maxLife() * 100) + '%';
+    document.getElementById('mana-fill').style.width = Math.max(0, hero.mana / hero.maxMana * 100) + '%';
+    document.getElementById('xp-label').textContent = saved.xp + ' / ' + xpGoal();
+    document.getElementById('xp-fill').style.width = Math.min(100, saved.xp / xpGoal() * 100) + '%';
+    var destroyed = towers.filter(function (tower) { return tower.team === 'dire' && !tower.alive; }).length;
+    document.getElementById('objective-progress').textContent = destroyed + ' / 3 towers';
+    document.getElementById('radiant-score').textContent = saved.kills;
+    document.getElementById('dire-score').textContent = Math.max(0, Math.floor((900 - enemyAncient.hp) / 90));
+    document.getElementById('match-state').textContent = ended ? 'MATCH COMPLETE' : running ? 'PRACTICE VS BOTS · LIVE' : 'PRACTICE VS BOTS';
+    document.getElementById('match-dot').style.background = running && !ended ? '#7de0ad' : '#dfb663';
+    renderAbilities(); renderLanes(); renderShop();
+    document.getElementById('roshan-state').textContent = !titan.alive ? 'CLAIMED' : titanActive ? 'CONTESTED' : 'SLEEPING';
+    document.getElementById('roshan-copy').textContent = !titan.alive ? 'Your team claimed the neutral objective.' : titanActive ? 'Keep attacking the titan to secure the reward.' : 'Defeat the titan for a team-wide gold surge.';
+    document.getElementById('roshan-button').disabled = !running || ended || !titan.alive;
+  }
+  function renderAbilities() {
+    var host = document.getElementById('ability-list'); host.replaceChildren();
+    skills.forEach(function (skill) { var button = document.createElement('button'); button.type = 'button'; button.className = 'ability-card' + (selectedSkill === skill.id ? ' selected' : ''); button.dataset.skill = skill.id; button.disabled = !running || ended || hero.mana < skill.cost || skill.ready > 0; button.innerHTML = '<span class="ability-key">' + skill.key + '</span><span class="ability-copy"><b>' + skill.name + '</b><small>' + skill.desc + '</small></span><span class="ability-cost">' + (skill.ready > 0 ? skill.ready.toFixed(1) + 's' : skill.cost + ' mana') + '</span>'; button.onclick = function () { selectedSkill = skill.id; cast(skill.id); }; host.appendChild(button); });
+  }
+  function renderLanes() {
+    var host = document.getElementById('lane-list'); host.replaceChildren(); lanes.forEach(function (lane) { var button = document.createElement('button'); button.type = 'button'; button.className = 'lane-card' + (hero.lane === lane.id ? ' selected' : ''); button.textContent = lane.name; button.onclick = function () { hero.lane = lane.id; hero.y = lane.y; saved.lane = lane.id; save(); ui(); log('Rotated to ' + lane.name + ' lane.'); }; host.appendChild(button); });
+  }
+  function renderShop() {
+    var host = document.getElementById('shop-list'); host.replaceChildren(); items.forEach(function (item) { var owned = saved.purchases.indexOf(item.id) >= 0; var button = document.createElement('button'); button.type = 'button'; button.className = 'shop-card'; button.disabled = owned || saved.gold < item.cost || !running || ended; button.innerHTML = '<strong>' + item.icon + '</strong><div><b>' + item.name + (owned ? ' · OWNED' : '') + '</b><small>' + item.desc + '</small></div><span class="shop-cost">' + (owned ? '✓' : '◆ ' + item.cost) + '</span>'; button.onclick = function () { buy(item); }; host.appendChild(button); });
+  }
+  function spawnWave() { lanes.forEach(function (lane) { for (var i = 0; i < 2; i++) { creeps.push({ team: 'radiant', lane: lane.id, x: 125 - i * 18, y: lane.y + (i ? 12 : -12), hp: 95, maxHp: 95, damage: 9, speed: 27, r: 10, attackCd: Math.random() }); creeps.push({ team: 'dire', lane: lane.id, x: 835 + i * 18, y: lane.y + (i ? 12 : -12), hp: 95, maxHp: 95, damage: 9, speed: 27, r: 10, attackCd: Math.random() }); } }); log('A fresh creep wave marches into every lane.', 'gold'); }
+  function dist(a, b) { return Math.hypot(a.x - b.x, a.y - b.y); }
+  function nearestEnemy(x, y, range, team) { var list = creeps.filter(function (c) { return c.team !== team && c.hp > 0 && Math.hypot(c.x - x, c.y - y) < range; }); list.sort(function (a, b) { return Math.hypot(a.x - x, a.y - y) - Math.hypot(b.x - x, b.y - y); }); return list[0]; }
+  function aimAngle() { return Math.atan2(mouse.y - hero.y, mouse.x - hero.x); }
+  function shoot(damage, color, radius, targetX, targetY) { var angle = Math.atan2(targetY - hero.y, targetX - hero.x); shots.push({ x: hero.x + Math.cos(angle) * 20, y: hero.y + Math.sin(angle) * 20, vx: Math.cos(angle) * 520, vy: Math.sin(angle) * 520, damage: damage, color: color, r: radius, life: 1.5 }); }
+  function basicAttack() { if (!running || ended || hero.attackCd > 0) return; hero.attackCd = .42; shoot(hero.damage, '#c8edf0', 5, mouse.x, mouse.y); }
+  function cast(id) { if (!running || ended) return; var skill = skills.find(function (entry) { return entry.id === id; }); if (!skill || skill.ready > 0) return; if (hero.mana < skill.cost) { toast('Not enough mana'); return; } hero.mana -= skill.cost; skill.ready = skill.cooldown; selectedSkill = id; var level = skillLevel(skill); var damage = skill.damage + (level - 1) * 18; if (id === 'w') { hero.hp = Math.min(hero.maxHp, hero.hp + 28); effects.push({ type: 'heal', x: hero.x, y: hero.y, t: .45, max: .45, color: '#83d4a6' }); } if (id === 'e') { hero.blink = .65; hero.x = Math.max(90, Math.min(850, hero.x + Math.cos(aimAngle()) * 100)); hero.y = Math.max(80, Math.min(480, hero.y + Math.sin(aimAngle()) * 100)); } var target = nearestEnemy(hero.x, hero.y, id === 'r' ? 520 : 330, 'radiant'); if (target) hitCreep(target, damage); if (id === 'r') { if (Math.abs(hero.x - enemyAncient.x) < 560) damageAncient(damage * 1.8); towers.filter(function (tower) { return tower.team === 'dire' && tower.alive && Math.abs(tower.x - hero.x) < 420; }).slice(0, 1).forEach(function (tower) { damageTower(tower, damage); }); } effects.push({ type: 'pulse', x: hero.x, y: hero.y, t: .35, max: .35, color: id === 'r' ? '#e9bb6c' : '#79c9ed' }); toast(skill.name + ' cast'); ui(); }
+  function hitCreep(creep, damage) { creep.hp -= damage; effects.push({ type: 'hit', x: creep.x, y: creep.y, t: .22, max: .22, color: '#f3c37a' }); if (creep.hp <= 0) killCreep(creep); }
+  function killCreep(creep) { creep.hp = 0; saved.kills += 1; saved.gold += 38; gainXp(22); effects.push({ type: 'burst', x: creep.x, y: creep.y, t: .4, max: .4, color: creep.team === 'dire' ? '#e18387' : '#82d7b3' }); if (saved.kills % 4 === 0) log('Last hit secured · +38 gold.', 'gold'); }
+  function gainXp(amount) { saved.xp += amount; while (saved.xp >= xpGoal()) { saved.xp -= xpGoal(); saved.level += 1; saved.skillPoints += 1; hero.maxHp += 16; hero.hp = hero.maxHp; hero.maxMana += 8; hero.mana = hero.maxMana; log('Level ' + saved.level + ' reached · a skill point is ready.', 'gold'); toast('LEVEL UP'); } save(); ui(); }
+  function damageTower(tower, amount) { if (!tower.alive) return; tower.hp -= amount; effects.push({ type: 'hit', x: tower.x, y: tower.y, t: .2, max: .2, color: '#e6bd72' }); if (tower.hp <= 0) { tower.hp = 0; tower.alive = false; saved.towerKills += 1; saved.gold += 120; gainXp(70); log('Dire ' + tower.lane.toUpperCase() + ' tower destroyed · +120 gold.', 'gold'); toast('TOWER DESTROYED'); } }
+  function damageAncient(amount) { if (!enemyAncient.alive) return; enemyAncient.hp -= amount; if (enemyAncient.hp <= 0) { enemyAncient.hp = 0; enemyAncient.alive = false; finish(true); } }
+  function buy(item) { if (saved.purchases.indexOf(item.id) >= 0 || saved.gold < item.cost) return; saved.gold -= item.cost; saved.purchases.push(item.id); item.effect(); save(); ui(); log(item.name + ' purchased.', 'gold'); toast(item.name + ' equipped'); }
+  function contestTitan() { if (!running || ended || !titan.alive) return; titanActive = true; titan.hp -= 105 + saved.level * 9; effects.push({ type: 'pulse', x: titan.x, y: titan.y, t: .35, max: .35, color: '#deaa63' }); if (titan.hp <= 0) { titan.hp = 0; titan.alive = false; saved.titanClaimed = true; saved.gold += 300; gainXp(120); log('Grove Titan defeated · team gold surge secured.', 'gold'); toast('NEUTRAL OBJECTIVE CLAIMED'); } else { toast('Titan contested · ' + Math.ceil(titan.hp) + ' health'); } ui(); }
+  function finish(win) { ended = true; running = false; document.getElementById('result-overlay').classList.remove('hidden'); document.getElementById('result-icon').textContent = win ? '✦' : '☠'; document.getElementById('result-kicker').textContent = win ? 'RADIANT VICTORY' : 'ANCIENT FALLS'; document.getElementById('result-title').textContent = win ? 'The Ancient is destroyed' : 'The Rift is lost'; document.getElementById('result-copy').textContent = win ? 'Your farming, spell timing, and lane pressure broke the Dire core.' : 'The bot wave reached your base. Rebuild and try another route.'; ui(); save(); }
+  function start() { resetWorld(); running = true; document.getElementById('start-overlay').classList.add('hidden'); document.getElementById('result-overlay').classList.add('hidden'); spawnWave(); log('The match begins. Secure the first wave.', 'gold'); ui(); last = performance.now(); }
+  function update(dt) { elapsed += dt; toastTimer = Math.max(0, toastTimer - dt); if (toastTimer === 0) document.getElementById('arena-toast').classList.remove('show'); if (!running || ended) return; hero.attackCd = Math.max(0, hero.attackCd - dt); hero.mana = Math.min(hero.maxMana, hero.mana + dt * 4); hero.blink = Math.max(0, hero.blink - dt); skills.forEach(function (s) { s.ready = Math.max(0, s.ready - dt); }); waveTimer -= dt; if (waveTimer <= 0) { spawnWave(); waveTimer = 8; }
+    var dx = (keys.d ? 1 : 0) - (keys.a ? 1 : 0), dy = (keys.s ? 1 : 0) - (keys.w ? 1 : 0); if (dx || dy) { var len = Math.hypot(dx, dy); hero.x += dx / len * hero.speed * dt; hero.y += dy / len * hero.speed * dt; hero.x = Math.max(88, Math.min(855, hero.x)); hero.y = Math.max(65, Math.min(500, hero.y)); }
+    creeps.forEach(function (c) { if (c.hp <= 0) return; var dir = c.team === 'radiant' ? 1 : -1; var enemy = creeps.find(function (other) { return other.hp > 0 && other.team !== c.team && other.lane === c.lane && Math.abs(other.x - c.x) < 34; }); var tower = towers.find(function (entry) { return entry.alive && entry.team !== c.team && entry.lane === c.lane && Math.abs(entry.x - c.x) < 32; }); c.attackCd -= dt; if (enemy || tower) { if (c.attackCd <= 0) { c.attackCd = .9; if (enemy) enemy.hp -= c.damage; else damageTower(tower, c.damage); } } else { c.x += dir * c.speed * dt; } if (c.team === 'dire' && c.x < 90) radiantAncient.hp = Math.max(0, radiantAncient.hp - dt * 2); if (c.team === 'radiant' && c.x > 870) damageAncient(dt * 1.7); });
+    creeps = creeps.filter(function (c) { return c.hp > 0 && c.x > 45 && c.x < 915; });
+    shots.forEach(function (shot) { shot.x += shot.vx * dt; shot.y += shot.vy * dt; shot.life -= dt; if (shot.life <= 0) return; var target = nearestEnemy(shot.x, shot.y, 30, 'radiant'); if (target) { hitCreep(target, shot.damage); shot.life = 0; } else { var tower = towers.find(function (entry) { return entry.team === 'dire' && entry.alive && Math.hypot(entry.x - shot.x, entry.y - shot.y) < 24; }); if (tower) { damageTower(tower, shot.damage); shot.life = 0; } else if (Math.hypot(enemyAncient.x - shot.x, enemyAncient.y - shot.y) < 34) { damageAncient(shot.damage); shot.life = 0; } } }); shots = shots.filter(function (shot) { return shot.life > 0; }); effects.forEach(function (effect) { effect.t -= dt; }); effects = effects.filter(function (effect) { return effect.t > 0; }); }
+  function drawBar(x, y, width, ratio, color) { ctx.fillStyle = '#10161c'; ctx.fillRect(x - width / 2, y, width, 5); ctx.fillStyle = color; ctx.fillRect(x - width / 2, y, width * Math.max(0, Math.min(1, ratio)), 5); }
+  function draw() { ctx.clearRect(0, 0, W, H); var bg = ctx.createLinearGradient(0, 0, W, H); bg.addColorStop(0, '#223631'); bg.addColorStop(.5, '#182a2a'); bg.addColorStop(1, '#302b24'); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H); ctx.strokeStyle = '#5b6b58'; ctx.globalAlpha = .22; for (var y = 0; y < H; y += 34) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y + 16); ctx.stroke(); } ctx.globalAlpha = 1; lanes.forEach(function (lane) { ctx.fillStyle = '#202f2d'; ctx.fillRect(30, lane.y - 24, 900, 48); ctx.strokeStyle = '#78907b'; ctx.globalAlpha = .3; ctx.strokeRect(30, lane.y - 24, 900, 48); ctx.globalAlpha = 1; }); ctx.fillStyle = '#5f715e'; ctx.fillRect(450, 40, 60, 510); ctx.fillStyle = '#53715f'; ctx.fillRect(48, 230, 55, 100); ctx.fillStyle = '#774e4e'; ctx.fillRect(857, 230, 55, 100); towers.forEach(function (tower) { if (!tower.alive) { ctx.fillStyle = '#34413c'; ctx.fillRect(tower.x - 10, tower.y - 18, 20, 36); return; } ctx.fillStyle = tower.team === 'radiant' ? '#5bc29f' : '#d66f73'; ctx.beginPath(); ctx.arc(tower.x, tower.y, 15, 0, Math.PI * 2); ctx.fill(); drawBar(tower.x, tower.y - 24, 38, tower.hp / tower.maxHp, tower.team === 'radiant' ? '#72d5b0' : '#ee8585'); }); ctx.fillStyle = '#5ac9a1'; ctx.beginPath(); ctx.arc(radiantAncient.x, radiantAncient.y, 27, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#d86c73'; ctx.beginPath(); ctx.arc(enemyAncient.x, enemyAncient.y, 27, 0, Math.PI * 2); ctx.fill(); drawBar(enemyAncient.x, enemyAncient.y - 37, 58, enemyAncient.hp / enemyAncient.maxHp, '#ed8587'); if (titan.alive) { ctx.fillStyle = titanActive ? '#e0a45b' : '#7a7864'; ctx.beginPath(); ctx.arc(titan.x, titan.y, titan.r, 0, Math.PI * 2); ctx.fill(); drawBar(titan.x, titan.y - 38, 58, titan.hp / titan.maxHp, '#e0a45b'); ctx.fillStyle = '#e2c17b'; ctx.font = '10px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('GROVE TITAN', titan.x, titan.y - 48); } creeps.forEach(function (c) { if (c.hp <= 0) return; ctx.fillStyle = c.team === 'radiant' ? '#7dd5b4' : '#dc7a80'; ctx.beginPath(); ctx.arc(c.x, c.y, c.r, 0, Math.PI * 2); ctx.fill(); drawBar(c.x, c.y - 16, 24, c.hp / c.maxHp, '#e2c979'); }); shots.forEach(function (shot) { ctx.fillStyle = shot.color; ctx.shadowColor = shot.color; ctx.shadowBlur = 12; ctx.beginPath(); ctx.arc(shot.x, shot.y, shot.r, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0; }); effects.forEach(function (effect) { var ratio = effect.t / effect.max; ctx.globalAlpha = ratio; ctx.strokeStyle = effect.color; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(effect.x, effect.y, 20 + (1 - ratio) * 30, 0, Math.PI * 2); ctx.stroke(); ctx.globalAlpha = 1; }); ctx.fillStyle = '#e5c078'; ctx.shadowColor = '#d8ad63'; ctx.shadowBlur = 18; ctx.beginPath(); ctx.arc(hero.x, hero.y, hero.r, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0; ctx.strokeStyle = '#fff0b1'; ctx.stroke(); drawBar(hero.x, hero.y - 27, 42, hero.hp / hero.maxHp, '#ef858a'); ctx.fillStyle = '#f7e1a5'; ctx.font = '10px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('VESPER', hero.x, hero.y + 30); }
+  function frame(now) { var dt = Math.min(.05, (now - last) / 1000 || 0); last = now; update(dt); draw(); requestAnimationFrame(frame); }
+  canvas.addEventListener('pointermove', function (event) { var rect = canvas.getBoundingClientRect(); mouse.x = (event.clientX - rect.left) / rect.width * W; mouse.y = (event.clientY - rect.top) / rect.height * H; }); canvas.addEventListener('pointerdown', function (event) { if (event.button !== 0) return; var rect = canvas.getBoundingClientRect(); mouse.x = (event.clientX - rect.left) / rect.width * W; mouse.y = (event.clientY - rect.top) / rect.height * H; basicAttack(); });
+  window.addEventListener('keydown', function (event) { var key = event.key.toLowerCase(); if (['w','a','s','d','q','e','r','1','2','3'].indexOf(key) >= 0) event.preventDefault(); keys[key] = true; if (key === 'q' || key === 'w' || key === 'e' || key === 'r') cast(key); if (key === '1' || key === '2' || key === '3') { hero.lane = lanes[Number(key) - 1].id; hero.y = lanes[Number(key) - 1].y; saved.lane = hero.lane; save(); ui(); } }); window.addEventListener('keyup', function (event) { keys[event.key.toLowerCase()] = false; });
+  document.getElementById('start-button').onclick = start; document.getElementById('restart-button').onclick = start; document.getElementById('roshan-button').onclick = contestTitan; document.getElementById('help-button').onclick = function () { document.getElementById('modal-content').innerHTML = '<ul><li><b>Move:</b> WASD or arrow keys.</li><li><b>Attack:</b> click the arena to fire at the nearest enemy.</li><li><b>Cast:</b> press Q/W/E/R or click a spell card.</li><li><b>Farm:</b> last-hit bot creeps for gold and experience.</li><li><b>Push:</b> kill waves and towers before hitting the enemy Ancient.</li><li><b>Objective:</b> contest the Grove Titan for a team gold surge.</li></ul>'; document.getElementById('modal-backdrop').classList.remove('hidden'); }; function closeModal() { document.getElementById('modal-backdrop').classList.add('hidden'); } document.getElementById('modal-ok').onclick = closeModal; document.getElementById('modal-close').onclick = closeModal;
+  document.getElementById('reset-button').onclick = function () { localStorage.removeItem(KEY); saved = freshSave(); resetWorld(); ui(); log('Local progress reset.'); };
+  resetWorld(); ui(); requestAnimationFrame(function (now) { last = now; frame(now); });
+})();
+
