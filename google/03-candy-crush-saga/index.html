@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4c1d68">
+  <title>Candy Crush Saga · Sugar Harbor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-candy">🍬</span><div><small>CANDY CRUSH SAGA</small><strong>糖果港湾</strong></div></div>
+      <div class="header-actions"><button id="daily" class="daily-button" aria-label="领取每日奖励">🎁 <span>每日奖励</span></button><button id="settings" class="icon-button" aria-label="打开设置">⚙</button></div>
+    </header>
+    <section class="map-strip" aria-label="地图进度"><div class="map-title"><span class="eyebrow">SUGAR HARBOR</span><h1>彩虹海岸</h1></div><div class="map-route"><i class="map-dot done">✓</i><span></span><i class="map-dot current">63</i><span></span><i class="map-dot">64</i><span></span><i class="map-dot">65</i></div><div class="map-avatar">🍭</div></section>
+    <section class="level-head" aria-label="关卡信息"><div class="level-title"><span class="eyebrow">LEVEL <b id="level-number">63</b></span><h2>果冻海滩</h2><p>清除所有果冻和巧克力！</p></div><div class="score-card"><small>分数</small><strong id="score">0</strong><span id="stars">☆☆☆</span></div></section>
+    <section class="goal-row" aria-label="关卡目标"><div class="goal-card goal-jelly"><span class="goal-icon">💧</span><div><b id="goal-jelly">12</b><small>果冻</small></div></div><div class="goal-card goal-chocolate"><span class="goal-icon">🍫</span><div><b id="goal-chocolate">4</b><small>巧克力</small></div></div><div class="goal-card goal-blue"><span class="goal-icon candy-blue"></span><div><b id="goal-blue">10</b><small>蓝糖果</small></div></div><div class="moves-card"><small>剩余步数</small><strong id="moves">20</strong></div></section>
+    <section class="board-wrap" aria-label="三消棋盘"><div id="board" class="board" role="grid" aria-label="8乘8糖果棋盘"></div><div id="board-hint" class="board-hint">交换相邻糖果，连成三个或更多</div></section>
+    <section class="booster-bar" aria-label="助推器"><button class="booster" id="hammer"><span>🔨</span><b>棒棒糖锤</b><small>×<i id="hammer-count">2</i></small></button><button class="booster" id="fish"><span>🐟</span><b>果冻鱼</b><small>×<i id="fish-count">2</i></small></button><button class="booster" id="color-bomb"><span>🌈</span><b>彩色炸弹</b><small>×<i id="bomb-count">1</i></small></button></section>
+    <p class="tip">四连生成条纹糖果 · 五连生成彩色炸弹 · 组合特殊糖果获得更大爆破</p>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="modal" class="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button id="modal-close" class="modal-close" aria-label="关闭">×</button><div id="modal-icon" class="modal-icon">🍬</div><h2 id="modal-title"></h2><p id="modal-copy"></p><div id="modal-actions" class="modal-actions"></div></section></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
