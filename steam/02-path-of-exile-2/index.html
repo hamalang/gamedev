@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <title>Wraeclast: Ashen Reach</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#arena" aria-label="Wraeclast Ashen Reach home"><span class="brand-mark">✦</span><span><b>WRAECLAST</b><small>ASHEN REACH</small></span></a>
+      <div class="region-label"><span class="live-dot"></span> THE SUNDERED CAUSEWAY <span class="separator">/</span> ACT I</div>
+      <button class="icon-button" id="help-button" aria-label="Controls and help">?</button>
+    </header>
+
+    <section class="layout" id="arena">
+      <section class="play-column">
+        <div class="encounter-head">
+          <div><span class="eyebrow">CORRUPTION SPREADS</span><h1>THE ASHEN REACH</h1></div>
+          <div class="objective"><span class="objective-icon">◈</span><span><small id="quest-state">ROAD TO THE WARDEN</small><b id="quest-progress">Slay the corrupted · 0 / 8</b></span></div>
+        </div>
+        <div class="arena-wrap">
+          <canvas id="game" width="1024" height="620" aria-label="Top-down action role-playing game arena"></canvas>
+          <div class="arena-vignette" aria-hidden="true"></div>
+          <div class="boss-banner hidden" id="boss-banner"><span>✦</span><div><small>THE CORRUPTED WARDEN</small><div class="boss-health"><i id="boss-health-fill"></i></div></div><b id="boss-health-label">100%</b></div>
+          <div class="arena-hint" id="arena-hint">WASD move <span>·</span> Click attack <span>·</span> Space dodge</div>
+          <div class="arena-toast" id="arena-toast"></div>
+          <div class="start-overlay" id="start-overlay">
+            <div class="sigil">✦</div><p class="eyebrow">A DARKNESS AWAKENS</p><h2>Enter the Ashen Reach</h2>
+            <p>Build your skill. Read the enemy. Survive the corruption.</p><button class="primary-button" id="start-button">ENTER THE CAUSEWAY <span>→</span></button>
+          </div>
+        </div>
+        <div class="combat-footer">
+          <div class="vital-block health-block"><div class="vital-icon">♥</div><div class="vital-info"><div><b>LIFE</b><span id="life-label">100 / 100</span></div><div class="meter"><i id="life-fill"></i></div></div></div>
+          <div class="combat-center"><div class="xp-head"><span>EXPERIENCE</span><span id="xp-label">0 / 100</span></div><div class="meter xp-meter"><i id="xp-fill"></i></div></div>
+          <div class="vital-block mana-block"><div class="vital-icon">✧</div><div class="vital-info"><div><b>MANA</b><span id="mana-label">100 / 100</span></div><div class="meter"><i id="mana-fill"></i></div></div></div>
+        </div>
+      </section>
+
+      <aside class="build-panel">
+        <section class="character-card">
+          <div class="character-emblem">☼</div><div class="character-copy"><span class="eyebrow">WANDERER</span><h2>Wayfarer <small id="level-label">LEVEL 1</small></h2><p id="character-subtitle">Adept of the Ember Path</p></div><button id="reset-button" class="reset-button" title="Start a new character" aria-label="Reset character">↺</button>
+        </section>
+        <section class="panel-section skills-section">
+          <div class="section-title"><div><span class="eyebrow">ACTIVE SKILLS</span><h3>Skill Gems</h3></div><span class="gem-count">3 GEMS</span></div>
+          <div id="skill-list" class="skill-list"></div>
+          <p class="section-note">Choose a gem, then click in the arena to cast.</p>
+        </section>
+        <section class="panel-section support-section">
+          <div class="section-title"><div><span class="eyebrow">GEM LINK</span><h3>Support Gem</h3></div><span class="link-glyph">⛓</span></div>
+          <div id="support-list" class="support-list"></div>
+        </section>
+        <section class="panel-section passive-section">
+          <div class="section-title"><div><span class="eyebrow">CHARACTER TREE</span><h3>Passive Path</h3></div><span class="points-badge" id="passive-points">0 POINTS</span></div>
+          <div class="passive-row" id="passive-row"></div>
+          <p class="section-note" id="passive-note">Gain a point each time you level up.</p>
+        </section>
+        <section class="panel-section gear-section">
+          <div class="section-title"><div><span class="eyebrow">RECENT FIND</span><h3>Equipment</h3></div><span class="rarity-label" id="gear-rarity">COMMON</span></div>
+          <div class="gear-card"><span class="gear-icon" id="gear-icon">⚔</span><div><b id="gear-name">Wayfarer's Staff</b><small id="gear-stats">+0% spell damage · starter</small></div></div>
+          <div class="drop-message" id="drop-message">Slay foes to find equipment</div>
+        </section>
+        <section class="log-section"><div class="section-title"><div><span class="eyebrow">FIELD NOTES</span><h3>Chronicle</h3></div></div><ol id="combat-log" class="combat-log"></ol></section>
+        <footer class="panel-foot"><span>ASHEN REACH</span><span id="save-state">LOCAL CHARACTER</span></footer>
+      </aside>
+    </section>
+  </main>
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <section class="modal"><button class="modal-x" id="modal-close" aria-label="Close">×</button><span class="eyebrow">FIELD GUIDE</span><h2 id="modal-title">Survive the Reach</h2><div id="modal-content"></div><button class="primary-button" id="modal-ok">UNDERSTOOD</button></section>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
