@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#273f42">
+  <title>Kingshot · Ashenvale</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23273f42'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-size='25' font-family='serif' fill='%23e8c982'%3E%E2%99%9C%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="crest">♜<span>✦</span></div>
+      <div class="brand"><p>THE GOVERNOR'S CHRONICLE</p><h1>Ashenvale <small>HALL <b id="day-number">01</b></small></h1></div>
+      <button class="profile" id="profile" aria-label="Governor profile">G</button>
+    </header>
+
+    <section class="resource-ribbon" aria-label="Town resources">
+      <div class="resource"><span class="res-icon food">◆</span><b id="food">420</b><small>Rations</small></div>
+      <div class="resource"><span class="res-icon wood">▰</span><b id="wood">310</b><small>Timber</small></div>
+      <div class="resource"><span class="res-icon stone">⬟</span><b id="stone">170</b><small>Stone</small></div>
+      <div class="resource"><span class="res-icon coin">✦</span><b id="coins">80</b><small>Crowns</small></div>
+      <button class="pop-chip" id="people-button"><span>♟</span><b><i id="population">16</i>/20</b><small>People</small></button>
+    </section>
+
+    <section class="screen town-screen" id="town-screen">
+      <div class="town-hero">
+        <div class="weather"><span>☀</span> CLEAR SKIES <i>·</i> 18°C</div>
+        <div class="landscape" aria-label="Illustrated medieval town">
+          <div class="sun-disc"></div><div class="mountains"></div><div class="far-hill"></div><div class="near-hill"></div>
+          <div class="river"></div>
+          <div class="town-hall"><div class="hall-roof"></div><div class="hall-tower left"></div><div class="hall-tower right"></div><div class="hall-body"><span>✦</span></div></div>
+          <div class="cottage cottage-one"><i></i></div><div class="cottage cottage-two"><i></i></div>
+          <div class="watchtower"><i></i></div><div class="pines"><i></i><i></i><i></i></div>
+          <div class="scene-caption"><span>✦</span><div><b>THE LAST BASTION</b><small>Rebuild a home for the survivors</small></div><span class="weather-tag">HALL 01</span></div>
+        </div>
+      </div>
+
+      <div class="quest-card">
+        <div class="quest-emblem">⚒</div><div class="quest-copy"><small>GOVERNOR'S TASK</small><b id="quest-title">Gather supplies for the town hall</b><span id="quest-progress">Upgrade the town hall to begin rebuilding.</span></div>
+        <button class="quest-action" id="claim-cache">Collect<br><b>+ supplies</b></button>
+      </div>
+
+      <section class="section-block">
+        <div class="section-heading"><div><p>YOUR PEOPLE</p><h2>Everyone has a part</h2></div><button class="text-button" id="health-button">Health report <span>›</span></button></div>
+        <div class="vitals-card">
+          <div class="vital-line"><span class="vital-icon heart">♥</span><div class="vital-main"><b>Health</b><small><i id="health-label">Strong</i> · Clinic capacity <em id="clinic-capacity">4</em></small></div><div class="meter"><i id="health-meter"></i></div><strong id="health-value">91%</strong></div>
+          <div class="vital-line"><span class="vital-icon smile">☺</span><div class="vital-main"><b>Morale</b><small><i id="morale-label">Hopeful</i> · Plenty to do</small></div><div class="meter morale-meter"><i id="morale-meter"></i></div><strong id="morale-value">82%</strong></div>
+          <div class="people-summary"><span><b id="assigned-count">10</b> assigned</span><span><b id="idle-count">6</b> looking for work</span><span class="sick-status" id="sick-status">✚ 1 recovering</span></div>
+        </div>
+        <div class="roles-grid">
+          <article class="role-card"><span class="role-art worker-art">⚒</span><div><b>Town workers</b><small>Timber & repairs</small></div><div class="role-stepper"><button data-role="workers" data-delta="-1" aria-label="Remove worker">−</button><b id="workers-count">4</b><button data-role="workers" data-delta="1" aria-label="Add worker">+</button></div></article>
+          <article class="role-card"><span class="role-art hunter-art">➶</span><div><b>Hunters</b><small>Food from the forest</small></div><div class="role-stepper"><button data-role="hunters" data-delta="-1" aria-label="Remove hunter">−</button><b id="hunters-count">4</b><button data-role="hunters" data-delta="1" aria-label="Add hunter">+</button></div></article>
+          <article class="role-card"><span class="role-art cook-art">♨</span><div><b>Chefs</b><small>Meals & morale</small></div><div class="role-stepper"><button data-role="chefs" data-delta="-1" aria-label="Remove chef">−</button><b id="chefs-count">2</b><button data-role="chefs" data-delta="1" aria-label="Add chef">+</button></div></article>
+          <article class="role-card"><span class="role-art medic-art">✚</span><div><b>Care team</b><small>Tend to the sick</small></div><div class="role-stepper"><button data-role="medics" data-delta="-1" aria-label="Remove medic">−</button><b id="medics-count">0</b><button data-role="medics" data-delta="1" aria-label="Add medic">+</button></div></article>
+        </div>
+      </section>
+
+      <section class="section-block buildings-block">
+        <div class="section-heading"><div><p>SETTLEMENT</p><h2>Build your defenses</h2></div><span class="tiny-count">4 BUILDINGS</span></div>
+        <div class="building-card hall-card"><div class="building-illustration hall-illustration">♜<i></i></div><div class="building-info"><small>COMMAND</small><b>Town Hall <span>Lv. <i id="hall-level">1</i></span></b><p>Coordinates the growing settlement.</p><div class="build-progress"><span id="hall-progress">Ready to improve</span><div class="progress-track"><i id="hall-progress-bar"></i></div></div></div><button class="upgrade-button" id="upgrade-hall"><span>↑</span><b>Improve</b><small id="upgrade-cost">90 wood · 45 stone</small></button></div>
+        <div class="mini-buildings">
+          <article><span class="mini-structure lumber">▥</span><div><b>Lumber camp</b><small>Timber <i>+8 / min</i></small></div><button class="collect-button" data-collect="wood">Collect</button></article>
+          <article><span class="mini-structure lodge">⌂</span><div><b>Hunter's lodge</b><small>Rations <i>+6 / min</i></small></div><button class="collect-button" data-collect="food">Collect</button></article>
+          <article><span class="mini-structure clinic">✚</span><div><b>Field clinic</b><small>Care <i>+1 health</i></small></div><button class="collect-button" data-collect="health">Tend</button></article>
+        </div>
+      </section>
+
+      <section class="section-block law-block">
+        <div class="section-heading"><div><p>GOVERNANCE</p><h2>A law for the realm</h2></div><button class="text-button" id="laws-info">View all <span>›</span></button></div>
+        <div class="law-card"><div class="law-seal">§</div><div><small>CURRENT DECREE</small><b id="law-name">Law of Plenty</b><p id="law-description">Hunters gather extra rations for the town.</p></div><button class="change-law" id="change-law">Change</button></div>
+      </section>
+      <div class="bottom-space"></div>
+    </section>
+
+    <section class="screen hero-screen" id="hero-screen" hidden>
+      <div class="page-title"><p>YOUR COMPANIONS</p><h2>Assemble your heroes</h2><span>Choose a small squad to protect Ashenvale.</span></div>
+      <div class="hero-power"><span>⚔</span><div><small>SQUAD POWER</small><b id="power-value">120</b></div><button id="train-troops">Train guards <small>40 rations</small></button></div>
+      <div class="hero-roster" id="hero-roster"></div>
+      <div class="recruit-card"><div class="recruit-seal">♜</div><div><b>Welcome a new hero</b><small>Every new companion lends their strength.</small></div><button id="recruit-hero">Recruit <small>35 crowns</small></button></div>
+      <div class="formation-note"><b>Formation tip</b><p>Heroes bring different talents to a squad. A balanced team helps settlers feel protected and ready for the road.</p></div>
+      <div class="bottom-space"></div>
+    </section>
+
+    <section class="screen frontier-screen" id="frontier-screen" hidden>
+      <div class="page-title"><p>BEYOND THE PALISADE</p><h2>The frontier awaits</h2><span>Gather from the wilds and keep watch for danger.</span></div>
+      <div class="frontier-map"><div class="map-ridge ridge-one"></div><div class="map-ridge ridge-two"></div><div class="map-river"></div><span class="map-compass">N<br>✦</span><div class="map-label label-home"><span>♜</span><b>Ashenvale</b><small>Your settlement</small></div><div class="map-label label-forest"><span>♣</span><b>Whisperwood</b><small>Food & timber</small></div><div class="map-label label-ruins"><span>▧</span><b>Old Watch</b><small>Threat spotted</small></div><div class="map-route"></div></div>
+      <div class="expedition-card"><div class="expedition-head"><span class="exp-icon">➶</span><div><small>GATHERING PARTY</small><b id="expedition-title">Whisperwood provisions</b></div><span class="exp-timer" id="expedition-timer">READY</span></div><p id="expedition-copy">Send a small team to bring back food and timber for the settlement.</p><div class="exp-stats"><span>⚔ <b id="exp-force">120</b> squad power</span><span>⌛ 10 sec</span></div><button class="frontier-button" id="send-expedition">Send expedition <span>➜</span></button></div>
+      <div class="threat-card"><div class="threat-icon">⚑</div><div><small>SCOUT REPORT</small><b>Movement near Old Watch</b><p>An unfamiliar band has been seen near the ruined tower.</p></div><span class="threat-tag">WATCH</span><button id="defend-town">Prepare the watch <span>➜</span></button></div>
+      <div class="alliance-card"><span>✦</span><div><small>ALLIANCE BOARD</small><b>Neighbors stand together</b><p>Allies can share supplies, coordinate defense and pursue common goals.</p></div><button id="alliance-button">Open board</button></div>
+      <div class="bottom-space"></div>
+    </section>
+
+    <nav class="bottom-nav" aria-label="Town navigation">
+      <button class="nav-tab active" data-view="town-screen"><span>⌂</span><small>Settlement</small></button>
+      <button class="nav-tab" data-view="hero-screen"><span>♙</span><small>Heroes</small></button>
+      <button class="nav-tab" data-view="frontier-screen"><span>⚑</span><small>Frontier</small></button>
+    </nav>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-shade" id="modal-shade" hidden><section class="dialog" role="dialog" aria-modal="true"><button class="dialog-close" id="dialog-close" aria-label="Close">×</button><div id="dialog-content"></div></section></div>
+  <script src="game.js"></script>
+</body>
+</html>

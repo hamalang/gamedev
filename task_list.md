@@ -31,7 +31,7 @@ Each task folder contains the matching store evidence and research profile. Task
 | iOS | 4 | Roblox | ios/04-roblox | completed — batch 4 reviewed |
 | iOS | 5 | Candy Crush Saga | ios/05-candy-crush-saga | completed — batch 5 reviewed |
 | iOS | 6 | Royal Kingdom | ios/06-royal-kingdom | completed — batch 6 reviewed |
-| iOS | 7 | Kingshot | ios/07-kingshot | in progress — batch 7 |
+| iOS | 7 | Kingshot | ios/07-kingshot | completed — batch 7 awaiting review |
 | iOS | 8 | Whiteout Survival | ios/08-whiteout-survival | queued |
 | iOS | 9 | Pokémon TCG Pocket | ios/09-pokemon-tcg-pocket | queued |
 | iOS | 10 | Last Z: Survival Shooter | ios/10-last-z-survival-shooter | queued |
