@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17221f">
+  <title>Last Z · Dead End Sweep</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317221f'/%3E%3Cpath d='M8 7h8v5h-4v3h4v5h-8v-5h4v-3H8zm10 0h7v5h-3v8h-5v-8h-3V7z' fill='%23d5a35d'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-lockup"><div class="brand-mark">LZ</div><div><p class="eyebrow">SHELTER 04 · DAY 12</p><h1>LAST <span>Z</span></h1></div></div>
+      <div class="signal"><i></i> LOCAL DRILL</div>
+    </header>
+
+    <section class="resource-strip" aria-label="Shelter supplies">
+      <div><span class="resource-icon rations">◆</span><small>RATIONS</small><b id="rations">42</b></div>
+      <div><span class="resource-icon scrap">▰</span><small>SCRAP</small><b id="scrap">68</b></div>
+      <div><span class="resource-icon parts">⬢</span><small>PARTS</small><b id="parts">24</b></div>
+      <div><span class="resource-icon intel">✦</span><small>INTEL</small><b id="intel">5</b></div>
+      <button class="supply-button" id="collect-supplies" aria-label="Collect shelter supplies">＋</button>
+    </section>
+
+    <nav class="tabs" aria-label="Shelter navigation">
+      <button class="tab active" data-tab="run-panel"><span>⌖</span> SORTIE</button>
+      <button class="tab" data-tab="base-panel"><span>⌂</span> SHELTER</button>
+      <button class="tab" data-tab="heroes-panel"><span>♙</span> SQUAD</button>
+      <button class="tab" data-tab="alliance-panel"><span>✣</span> ALLIANCE</button>
+    </nav>
+
+    <section class="view active" id="run-panel">
+      <div class="mission-head">
+        <div><p class="eyebrow">SCAVENGE RUN · ROUTE 03</p><h2>Dead End Sweep</h2><p id="run-caption">Clear the block, collect supplies, and reach extraction.</p></div>
+        <div class="run-badge"><b id="run-number">01</b><small>RUN</small></div>
+      </div>
+
+      <section class="field-card" aria-label="Survivor shooter encounter">
+        <div class="field-topline"><span><i class="live-dot"></i><b id="run-state">READY</b></span><span id="zone-label">OLD MARKET · WEST BLOCK</span><span class="wave-label">WAVE <b id="wave-number">1</b></span></div>
+        <div class="arena-wrap" id="arena-wrap">
+          <canvas id="arena" aria-label="Tap an infected to aim and fire. Use the directional pad to move."></canvas>
+          <div class="arena-callout" id="arena-callout"><span class="callout-icon">⚠</span><b>INFECTED SIGNAL</b><small>Tap DEPLOY to enter the block</small></div>
+          <div class="arena-hud"><span>♥ <b id="health-value">100</b></span><span>✚ <b id="ammo-value">12</b> / 48</span><span>☠ <b id="kill-value">0</b> / 8</span></div>
+          <div class="zone-tag" id="zone-tag">EXTRACTION: EAST GATE</div>
+        </div>
+        <div class="combat-toolbar">
+          <div class="dpad" aria-label="Movement controls">
+            <button data-move="up" aria-label="Move up">▲</button>
+            <div><button data-move="left" aria-label="Move left">◀</button><button data-move="down" aria-label="Move down">▼</button><button data-move="right" aria-label="Move right">▶</button></div>
+          </div>
+          <div class="action-controls"><button class="ability-button" id="ability-button"><span>⚡</span><small id="ability-name">PULSE</small></button><button class="fire-button" id="fire-button"><span>✹</span><b>FIRE</b></button></div>
+        </div>
+        <div class="field-footer"><span>WASD / ARROWS MOVE</span><span>TAP TARGET · FIRE</span><span>SPACE SHOOTS · E PULSE</span></div>
+      </section>
+
+      <div class="run-actions"><button class="deploy-button" id="deploy-button"><span>▶</span><b>DEPLOY TO THE BLOCK</b><small>LOCAL SURVIVOR DRILL</small></button><button class="extract-button" id="extract-button" hidden>EXTRACT &amp; CLAIM</button></div>
+      <div class="run-stats"><span>SELECTED SURVIVOR <b id="selected-hero-name">MARA · SCOUT</b></span><span>BEST RUN <b id="best-run">0 INFECTED</b></span></div>
+      <div class="notice" id="run-notice" role="status" aria-live="polite">Your shelter crew is ready. Select a survivor or deploy.</div>
+    </section>
+
+    <section class="view" id="base-panel" hidden>
+      <div class="page-heading"><div><p class="eyebrow">YOUR SAFE GROUND</p><h2>Northline Shelter</h2><p>Keep the lights on. Give survivors a reason to stay.</p></div><div class="level-chip">SHELTER <b id="shelter-level">2</b></div></div>
+      <div class="shelter-scene"><div class="scene-sky"><span class="moon">◒</span><i class="cloud cloud-a"></i><i class="cloud cloud-b"></i></div><div class="fence"></div><div class="scene-building main-bunker"><span>⌂</span><b>NORTHLINE</b></div><div class="scene-building watch-post"><span>⌖</span><b>WATCH</b></div><div class="scene-building greenhouse"><span>♧</span><b>GROW</b></div><div class="scene-embers">✦　·　✦</div><span class="scene-caption">NORTHLINE · SAFE FOR TONIGHT</span></div>
+      <div class="section-title"><div><p class="eyebrow">SHELTER WORK</p><h3>Build the next foothold</h3></div><button class="small-action" id="daily-claim">CLAIM CACHE</button></div>
+      <div class="build-card"><div class="build-icon armory">⚒</div><div class="build-copy"><b>Field Armory</b><small>Improve weapons before the next sweep</small><div class="build-meter"><i id="armory-meter"></i></div><small id="armory-level-copy">LEVEL 1 · 0 / 3 UPGRADES</small></div><button class="upgrade-button" id="armory-upgrade">UPGRADE<br><small>24 scrap</small></button></div>
+      <div class="build-card"><div class="build-icon fence-icon">▤</div><div class="build-copy"><b>Perimeter Fence</b><small>Extra cover for the crew</small><div class="build-meter"><i id="fence-meter"></i></div><small id="fence-level-copy">LEVEL 1 · 0 / 3 UPGRADES</small></div><button class="upgrade-button" id="fence-upgrade">UPGRADE<br><small>18 parts</small></button></div>
+      <div class="section-title"><div><p class="eyebrow">CREW CARE</p><h3>Keep the team ready</h3></div><span class="crew-count">4 SURVIVORS</span></div>
+      <div class="crew-card"><div class="crew-avatars"><i>M</i><i>J</i><i>T</i><i>R</i></div><div><b>Morale <span id="morale-value">78%</span></b><small>Shared meals keep the shelter moving.</small></div><button id="share-meal">SHARE MEAL<br><small>8 rations</small></button></div>
+      <div class="notice" id="base-notice" role="status" aria-live="polite">Shelter upgrades are local demo rules. Protect your crew and save for the armory.</div>
+    </section>
+
+    <section class="view" id="heroes-panel" hidden>
+      <div class="page-heading"><div><p class="eyebrow">FIELD TEAM · 3 AVAILABLE</p><h2>Choose your survivor</h2><p>Each carries one useful skill into the next run.</p></div><div class="level-chip">CREW <b>04</b></div></div>
+      <div class="hero-list" id="hero-list"></div>
+      <div class="selected-hero-card"><p class="eyebrow">ACTIVE SURVIVOR</p><div class="selected-hero-row"><div class="large-portrait" id="active-portrait">M</div><div><h3 id="active-hero-name">Mara Vale</h3><p id="active-hero-detail">Scout · Pulse dash</p><span id="active-hero-bio">Quick on her feet, steady under pressure.</span></div></div><button id="train-hero" class="train-button">TRAIN SURVIVOR <span>12 parts</span></button></div>
+      <div class="notice" id="hero-notice" role="status" aria-live="polite">Select a survivor to change your field ability.</div>
+    </section>
+
+    <section class="view" id="alliance-panel" hidden>
+      <div class="page-heading"><div><p class="eyebrow">LOCAL CO-OP SIMULATION</p><h2>Northline Pact</h2><p>Small favors keep the whole shelter alive.</p></div><div class="alliance-emblem">✣</div></div>
+      <div class="alliance-banner"><div><small>WEEKLY SHELTER GOAL</small><b>Secure the supply road</b><p>Run supplies help the pact prepare for another night.</p></div><div class="goal-ring"><b id="pact-progress">2</b><small>/ 8</small></div></div>
+      <div class="pact-members"><div class="section-title"><div><p class="eyebrow">YOUR CREW</p><h3>Pact members</h3></div><span>4 ONLINE</span></div><div class="member-row"><i class="member-avatar self">M</i><span><b>You · Mara Vale</b><small>Northline Shelter</small></span><strong>1,240 <small>POWER</small></strong></div><div class="member-row"><i class="member-avatar">J</i><span><b>Juno Pike</b><small>Scavenger · ready</small></span><strong>980 <small>POWER</small></strong></div><div class="member-row"><i class="member-avatar">T</i><span><b>Tari Okafor</b><small>Medic · on watch</small></span><strong>860 <small>POWER</small></strong></div><div class="member-row"><i class="member-avatar">R</i><span><b>Rowan Beck</b><small>Builder · gathering</small></span><strong>790 <small>POWER</small></strong></div></div>
+      <div class="pact-actions"><button id="send-aid">SEND SHELTER AID <small>Cost 5 scrap · +1 pact</small></button><button id="request-aid">REQUEST AID <small>Simulated · +6 rations</small></button></div>
+      <div class="notice" id="alliance-notice" role="status" aria-live="polite">Members and pact rewards are simulated here. No online connection is used.</div>
+    </section>
+
+    <footer class="app-footer"><span>LAST Z · FIELD NOTES</span><span>INDEPENDENT LOCAL PROTOTYPE</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="game.js"></script>
+</body>
+</html>
