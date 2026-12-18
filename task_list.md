@@ -2,6 +2,7 @@
 
 Source snapshot: 2026-12-18. One task per platform is developed in each batch; the batch pauses for user review before the next batch.
 Each task folder contains the matching store evidence and research profile. Tasks are ordered by the captured platform rank.
+Current batch: 7 complete — awaiting user review.
 
 | Platform | Rank | Game | Task directory | Status |
 |---|---:|---|---|---|
