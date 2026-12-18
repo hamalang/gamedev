@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131a17">
+  <title>PUBG: BATTLEGROUNDS — Last Drop</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23131a17'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='19' font-family='Arial' font-weight='900' fill='%23f4b23c'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Last Drop home"><span class="brand-mark">P</span><span><b>BATTLEGROUNDS</b><small>LAST DROP · SOLO DRILL</small></span></a>
+      <div class="server-status"><i></i><span>LOCAL PRACTICE</span><b>•</b><span>ERANGEL FIELD</span></div>
+      <div class="top-stats"><span>BEST PLACE <b id="best-place">—</b></span><span>CAREER ELIMS <b id="career-kills">0</b></span></div>
+    </header>
+    <section class="briefing" aria-label="Match briefing">
+      <div><p class="eyebrow">SOLO · BATTLE ROYALE</p><h1 id="match-title">Every drop writes a new story.</h1><p id="match-subtitle">Land, loot, and outlast the field. The safe zone will keep moving.</p></div>
+      <div class="brief-meta"><span>MAP <b>ERANGEL FIELD</b></span><span>PLAYERS <b id="players-left">100</b></span><span>STATUS <b id="match-status">WAITING TO DEPLOY</b></span></div>
+    </section>
+    <section class="battle-layout">
+      <div class="play-column">
+        <div class="arena-frame">
+          <canvas id="arena" width="960" height="600" aria-label="Top-down local survival match arena"></canvas>
+          <div class="canvas-topline"><span><i class="live-dot"></i> <b id="phase-label">DROP PHASE</b></span><span id="zone-clock">SAFE ZONE · 02:40</span></div>
+          <div class="drop-panel" id="drop-panel">
+            <div class="drop-head"><span class="eyebrow">CHOOSE YOUR DROP</span><span class="drop-number">01 / 01</span></div>
+            <h2>Where will you land?</h2><p>Rich loot draws attention. A quiet start leaves more room to gear up.</p>
+            <div class="drop-options">
+              <button class="drop-option selected" data-drop="outskirts"><span class="drop-symbol">⌂</span><span><b>Outskirts</b><small>QUIETER · LIGHT LOOT</small></span><i>✓</i></button>
+              <button class="drop-option" data-drop="harbor"><span class="drop-symbol harbor-symbol">▥</span><span><b>Harbor Yard</b><small>HOT DROP · RICH LOOT</small></span><i>✓</i></button>
+            </div>
+            <button class="deploy-button" id="deploy-button"><span>DEPLOY SOLO</span><b>↗</b></button>
+            <small class="local-note">LOCAL BOTS · ORIGINAL MAP · DEMO RULES</small>
+          </div>
+          <div class="end-panel" id="end-panel" hidden><span class="eyebrow" id="end-kicker">MATCH COMPLETE</span><h2 id="end-title">Field cleared</h2><p id="end-copy">Your run is over.</p><div class="end-stats"><span>PLACEMENT <b id="end-place">#1</b></span><span>ELIMINATIONS <b id="end-kills">0</b></span></div><button id="again-button" class="deploy-button"><span>DROP AGAIN</span><b>↻</b></button></div>
+          <div class="damage-flash" id="damage-flash"></div>
+        </div>
+        <div class="play-footer"><span><i class="legend-player"></i> YOU</span><span><i class="legend-bot"></i> SURVIVORS</span><span><i class="legend-loot"></i> SUPPLIES</span><span><i class="legend-zone"></i> SAFE ZONE</span><span class="controls-hint">WASD MOVE <b>·</b> E LOOT <b>·</b> R RELOAD</span></div>
+      </div>
+      <aside class="hud-column">
+        <section class="hud-card survival-card"><div class="hud-card-heading"><span class="eyebrow">SURVIVAL</span><span class="card-mark">◈</span></div><div class="alive-count"><b id="alive-count">100</b><span>ALIVE</span><i>LAST ONE STANDING</i></div><div class="zone-progress"><div><span>SAFE ZONE</span><b id="zone-name">PHASE 1 · 100%</b></div><div class="zone-track"><i id="zone-bar"></i></div></div><div class="hud-row"><span>ELIMINATIONS</span><b id="kill-count">0</b></div><div class="hud-row"><span>TIME ALIVE</span><b id="time-alive">00:00</b></div></section>
+        <section class="hud-card loadout-card"><div class="hud-card-heading"><span class="eyebrow">FIELD LOADOUT</span><button id="loot-button" class="mini-button" disabled>LOOT <kbd>E</kbd></button></div><div class="weapon-current"><span class="weapon-art">⌁</span><div><small>PRIMARY WEAPON</small><b id="weapon-name">P1911 SIDEARM</b></div><span class="weapon-slot">01</span></div><div class="ammo-row"><span>MAGAZINE</span><b><i id="ammo-mag">12</i><small> / </small><em id="ammo-reserve">36</em></b></div><div class="ammo-track"><i id="ammo-bar"></i></div><button id="reload-button" class="reload-button">RELOAD <kbd>R</kbd></button><div class="weapon-slots"><button class="slot active" data-slot="0"><small>1</small><b id="slot-one">P1911</b></button><button class="slot" data-slot="1"><small>2</small><b id="slot-two">— EMPTY —</b></button><button class="slot" data-slot="2"><small>3</small><b id="slot-three">— EMPTY —</b></button></div></section>
+        <section class="hud-card vitals-card"><div class="hud-card-heading"><span class="eyebrow">CONDITION</span><span class="vitals-readout"><b id="health-readout">100</b> HP</span></div><div class="vital-line health-line"><span>HEALTH</span><div><i id="health-bar"></i></div></div><div class="vital-line armor-line"><span>ARMOR</span><div><i id="armor-bar"></i></div><b id="armor-readout">0</b></div><div class="supply-row"><button class="supply-chip" id="use-medkit"><span>✚</span><b id="medkit-count">0</b><small>MED KIT</small><kbd>Q</kbd></button><button class="supply-chip" id="ammo-supply"><span>▤</span><b id="ammo-supply-count">0</b><small>AMMO BOX</small></button></div></section>
+        <section class="field-note"><span>FIELD NOTE</span><p id="field-note">Stay inside the bright circle. The blue zone hurts more as the phase advances.</p></section>
+      </aside>
+    </section>
+    <section class="touch-controls" aria-label="Touch controls"><div class="d-pad"><button data-move="up" aria-label="Move up">▲</button><div><button data-move="left" aria-label="Move left">◀</button><button data-move="down" aria-label="Move down">▼</button><button data-move="right" aria-label="Move right">▶</button></div></div><button id="touch-fire" class="touch-fire">FIRE</button><button id="touch-loot" class="touch-action">LOOT</button></section>
+    <footer class="disclosure"><span class="disclosure-mark">i</span><p>Independent browser prototype. Map, loot, bot behavior, weapon tuning, safe-zone timing, and rewards are local demo choices—not PUBG data. No online matchmaking, accounts, official artwork, purchases, or live game services.</p><span>LOCAL SESSION <b>01</b></span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

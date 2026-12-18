@@ -2,7 +2,7 @@
 
 Source snapshot: 2026-12-18. One task per platform is developed in each batch; the batch pauses for user review before the next batch.
 Each task folder contains the matching store evidence and research profile. Tasks are ordered by the captured platform rank.
-Current batch: 8 in progress.
+Current batch: 8 complete — awaiting user review.
 
 | Platform | Rank | Game | Task directory | Status |
 |---|---:|---|---|---|
@@ -13,7 +13,7 @@ Current batch: 8 in progress.
 | Steam | 5 | Bongo Cat | steam/05-bongo-cat | completed — batch 5 reviewed |
 | Steam | 6 | Deadlock | steam/06-deadlock | completed — batch 6 reviewed |
 | Steam | 7 | Team Fortress 2 | steam/07-team-fortress-2 | completed — batch 7 reviewed |
-| Steam | 8 | PUBG: BATTLEGROUNDS | steam/08-pubg-battlegrounds | in progress — batch 8 |
+| Steam | 8 | PUBG: BATTLEGROUNDS | steam/08-pubg-battlegrounds | completed — batch 8 awaiting review |
 | Steam | 9 | Rust | steam/09-rust | queued |
 | Steam | 10 | AION 2 | steam/10-aion-2 | queued |
 | Steam | 11 | Tom Clancy's Rainbow Six Siege | steam/11-tom-clancy-s-rainbow-six-siege | queued |
@@ -33,7 +33,7 @@ Current batch: 8 in progress.
 | iOS | 5 | Candy Crush Saga | ios/05-candy-crush-saga | completed — batch 5 reviewed |
 | iOS | 6 | Royal Kingdom | ios/06-royal-kingdom | completed — batch 6 reviewed |
 | iOS | 7 | Kingshot | ios/07-kingshot | completed — batch 7 reviewed |
-| iOS | 8 | Whiteout Survival | ios/08-whiteout-survival | in progress — batch 8 |
+| iOS | 8 | Whiteout Survival | ios/08-whiteout-survival | completed — batch 8 awaiting review |
 | iOS | 9 | Pokémon TCG Pocket | ios/09-pokemon-tcg-pocket | queued |
 | iOS | 10 | Last Z: Survival Shooter | ios/10-last-z-survival-shooter | queued |
 | iOS | 11 | Total Battle: War Strategy | ios/11-total-battle-war-strategy | queued |
@@ -53,7 +53,7 @@ Current batch: 8 in progress.
 | Google Play | 5 | Royal Match | google/05-royal-match | completed — batch 5 reviewed |
 | Google Play | 6 | Township | google/06-township | completed — batch 6 reviewed |
 | Google Play | 7 | Coin Master | google/07-coin-master | completed — batch 7 reviewed |
-| Google Play | 8 | Royal Kingdom | google/08-royal-kingdom | in progress — batch 8 |
+| Google Play | 8 | Royal Kingdom | google/08-royal-kingdom | completed — batch 8 awaiting review |
 | Google Play | 9 | Kingshot | google/09-kingshot | queued |
 | Google Play | 10 | Evony: The King's Return | google/10-evony-the-king-s-return | queued |
 | Google Play | 11 | Whiteout Survival | google/11-whiteout-survival | queued |
