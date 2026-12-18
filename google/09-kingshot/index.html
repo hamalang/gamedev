@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#222b2d">
+  <title>Kingshot · Ashfall County</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23222b2d'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='24' fill='%23efc875'%3E%E2%99%9C%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="topbar">
+    <div class="crest">♜<span>✦</span></div>
+    <div class="brand"><p>THE GOVERNOR'S CHRONICLE</p><h1>Ashfall <small>COUNTY <b id="day">01</b></small></h1></div>
+    <button id="profile" class="profile" aria-label="Governor profile">G</button>
+  </header>
+  <section class="resources" aria-label="County resources">
+    <div class="resource"><b id="food">420</b><small>Rations</small><span>◆</span></div>
+    <div class="resource"><b id="wood">310</b><small>Timber</small><span>▰</span></div>
+    <div class="resource"><b id="stone">170</b><small>Stone</small><span>⬟</span></div>
+    <div class="resource"><b id="coins">80</b><small>Crowns</small><span>✦</span></div>
+    <div class="population"><span>♟</span><b><i id="population">16</i>/<i id="capacity">20</i></b><small>People</small></div>
+  </section>
+  <section class="hero-banner">
+    <div><p class="eyebrow">THE LAST BASTION</p><h2 id="banner-title">Rebuild a home for the survivors</h2><p id="banner-copy">Gather supplies and keep the town ready for the next rebel patrol.</p></div>
+    <div class="banner-sigil">♜<span>✦</span></div>
+  </section>
+  <div class="status-row"><span class="status-dot"></span><b id="status">CLEAR SKIES</b><span>·</span><span id="clock">DAYLIGHT</span><span class="status-spacer"></span><button id="help" class="link-button">HOW TO PLAY</button></div>
+  <section id="settlement-view" class="view">
+    <div class="quest card"><div class="quest-icon">⚒</div><div><p class="eyebrow">GOVERNOR'S TASK</p><h3 id="quest-title">Secure the first supplies</h3><p id="quest-copy">Collect timber and rations for the town hall.</p></div><button id="collect" class="primary">Collect<br><small>+ supplies</small></button></div>
+    <div class="section-head"><div><p class="eyebrow">YOUR PEOPLE</p><h2>Everyone has a part</h2></div><button id="health" class="link-button">Health report ›</button></div>
+    <div class="vitals card"><div><span class="vital-symbol">♥</span><b>Health</b><small id="health-label">Strong · Clinic capacity 4</small><div class="meter"><i id="health-meter"></i></div><strong id="health-value">91%</strong></div><div><span class="vital-symbol">☺</span><b>Morale</b><small id="morale-label">Hopeful · Plenty to do</small><div class="meter morale"><i id="morale-meter"></i></div><strong id="morale-value">82%</strong></div></div>
+    <div class="role-grid">
+      <article class="role card"><span class="role-art">⚒</span><div><b>Workers</b><small>Timber & repairs</small></div><div class="stepper"><button data-role="workers" data-delta="-1" aria-label="Remove worker">−</button><strong id="workers">4</strong><button data-role="workers" data-delta="1" aria-label="Add worker">+</button></div></article>
+      <article class="role card"><span class="role-art hunter">➶</span><div><b>Hunters</b><small>Food from the wild</small></div><div class="stepper"><button data-role="hunters" data-delta="-1" aria-label="Remove hunter">−</button><strong id="hunters">4</strong><button data-role="hunters" data-delta="1" aria-label="Add hunter">+</button></div></article>
+      <article class="role card"><span class="role-art cook">♨</span><div><b>Chefs</b><small>Meals & morale</small></div><div class="stepper"><button data-role="chefs" data-delta="-1" aria-label="Remove chef">−</button><strong id="chefs">2</strong><button data-role="chefs" data-delta="1" aria-label="Add chef">+</button></div></article>
+      <article class="role card"><span class="role-art medic">✚</span><div><b>Medics</b><small>Treat the sick</small></div><div class="stepper"><button data-role="medics" data-delta="-1" aria-label="Remove medic">−</button><strong id="medics">0</strong><button data-role="medics" data-delta="1" aria-label="Add medic">+</button></div></article>
+    </div>
+    <div class="section-head"><div><p class="eyebrow">TOWN HALL</p><h2>Raise the county cap</h2></div><span id="hall-level-label" class="pill">LEVEL 1</span></div>
+    <div class="hall card"><div class="building">♜<span>✦</span></div><div class="hall-copy"><b>Town Hall</b><p id="hall-copy">A strong hall gives more families a place to settle.</p><div class="progress"><i id="hall-progress"></i></div><small id="hall-status">Ready to improve · 90 timber · 45 stone</small></div><button id="upgrade" class="primary">Improve<br><small>90 ▰ · 45 ⬟</small></button></div>
+    <div class="section-head"><div><p class="eyebrow">GOVERNANCE</p><h2>A law for the realm</h2></div><button id="laws" class="link-button">View laws ›</button></div>
+    <div class="law card"><span class="law-seal">§</span><div><small>CURRENT DECREE</small><b id="law-name">Law of Plenty</b><p id="law-copy">Hunters bring extra rations to the county.</p></div><button id="change-law" class="secondary">Change</button></div>
+  </section>
+  <section id="heroes-view" class="view hidden">
+    <div class="section-head"><div><p class="eyebrow">THE HERO ROSTER</p><h2>Build a trusted squad</h2></div><span class="pill"><b id="power">120</b> POWER</span></div>
+    <div class="hero-note card"><span>✦</span><div><b>Shared training</b><p>Train one hero level and every selected companion keeps pace.</p></div><button id="train" class="primary">Train guards<br><small>40 rations</small></button></div>
+    <div id="hero-list" class="hero-list"></div>
+    <div class="recruit card"><span>♜</span><div><b>Invite a new companion</b><small>Fresh talent strengthens the frontier.</small></div><button id="recruit" class="secondary">Recruit<br><small>35 crowns</small></button></div>
+  </section>
+  <section id="frontier-view" class="view hidden">
+    <div class="section-head"><div><p class="eyebrow">BEYOND THE WALL</p><h2>Frontier orders</h2></div><span id="threat-pill" class="pill danger">PATROL NEARBY</span></div>
+    <div class="frontier-card card"><div class="frontier-icon">➶</div><div><p class="eyebrow">GATHERING PARTY</p><h3 id="exp-title">Old road provisions</h3><p id="exp-copy">Send a small squad to bring back timber and rations.</p><div class="frontier-stats"><span>⚔ <b id="exp-power">120</b> power</span><span>⌛ 8 sec</span></div></div><button id="expedition" class="primary">Send expedition<br><small id="exp-status">READY</small></button></div>
+    <div class="defense-card card"><div class="defense-icon">⚑</div><div><p class="eyebrow">SCOUT REPORT</p><h3>Rebels at the watchtower</h3><p id="defense-copy">A small band is testing the road. Prepare the watch before nightfall.</p></div><button id="defend" class="secondary">Prepare watch ›</button></div>
+    <div class="alliance card"><span>✦</span><div><p class="eyebrow">ALLIANCE BOARD</p><b>Neighbors stand together</b><p>Request a local supply crate and see how shared goals could work.</p></div><button id="alliance" class="secondary">Request help</button></div>
+  </section>
+  <nav class="bottom-nav" aria-label="County navigation"><button class="nav active" data-view="settlement-view"><span>⌂</span><small>Settlement</small></button><button class="nav" data-view="heroes-view"><span>♙</span><small>Heroes</small></button><button class="nav" data-view="frontier-view"><span>⚑</span><small>Frontier</small></button></nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-backdrop" class="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true"><button id="modal-close" class="modal-close" aria-label="Close">×</button><p class="eyebrow" id="modal-kicker">COUNTY NOTICE</p><h2 id="modal-title"></h2><div id="modal-body"></div></section></div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
