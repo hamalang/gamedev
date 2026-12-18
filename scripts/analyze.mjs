@@ -22,7 +22,14 @@ function parseJson(content) {
   catch (error) {
     const start = cleaned.indexOf('{');
     const end = cleaned.lastIndexOf('}');
-    if (start >= 0 && end > start) return JSON.parse(cleaned.slice(start, end + 1));
+    if (start >= 0 && end > start) {
+      try { return JSON.parse(cleaned.slice(start, end + 1)); }
+      catch (nestedError) {
+        nestedError.copilotOutput = cleaned;
+        throw nestedError;
+      }
+    }
+    error.copilotOutput = cleaned;
     throw error;
   }
 }
@@ -65,11 +72,22 @@ function invokeCopilot(messages) {
 async function invoke(messages, maxTokens) {
   if (PROVIDER === 'copilot') {
     let last;
+    let requestMessages = messages;
+    let jsonRepairAttempts = 0;
     for (let attempt = 0; attempt < 4; attempt++) {
-      try { return parseJson(await invokeCopilot(messages)); }
+      try { return parseJson(await invokeCopilot(requestMessages)); }
       catch (error) {
         last = error;
         const message = String(error.message);
+        if (error instanceof SyntaxError && jsonRepairAttempts < 2) {
+          jsonRepairAttempts++;
+          requestMessages = [
+            ...messages,
+            { role: 'assistant', content: error.copilotOutput || '' },
+            { role: 'user', content: '你上一条回复无法解析为 JSON（' + message + '）。请保留原有分析和字段，修复 JSON 语法并重新输出完整对象。不要代码围栏、注释或额外说明。' }
+          ];
+          continue;
+        }
         if (attempt === 3 || (!/rate|limit|timeout|temporar|5\d\d/i.test(message) && !message.includes('429'))) throw error;
         await new Promise(resolve => setTimeout(resolve, (attempt + 1) * 5000));
       }
