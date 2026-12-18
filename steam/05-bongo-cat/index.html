@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Bongo Cat — Desk Buddy</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#desk" data-action="navigate" data-screen="desk" aria-label="Bongo Cat desk">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><i>•</i></span>
+        <span class="brand-title">bongo cat<small>DESK BUDDY</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Game views">
+        <button class="nav-button is-active" type="button" data-action="navigate" data-screen="desk" aria-current="page">Desk</button>
+        <button class="nav-button" type="button" data-action="navigate" data-screen="inventory">Inventory <span class="nav-count" id="nav-count">0</span></button>
+        <button class="nav-button" type="button" data-action="navigate" data-screen="customize">Customize</button>
+      </nav>
+      <div class="session-status"><span class="status-dot"></span><span>DESK SESSION</span></div>
+    </header>
+
+    <main>
+      <section class="screen is-visible" id="desk-screen" aria-labelledby="desk-title">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">A tiny friend for your everyday</p>
+            <h1 id="desk-title">Your desk, <span>a little bouncier.</span></h1>
+          </div>
+          <div class="heading-stamp"><span class="stamp-icon">✳</span><span>NO RUSH<br><strong>JUST BONK</strong></span></div>
+        </div>
+
+        <div class="desk-layout">
+          <section class="desk-card" aria-label="Bongo Cat desk scene">
+            <div class="desk-card-head">
+              <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span class="scene-label">MY LITTLE DESKTOP</span>
+              <span class="scene-weather"><span>☀</span> cozy mode</span>
+            </div>
+
+            <button class="desk-scene" id="desk-scene" type="button" aria-label="Tap the desk to make Bongo Cat bop and earn one point">
+              <div class="wall-star star-one">✳</div>
+              <div class="wall-star star-two">✦</div>
+              <div class="note-card">
+                <span class="note-pin"></span>
+                <small>TODAY'S NOTE</small>
+                <strong>one thing<br>at a time.</strong>
+                <span class="note-doodle">⌁ ✎</span>
+              </div>
+              <div class="desktop-window">
+                <div class="desktop-window-top"><span>little reminders</span><span>•••</span></div>
+                <div class="desktop-window-content">
+                  <div class="window-sun"></div>
+                  <div class="window-lines"><i></i><i></i><i></i></div>
+                  <div class="window-leaf leaf-a"></div><div class="window-leaf leaf-b"></div>
+                </div>
+                <div class="window-caption"><span>☕</span> take a tiny break</div>
+              </div>
+              <div class="plant plant-left"><span class="plant-leaf l1"></span><span class="plant-leaf l2"></span><span class="plant-leaf l3"></span><span class="plant-pot"></span></div>
+              <div class="plant plant-right"><span class="plant-leaf l1"></span><span class="plant-leaf l2"></span><span class="plant-leaf l3"></span><span class="plant-pot"></span></div>
+              <div class="cat-pose" id="cat-pose" aria-hidden="true">
+                <span class="worn-hat" id="worn-hat"></span>
+                <svg class="cat-art" viewBox="0 0 260 215" role="img" aria-label="A cream-colored cat with its paws on the desk bar">
+                  <path class="cat-outline" d="M58 91 48 30q-2-11 9-5l42 31c18-7 44-7 62 0l42-31q11-7 9 6l-10 60c11 17 17 35 17 59v43q0 12-12 12H54q-12 0-12-12v-43c0-23 5-43 16-59Z"/>
+                  <path class="cat-belly" d="M80 166q0-37 25-48 23-10 46 0 26 12 27 48v29H80Z"/>
+                  <ellipse class="cat-ear-inner" cx="67" cy="43" rx="11" ry="21" transform="rotate(-22 67 43)"/>
+                  <ellipse class="cat-ear-inner" cx="192" cy="43" rx="11" ry="21" transform="rotate(22 192 43)"/>
+                  <ellipse class="eye" cx="96" cy="105" rx="7" ry="10"/><ellipse class="eye" cx="164" cy="105" rx="7" ry="10"/>
+                  <circle class="eye-glint" cx="98" cy="102" r="2"/><circle class="eye-glint" cx="166" cy="102" r="2"/>
+                  <path class="nose" d="M124 119q6-5 12 0l-6 7Z"/>
+                  <path class="mouth" d="M130 126v8m0-4q-7 9-15 2m15-2q7 9 15 2"/>
+                  <path class="whisker" d="m92 122-24-4m24 12-25 4m101-12 24-4m-24 12 25 4"/>
+                  <path class="front-leg" d="M93 159q-16 15-10 32 3 9 13 5l13-8m56-29q16 15 10 32-3 9-13 5l-13-8"/>
+                  <ellipse class="paw paw-left" cx="91" cy="185" rx="18" ry="10"/>
+                  <ellipse class="paw paw-right" cx="169" cy="185" rx="18" ry="10"/>
+                  <path class="paw-line" d="M86 184v5m10-6v6m68-6v6m10-6v6"/>
+                </svg>
+                <span class="cat-cheek cheek-left"></span><span class="cat-cheek cheek-right"></span>
+              </div>
+              <div class="desk-bar">
+                <div class="dock-icons" aria-hidden="true"><span>⌂</span><span>✎</span><span>♫</span><span>▧</span><span>☼</span></div>
+                <span class="dock-divider"></span>
+                <span class="dock-label">the work can wait one second</span>
+                <span class="dock-right"><i></i><i></i><i></i><b>12:04</b></span>
+              </div>
+              <span class="point-float" id="point-float" aria-hidden="true">+1</span>
+            </button>
+            <div class="desk-card-foot"><span><kbd>ANY KEY</kbd> or click the desk</span><span class="foot-live"><i></i><span id="cat-mood">Bongo is hanging out</span></span></div>
+          </section>
+
+          <aside class="earn-card" aria-label="Points and hat drop">
+            <div class="earn-card-top"><span class="round-star">✦</span><span class="eyebrow">LITTLE TREATS</span><span class="ticket-label">DEMO LOOP</span></div>
+            <div class="points-line"><span>Desk points</span><span class="points-value"><b id="points-value">0</b><small>pts</small></span></div>
+            <div class="progress-meta"><span>Next hat drop</span><span><b id="progress-value">0</b> / 25</span></div>
+            <div class="progress-track" role="progressbar" aria-label="Progress to the next hat drop" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0"><span id="progress-fill"></span></div>
+            <button class="primary-button drop-button" id="drop-button" type="button" data-action="drop" disabled><span>Find a hat</span><span class="button-cost">25 pts <b>↗</b></span></button>
+            <p class="demo-note">This prototype uses 25 points per drop so you can try the collection loop quickly.</p>
+            <div class="rule"></div>
+            <div class="mini-stats">
+              <div><span class="stat-icon icon-taps">⌁</span><span><b id="input-count">0</b><small>desk taps</small></span></div>
+              <div><span class="stat-icon icon-hats">♧</span><span><b id="hat-count">0</b><small>hats found</small></span></div>
+            </div>
+            <div class="earn-tip"><span>✦</span><p>Every key and click gives Bongo a tiny beat. Keep the tab open while you work.</p></div>
+          </aside>
+        </div>
+
+        <div class="lower-row">
+          <article class="lower-card collection-teaser"><span class="lower-icon icon-pink">✿</span><div><small>YOUR COLLECTION</small><strong><span id="collection-count">0</span> hats in the closet</strong></div><button type="button" data-action="navigate" data-screen="inventory" aria-label="Open inventory">↗</button></article>
+          <article class="lower-card fur-teaser"><span class="lower-icon icon-yellow">☼</span><div><small>MAKE IT YOURS</small><strong>Pick a cozy new color</strong></div><button type="button" data-action="navigate" data-screen="customize" aria-label="Customize Bongo Cat">↗</button></article>
+          <article class="lower-card buddy-teaser"><span class="lower-icon icon-green">♡</span><div><small>THE LITTLE RULE</small><strong>No rush. Just bonk.</strong></div><span class="teaser-stamp">°</span></article>
+        </div>
+      </section>
+
+      <section class="screen" id="inventory-screen" aria-labelledby="inventory-title" hidden>
+        <div class="page-heading inner-heading"><div><p class="eyebrow">The things Bongo found</p><h1 id="inventory-title">Hat <span>closet.</span></h1></div><div class="inventory-total"><b id="inventory-total">0</b><span>pieces collected</span></div></div>
+        <div class="wardrobe-header"><div><span class="wardrobe-dot"></span> YOUR INVENTORY</div><span>Tap a hat to wear it</span></div>
+        <div class="hat-grid" id="inventory-grid"></div>
+      </section>
+
+      <section class="screen" id="customize-screen" aria-labelledby="customize-title" hidden>
+        <div class="page-heading inner-heading"><div><p class="eyebrow">A look that feels like you</p><h1 id="customize-title">Little <span>details.</span></h1></div></div>
+        <div class="customize-layout">
+          <section class="customize-card">
+            <div class="wardrobe-header"><div><span class="wardrobe-dot"></span> PICK A FUR COLOR</div><span>Saved on this device</span></div>
+            <div class="fur-options" id="fur-options"></div>
+          </section>
+          <section class="customize-card">
+            <div class="wardrobe-header"><div><span class="wardrobe-dot pink-dot"></span> CHOOSE A HAT</div><span>Earn more on the Desk</span></div>
+            <div class="hat-grid compact-grid" id="customize-grid"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer"><span>made for the in-between moments <b>✳</b></span><span>Local prototype · progress stays in this browser</span></footer>
+  </div>
+
+  <dialog class="drop-dialog" id="drop-dialog" aria-labelledby="drop-title">
+    <div class="dialog-spark spark-a">✦</div><div class="dialog-spark spark-b">✳</div>
+    <button class="dialog-close" type="button" data-action="close-drop" aria-label="Close hat reveal">×</button>
+    <p class="eyebrow" id="drop-rarity">A LITTLE FIND</p>
+    <div class="drop-art" id="drop-art" aria-hidden="true">🎀</div>
+    <h2 id="drop-title">A hat for Bongo!</h2>
+    <p class="drop-description" id="drop-description">A new little look for the desk.</p>
+    <div class="dialog-actions"><button class="primary-button" type="button" data-action="equip-drop">Wear it</button><button class="quiet-button" type="button" data-action="close-drop">Back to the desk</button></div>
+  </dialog>
+  <div class="live-announcer" id="live-announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
