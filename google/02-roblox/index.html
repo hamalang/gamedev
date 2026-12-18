@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11161d">
+  <title>Roblox · 社区体验原型</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <button class="brand" id="brand-home" aria-label="返回发现页"><span class="brand-mark">R</span><strong>ROBLOX</strong></button>
+      <div class="top-actions"><button class="currency" id="currency" aria-label="Robux余额"><span>R$</span><b id="robux">120</b><i>＋</i></button><button class="icon-button" id="settings" aria-label="设置">⚙</button></div>
+    </header>
+    <section class="profile-strip" aria-label="玩家资料"><div class="avatar-badge" id="avatar-badge"><span id="avatar-head">●</span><i id="avatar-hat">✦</i></div><div class="profile-copy"><span class="eyebrow">WELCOME BACK</span><strong id="player-name">SkyBuilder</strong><small><b id="level">Lv. 4</b> · <span id="streak">3 day streak</span></small></div><div class="profile-stat"><b id="wins">8</b><span>胜场</span></div><div class="profile-stat"><b id="friends-count">12</b><span>好友</span></div></section>
+    <section class="hero-card" aria-label="每日精选体验"><div class="hero-copy"><span class="eyebrow">DAILY DISCOVER</span><h1>今天玩什么？</h1><p>发现玩家正在游玩的新体验，和好友一起加入。</p><button id="hero-play" class="primary-button">立即游玩 <span>↗</span></button></div><div class="hero-art" aria-hidden="true"><div class="hero-cloud cloud-a"></div><div class="hero-cloud cloud-b"></div><div class="hero-island"><i class="hero-tree"></i><i class="hero-portal">R</i><b>PLAY</b></div></div></section>
+    <section class="section-heading"><div><span class="eyebrow">EXPLORE EXPERIENCES</span><h2>热门体验</h2></div><button class="text-button" id="shuffle">换一批 ↻</button></section>
+    <div class="filters" role="group" aria-label="体验筛选"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="adventure">冒险</button><button class="filter" data-filter="social">社交</button><button class="filter" data-filter="action">动作</button></div>
+    <section class="experience-grid" id="experience-grid" aria-label="体验列表"></section>
+    <section class="section-heading friend-heading"><div><span class="eyebrow">PLAY WITH FRIENDS</span><h2>好友动态</h2></div><button class="text-button" id="see-friends">查看全部</button></section>
+    <section class="friend-panel" id="friend-panel"></section>
+    <nav class="bottom-nav" aria-label="主菜单"><button class="nav-item active" data-view="discover"><span>⌂</span><small>发现</small></button><button class="nav-item" data-view="avatar"><span>◉</span><small>头像</small></button><button class="nav-item" data-view="friends"><span>♧</span><small>好友</small><i class="nav-dot" id="friend-dot"></i></button></nav>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="关闭">×</button><div class="modal-kicker" id="modal-kicker">EXPERIENCE</div><h2 id="modal-title"></h2><div id="modal-content"></div><div class="modal-actions" id="modal-actions"></div></section></div>
+  <script src="game.js"></script>
+</body>
+</html>
