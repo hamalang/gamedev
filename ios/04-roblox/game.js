@@ -1,0 +1,57 @@
+(function () {
+  'use strict';
+
+  var STORAGE_KEY = 'roblox-ios-prototype-v1';
+  var experiences = [
+    { id: 'skyline', name: 'Skyline Obby', genre: 'obby', label: '障碍', players: '12.8K', icon: '↗', art: 'art-skyline', description: '跳过浮空平台，收集城市徽章。', live: true },
+    { id: 'fashion', name: 'Dress to Impress', genre: 'roleplay', label: '时尚', players: '8.4K', icon: '✦', art: 'art-fashion', description: '用主题造型赢下舞台评分。', live: true },
+    { id: 'brain', name: 'Steal a Brainrot', genre: 'adventure', label: '冒险', players: '6.1K', icon: '◎', art: 'art-brain', description: '在混乱基地里抢先完成任务。', live: false },
+    { id: 'brookhaven', name: 'Brookhaven RP', genre: 'roleplay', label: '社交', players: '15.2K', icon: '⌂', art: 'art-adopt', description: '和朋友一起生活、装扮和聊天。', live: true },
+    { id: 'racing', name: 'Rocket Circuit', genre: 'adventure', label: '竞速', players: '4.9K', icon: '➤', art: 'art-race', description: '冲过三个弯道，刷新你的圈速。', live: false },
+    { id: 'night', name: 'Night Watch', genre: 'adventure', label: '恐怖', players: '3.7K', icon: '☾', art: 'art-horror', description: '和队友守住午夜的灯塔。', live: true }
+  ];
+  var state = loadState();
+  var activeFilter = 'all';
+  var toastTimer = 0;
+  var currentExperience = null;
+  var sessionStep = 0;
+
+  function freshState() { return { robux: 120, played: [], favorites: [], avatar: { skin: 1, shirt: 1, accessory: '✦' }, last: 'skyline' }; }
+  function loadState() { try { var raw = JSON.parse(localStorage.getItem(STORAGE_KEY)); if (raw && raw.avatar) return Object.assign(freshState(), raw); } catch (e) {} return freshState(); }
+  function save() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {} }
+  function esc(value) { return String(value).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+  function showToast(message) { var el = document.getElementById('toast'); el.textContent = message; el.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2300); }
+  function setView(name) { document.querySelectorAll('.view').forEach(function (view) { view.classList.toggle('active', view.id === name + '-view'); }); document.querySelectorAll('.nav-item').forEach(function (button) { button.classList.toggle('active', button.dataset.view === name); }); if (name === 'avatar') renderAvatar(); if (name === 'discover') renderCatalog(); window.scrollTo(0, 0); }
+  function cardMarkup(item, compact) { return '<article class="' + (compact ? 'catalog-card' : 'experience-card') + '"><div class="game-art ' + item.art + '">' + item.icon + '</div><div class="experience-copy"><h3>' + esc(item.name) + '</h3><p>' + esc(item.description) + '</p><div class="tags"><span class="tag">' + esc(item.label) + '</span><span class="tag live">● ' + esc(item.players) + ' 在线</span></div></div><button class="play-button" data-experience="' + item.id + '">游玩</button></article>'; }
+  function renderFeatured() { var host = document.getElementById('featured-list'); host.innerHTML = experiences.slice(0, 3).map(function (item) { return cardMarkup(item, false); }).join(''); bindExperienceButtons(host); }
+  function renderCatalog() { var query = document.getElementById('search').value.trim().toLowerCase(); var list = experiences.filter(function (item) { var matchesFilter = activeFilter === 'all' || item.genre === activeFilter; var matchesQuery = !query || (item.name + item.description + item.label).toLowerCase().indexOf(query) >= 0; return matchesFilter && matchesQuery; }); var host = document.getElementById('catalog-list'); host.innerHTML = list.length ? list.map(function (item) { return cardMarkup(item, true); }).join('') : '<div class="empty-card">没有找到匹配的体验，试试“冒险”或“障碍”。</div>'; bindExperienceButtons(host); }
+  function bindExperienceButtons(host) { host.querySelectorAll('[data-experience]').forEach(function (button) { button.addEventListener('click', function () { openExperience(button.dataset.experience); }); }); }
+  function renderTopAvatar() { var top = document.getElementById('top-avatar'); top.className = 'avatar-face skin-' + state.avatar.skin; top.textContent = state.avatar.accessory === '无' ? '●' : state.avatar.accessory; document.getElementById('robux-avatar').textContent = state.robux; }
+  function renderAvatar() {
+    renderTopAvatar();
+    var large = document.getElementById('large-avatar'); large.className = 'large-avatar skin-' + state.avatar.skin + ' shirt-' + state.avatar.shirt; large.querySelector('.avatar-accessory').textContent = state.avatar.accessory === '无' ? '' : state.avatar.accessory; document.getElementById('robux-avatar').textContent = state.robux;
+    ['skin', 'shirt'].forEach(function (kind) { document.querySelectorAll('#' + kind + '-options button').forEach(function (button) { button.classList.toggle('selected', Number(button.dataset.value) === state.avatar[kind]); }); }); document.querySelectorAll('#accessory-options button').forEach(function (button) { button.classList.toggle('selected', button.dataset.value === state.avatar.accessory); });
+  }
+  function setupAvatarOptions() {
+    var skins = document.getElementById('skin-options'); skins.innerHTML = [1, 2, 3, 4].map(function (value) { return '<button class="skin-' + value + '" data-value="' + value + '" aria-label="肤色 ' + value + '"></button>'; }).join('');
+    var shirts = document.getElementById('shirt-options'); shirts.innerHTML = [1, 2, 3, 4].map(function (value) { return '<button class="shirt-' + value + '" data-value="' + value + '" aria-label="服装 ' + value + '"></button>'; }).join('');
+    var accessories = document.getElementById('accessory-options'); accessories.innerHTML = ['✦', '⌁', '◉', '无'].map(function (value) { return '<button data-value="' + value + '">' + value + '</button>'; }).join('');
+    skins.querySelectorAll('button').forEach(function (button) { button.addEventListener('click', function () { state.avatar.skin = Number(button.dataset.value); renderAvatar(); }); }); shirts.querySelectorAll('button').forEach(function (button) { button.addEventListener('click', function () { state.avatar.shirt = Number(button.dataset.value); renderAvatar(); }); }); accessories.querySelectorAll('button').forEach(function (button) { button.addEventListener('click', function () { state.avatar.accessory = button.dataset.value; renderAvatar(); }); });
+  }
+  function openExperience(id) {
+    var item = experiences.find(function (entry) { return entry.id === id; }) || experiences[0]; currentExperience = item; sessionStep = 0;
+    var content = '<div class="modal-experience"><div class="session-head"><div><b>' + esc(item.name) + '</b><small>' + esc(item.description) + '</small></div><span class="tag live">● LIVE</span></div><div class="obby-track"><div class="course-steps">' + [0, 1, 2, 3, 4, 5].map(function (step) { return '<i class="course-dot" data-step="' + step + '"></i>'; }).join('') + '</div><div class="obby-player" id="obby-player">●</div><span class="obby-goal">🏁</span></div><div class="progress-bar"><i id="session-progress"></i></div><div class="session-actions"><button id="session-action" class="primary">开始体验</button><button id="favorite-action">♡ 收藏</button></div><div><small class="eyebrow">PARTY · 3 位好友在线</small><div class="party-row"><span class="party-dot" style="background:#f39a79">A</span><span class="party-dot" style="background:#7b91ee">J</span><span class="party-dot" style="background:#55bea0">M</span><span class="party-dot" style="background:#d4dce7;color:#718096">+</span></div></div></div>';
+    showModal(item.icon, '加入 ' + item.name, '', content);
+    document.getElementById('session-action').onclick = advanceSession;
+    document.getElementById('favorite-action').onclick = function () { if (state.favorites.indexOf(item.id) < 0) state.favorites.push(item.id); else state.favorites = state.favorites.filter(function (entry) { return entry !== item.id; }); save(); this.textContent = state.favorites.indexOf(item.id) >= 0 ? '♥ 已收藏' : '♡ 收藏'; showToast(this.textContent); };
+  }
+  function advanceSession() { var action = document.getElementById('session-action'); if (sessionStep >= 6) return; sessionStep += 1; document.querySelectorAll('.course-dot').forEach(function (dot) { dot.classList.toggle('done', Number(dot.dataset.step) < sessionStep); dot.classList.toggle('current', Number(dot.dataset.step) === sessionStep); }); document.getElementById('session-progress').style.width = (sessionStep / 6 * 100) + '%'; document.getElementById('obby-player').style.left = (14 + sessionStep * 13) + '%'; action.textContent = sessionStep >= 6 ? '领取 5 Robux' : (sessionStep === 1 ? '跳跃 · 1/6' : '继续前进 · ' + sessionStep + '/6'); action.onclick = sessionStep >= 6 ? claimReward : advanceSession; showToast('完成第 ' + sessionStep + ' 个动作'); }
+  function claimReward() { state.robux += 5; state.played.push(currentExperience.id); state.last = currentExperience.id; save(); closeModal(); showToast('体验完成 · +5 Robux'); renderTopAvatar(); }
+  function showModal(icon, title, copy, content) { document.getElementById('modal-icon').textContent = icon; document.getElementById('modal-title').textContent = title; document.getElementById('modal-content').innerHTML = (copy ? '<p class="modal-copy">' + copy + '</p>' : '') + content; document.getElementById('modal').hidden = false; }
+  function closeModal() { document.getElementById('modal').hidden = true; }
+  function openFriends() { showModal('♧', '好友与 Party', '跨体验的好友入口是平台循环的一部分。这个离线演示使用预设队友，不连接真实账户。', '<div class="party-row"><span class="party-dot" style="background:#f39a79">A</span><span class="party-dot" style="background:#7b91ee">J</span><span class="party-dot" style="background:#55bea0">M</span></div><div class="modal-actions"><button id="create-party">创建本地 Party</button></div>'); document.getElementById('create-party').onclick = function () { closeModal(); showToast('Party 已创建 · 邀请链接仅在本机演示'); }; }
+
+  document.querySelectorAll('.nav-item').forEach(function (button) { button.addEventListener('click', function () { setView(button.dataset.view); }); });
+  document.getElementById('discover-link').onclick = function () { setView('discover'); }; document.getElementById('resume-button').onclick = function () { openExperience(state.last); }; document.getElementById('avatar-button').onclick = function () { setView('avatar'); }; document.getElementById('friends-button').onclick = openFriends; document.getElementById('party-button').onclick = openFriends; document.querySelector('.join-small').onclick = function () { openExperience(this.dataset.experience); }; document.getElementById('search').oninput = renderCatalog; document.querySelectorAll('.filter').forEach(function (button) { button.onclick = function () { activeFilter = button.dataset.filter; document.querySelectorAll('.filter').forEach(function (item) { item.classList.toggle('active', item === button); }); renderCatalog(); }; }); document.getElementById('save-avatar').onclick = function () { save(); renderTopAvatar(); showToast('头像已保存'); }; document.getElementById('modal-close').onclick = closeModal; document.getElementById('modal').onclick = function (event) { if (event.target === this) closeModal(); }; document.addEventListener('keydown', function (event) { if (event.key === 'Escape') closeModal(); });
+  setupAvatarOptions(); renderFeatured(); renderCatalog(); renderTopAvatar(); save();
+})();

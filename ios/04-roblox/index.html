@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eef3f8">
+  <title>Roblox · Play Together</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="wordmark"><span class="logo">◇</span><div><b>ROBLOX</b><small>PLAY TOGETHER</small></div></div>
+      <div class="top-actions"><button id="friends-button" class="round-button" aria-label="好友">♧<i id="friend-dot"></i></button><button id="avatar-button" class="avatar-button" aria-label="打开头像"><span id="top-avatar" class="avatar-face">●</span></button></div>
+    </header>
+
+    <section id="home-view" class="view active">
+      <section class="welcome-card"><div><span class="eyebrow">欢迎回来</span><h1>今天想玩什么？</h1><p><b id="welcome-name">Sky Builder</b>，好友正在体验里等你。</p><button id="resume-button" class="primary-button">继续上次游玩 <span>→</span></button></div><div class="welcome-art"><span class="cloud c1"></span><span class="cloud c2"></span><span class="island"></span><span class="mini-avatar">●</span></div></section>
+      <section class="section-head"><div><span class="eyebrow">为你推荐</span><h2>热门体验</h2></div><button id="discover-link" class="text-button">查看全部</button></section>
+      <div id="featured-list" class="experience-list"></div>
+      <section class="section-head friends-head"><div><span class="eyebrow">正在游玩</span><h2>好友动态</h2></div><button id="party-button" class="text-button">创建 Party</button></section>
+      <div class="friend-strip"><div class="friend-avatar peach">A</div><div><b>Alex 正在 Skyline Obby</b><small>2 分钟前 · 还有 3 个空位</small></div><button class="join-small" data-experience="skyline">加入</button></div>
+    </section>
+
+    <section id="discover-view" class="view">
+      <div class="discover-title"><span class="eyebrow">探索目录</span><h1>找到下一场冒险</h1><p>社区每天都有新体验。</p></div>
+      <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="搜索体验或类型" aria-label="搜索体验"></label>
+      <div id="filters" class="filters" role="group" aria-label="体验筛选"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="adventure">冒险</button><button class="filter" data-filter="roleplay">角色扮演</button><button class="filter" data-filter="obby">障碍</button></div>
+      <div id="catalog-list" class="catalog-list"></div>
+    </section>
+
+    <section id="avatar-view" class="view">
+      <div class="avatar-title"><span class="eyebrow">我的身份</span><h1>打造你的头像</h1><p>选择会跟随你进入每个体验的风格。</p></div>
+      <section class="avatar-stage"><div id="large-avatar" class="large-avatar"><span class="avatar-hair"></span><span class="avatar-head">●</span><span class="avatar-body"></span><span class="avatar-accessory">✦</span></div><div><b id="avatar-name">Sky Builder</b><small>已保存到本地设备</small><div class="robux-pill">◆ <strong id="robux-avatar">120</strong> Robux</div></div></section>
+      <section class="custom-section"><h2>肤色</h2><div id="skin-options" class="swatches"></div><h2>服装</h2><div id="shirt-options" class="swatches shirts"></div><h2>配件</h2><div id="accessory-options" class="accessories"></div></section>
+      <button id="save-avatar" class="primary-button full-button">保存头像</button>
+    </section>
+
+    <nav class="bottom-nav" aria-label="主导航"><button class="nav-item active" data-view="home"><span>⌂</span><small>首页</small></button><button class="nav-item" data-view="discover"><span>⌕</span><small>发现</small></button><button class="nav-item" data-view="avatar"><span>♙</span><small>头像</small></button></nav>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="modal" class="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button id="modal-close" class="modal-close" aria-label="关闭">×</button><div id="modal-icon" class="modal-icon">✦</div><span id="modal-kicker" class="eyebrow">体验详情</span><h2 id="modal-title"></h2><div id="modal-content"></div><div id="modal-actions" class="modal-actions"></div></section></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
