@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111820">
+  <title>Counter-Strike 2 — Dustline Drill</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Dustline Drill home">
+        <span class="brand-mark">D</span>
+        <span><b>DUSTLINE</b><small>TACTICAL SIMULATOR</small></span>
+      </a>
+      <div class="top-center"><span class="live-dot"></span><span>LOCAL PRACTICE SERVER</span><i></i><span>EU · 18 MS</span></div>
+      <div class="profile-chip"><span class="avatar">OP</span><span>OPERATOR<br><b>FIELD TESTER</b></span><span class="chevron">⌄</span></div>
+    </header>
+
+    <main>
+      <section class="match-heading">
+        <div><p class="eyebrow">COMPETITIVE · DEFUSAL</p><h1>Dustline <span>/</span> Site Operations</h1></div>
+        <div class="match-meta"><span class="map-tag">CUSTOM MAP</span><span>BEST OF 7</span><span class="meta-divider"></span><span>ROUND <b id="roundNo">01</b></span></div>
+      </section>
+
+      <section class="match-layout">
+        <div class="stage-column">
+          <div class="scorebar">
+            <div class="team-label attack-label"><span class="team-icon">▲</span><span><small>ATTACKING</small><b id="attackTeam">STRIKE TEAM</b></span></div>
+            <div class="score-center"><span class="score-number" id="scoreT">0</span><span class="score-dash">:</span><span class="score-number ct-score" id="scoreCT">0</span><small>ROUND SCORE</small></div>
+            <div class="team-label defense-label"><span><small>DEFENDING</small><b>COUNTER UNIT</b></span><span class="team-icon shield">◆</span></div>
+          </div>
+
+          <div class="game-frame">
+            <canvas id="game" width="960" height="540" aria-label="Top-down tactical shooter map. Use WASD to move, aim with the mouse, click to fire."></canvas>
+            <div class="frame-vignette"></div>
+            <div class="canvas-topline"><span><i class="live-dot"></i> LIVE FEED</span><span id="mapCoords">GRID 04 · A2</span></div>
+            <div class="round-banner" id="roundBanner">
+              <span class="banner-kicker" id="bannerKicker">BUY PHASE</span>
+              <strong id="bannerTitle">PREPARE LOADOUT</strong>
+              <span id="bannerText">Choose equipment, then deploy to the objective.</span>
+            </div>
+            <div class="game-bottom-hud">
+              <div class="health-box"><span class="hud-label">VITALS</span><div class="bar-line"><i id="healthBar"></i></div><b id="healthValue">100</b><span class="hud-cross">+</span></div>
+              <div class="armor-box"><span class="hud-label">ARMOR</span><div class="bar-line armor-line"><i id="armorBar"></i></div><b id="armorValue">0</b><span class="armor-mark">◆</span></div>
+              <div class="ammo-box"><span class="ammo-count" id="ammoValue">12<span>/48</span></span><span class="ammo-label" id="weaponName">SIDEARM</span></div>
+            </div>
+            <div class="plant-prompt" id="plantPrompt"><kbd>E</kbd><span>PLANT DEVICE</span></div>
+          </div>
+          <div class="stage-footer">
+            <div class="round-state"><span class="state-dot" id="stateDot"></span><span id="statusText">BUY PHASE · EQUIP BEFORE DEPLOYMENT</span></div>
+            <button class="deploy-button" id="deployButton"><span>▶</span> DEPLOY TO MATCH</button>
+          </div>
+        </div>
+
+        <aside class="side-column">
+          <section class="panel intel-panel">
+            <div class="panel-head"><span class="eyebrow">TACTICAL OVERVIEW</span><span class="tiny-status">● ACTIVE</span></div>
+            <div class="radar-wrap"><canvas id="radar" width="300" height="180" aria-label="Tactical radar"></canvas><span class="radar-north">N ↑</span></div>
+            <div class="radar-legend"><span><i class="legend-player"></i>YOU</span><span><i class="legend-enemy"></i>HOSTILES</span><span><i class="legend-site"></i>OBJECTIVE</span></div>
+          </section>
+
+          <section class="panel objective-panel">
+            <div class="panel-head"><span class="eyebrow">MISSION OBJECTIVE</span><span class="objective-icon">◎</span></div>
+            <div class="objective-main"><span class="objective-status" id="objectiveStatus">AWAITING DEPLOYMENT</span><strong id="objectiveTitle">ARM THE DEVICE</strong><p id="objectiveCopy">Reach either marked site, plant the device, and hold the area until detonation.</p></div>
+            <div class="objective-sites"><div><span class="site-pill site-a">A</span><span><b>WEST DEPOT</b><small id="siteAStatus">UNSECURED</small></span></div><div><span class="site-pill site-b">B</span><span><b>EAST YARD</b><small id="siteBStatus">UNSECURED</small></span></div></div>
+          </section>
+
+          <section class="panel loadout-panel">
+            <div class="panel-head"><span class="eyebrow">LOADOUT</span><span class="cash" id="cashValue">$3,700</span></div>
+            <div class="loadout-current"><span class="weapon-symbol">⌁</span><span><b id="loadoutWeapon">SERVICE PISTOL</b><small>PRIMARY SLOT</small></span><span class="loadout-count" id="loadoutAmmo">12</span></div>
+            <div class="shop-list">
+              <button class="shop-item" data-buy="rifle"><span class="shop-icon">╱</span><span><b>Assault rifle</b><small>30 / 90 · full auto</small></span><strong>$1,800</strong></button>
+              <button class="shop-item" data-buy="armor"><span class="shop-icon armor-shop">⬟</span><span><b>Body armor</b><small>+50 armor points</small></span><strong>$650</strong></button>
+              <button class="shop-item" data-buy="smoke"><span class="shop-icon smoke-shop">◌</span><span><b>Smoke grenade</b><small>Obscures sight lines</small></span><strong>$300</strong></button>
+            </div>
+            <div class="buy-note" id="buyNote">Purchases are available during the buy phase.</div>
+          </section>
+        </aside>
+      </section>
+
+      <section class="bottom-row">
+        <div class="roster panel"><div class="panel-head"><span class="eyebrow">HOSTILE ROSTER</span><span id="hostileCount">03 ACTIVE</span></div><div class="roster-slots" id="rosterSlots"></div></div>
+        <div class="controls panel"><span class="eyebrow">FIELD CONTROLS</span><div class="control-grid"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE</span><span><kbd>R</kbd> RELOAD</span><span><kbd>E</kbd> PLANT / INTERACT</span><span><kbd>G</kbd> THROW SMOKE <b id="smokeCount">0</b></span><span><kbd>B</kbd> BUY MENU</span><span><kbd>CLICK</kbd> FIRE</span></div></div>
+      </section>
+      <footer class="page-footer"><span>DUSTLINE DRILL · LOCAL PROTOTYPE</span><span>OBJECTIVE MODE <i></i> BUILD 0.1</span></footer>
+    </main>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
