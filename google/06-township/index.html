@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e9f5eb">
+  <link rel="icon" href="data:,">
+  <title>Township — Sunnybrook</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#town" aria-label="Township home"><span class="brand-mark">T</span><span>TOWNSHIP</span></a>
+      <div class="mayor"><span class="mayor-avatar">M</span><span><small>MAYOR</small><strong id="level-label">Level 3</strong></span></div>
+      <div class="resources" aria-label="Town resources">
+        <span class="resource-pill coin-pill"><b class="resource-icon">¢</b><span id="coins-label">0</span><button data-action="earn-coins" aria-label="Get demo coins">+</button></span>
+        <span class="resource-pill cash-pill"><b class="resource-icon">$</b><span id="cash-label">0</span></span>
+      </div>
+    </header>
+    <main>
+      <section class="welcome-bar">
+        <div><span class="eyebrow">YOUR LITTLE CORNER OF THE WORLD</span><h1 id="screen-title">Sunnybrook</h1><p id="screen-subtitle">A little growing town, made by you.</p></div>
+        <div class="weather-chip"><span class="sun">☀</span><span>Sunny<br><small>Offline ready</small></span></div>
+      </section>
+      <div class="progress-line"><span id="xp-label">0 / 100 XP</span><div class="xp-track"><span id="xp-fill"></span></div><span id="population-label">Pop. 84</span></div>
+      <nav class="section-tabs" aria-label="Town activities">
+        <button class="tab active" data-view="town"><span>⌂</span>Town</button>
+        <button class="tab" data-view="farm"><span>♧</span>Farm</button>
+        <button class="tab" data-view="factory"><span>▤</span>Factory</button>
+        <button class="tab" data-view="orders"><span>▣</span>Orders</button>
+        <button class="tab" data-view="match"><span>✦</span>Match-3</button>
+      </nav>
+      <section id="screen" class="screen" aria-live="polite"></section>
+    </main>
+    <footer class="footer-note"><span>⛅</span> Your town keeps growing while you’re away.</footer>
+  </div>
+  <nav class="mobile-nav" aria-label="Quick navigation">
+    <button data-view="town" class="active"><span>⌂</span>Town</button>
+    <button data-view="farm"><span>♧</span>Farm</button>
+    <button data-view="factory"><span>▤</span>Make</button>
+    <button data-view="orders"><span>▣</span>Orders</button>
+    <button data-view="match"><span>✦</span>Play</button>
+  </nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
