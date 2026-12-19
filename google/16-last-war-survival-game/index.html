@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#152326">
+  <meta name="description" content="A local shelter-command prototype with a three-lane zombie sortie and survivor strategy hub.">
+  <title>Last War:Survival Game — Shelter Command</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#base" aria-label="Shelter Command home">
+        <span class="brand-mark" aria-hidden="true"><i></i><b></b></span>
+        <span class="brand-words"><strong>LAST WAR</strong><small>SHELTER COMMAND · 016</small></span>
+      </a>
+      <div class="resource-strip" aria-label="Shelter resources">
+        <div class="resource"><span class="res-glyph food">▤</span><span><small>RATIONS</small><b id="food-count">90</b></span></div>
+        <div class="resource"><span class="res-glyph fuel">⌁</span><span><small>FUEL</small><b id="fuel-count">36</b></span></div>
+        <div class="resource"><span class="res-glyph alloy">⬡</span><span><small>ALLOY</small><b id="alloy-count">60</b></span></div>
+        <div class="resource"><span class="res-glyph signal">⌖</span><span><small>INTEL</small><b id="intel-count">5</b></span></div>
+      </div>
+      <button class="profile-chip" id="profile-button" title="Local command profile"><span class="profile-avatar">S</span><span><small>COMMANDER</small><b>FIELD LEAD</b></span><span class="profile-rank">01</span></button>
+    </header>
+
+    <nav class="main-nav" aria-label="Shelter sections">
+      <button class="nav-tab active" data-screen="base"><span>▦</span> SHELTER</button>
+      <button class="nav-tab" data-screen="sortie"><span>➤</span> SORTIE <i class="nav-alert" id="sortie-alert"></i></button>
+      <button class="nav-tab" data-screen="heroes"><span>♙</span> ROSTER</button>
+      <button class="nav-tab" data-screen="alliance"><span>◎</span> ALLIANCE</button>
+      <span class="nav-season">LOCAL FIELD SIM · DAY <b id="day-label">01</b></span>
+    </nav>
+
+    <main class="main-content">
+      <section class="screen active" id="screen-base" aria-labelledby="base-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">NORTH AMERICAN SECTOR · OUTPOST 016</p><h1 id="base-title">Shelter Command</h1></div>
+          <button class="quiet-button" id="daily-button"><span>✦</span> CLAIM DAILY CRATE</button>
+        </div>
+        <div class="base-layout">
+          <div class="base-main">
+            <section class="base-scene" aria-label="Illustrated survivor shelter">
+              <div class="scene-skyline" aria-hidden="true">
+                <div class="moon"></div><div class="radio-mast"><i></i></div>
+                <div class="distant-hill hill-a"></div><div class="distant-hill hill-b"></div>
+                <div class="fence fence-a"></div><div class="fence fence-b"></div>
+                <div class="building command-building"><i class="roof"></i><b>HQ</b><span></span></div>
+                <div class="building grow-building"><i class="roof"></i><b>GROW</b><span></span></div>
+                <div class="building power-building"><i class="roof"></i><b>GEN</b><span></span></div>
+                <div class="building barracks-building"><i class="roof"></i><b>ARMORY</b><span></span></div>
+                <div class="watch-tower"><i></i></div>
+                <div class="road"></div>
+                <div class="survivor survivor-one"><i></i><b></b></div><div class="survivor survivor-two"><i></i><b></b></div>
+                <div class="scene-signal"><i></i><span>RADIO LINK · SECURE</span></div>
+              </div>
+              <div class="scene-caption"><span class="live-dot"></span><b>OUTPOST 016</b><span>·</span><span>WIND IS CLEAR</span><span class="caption-spacer"></span><span class="power-score">⟡ <b id="power-count">342</b> POWER</span></div>
+            </section>
+
+            <section class="sortie-prompt">
+              <div class="prompt-icon">➤</div>
+              <div class="prompt-copy"><small class="eyebrow">SCOUT ROUTE · 03 LANES</small><h2>Clear the access road</h2><p>Dodge barricades, fire on the infected, and bring useful supplies home.</p></div>
+              <div class="prompt-right"><span class="reward-preview">FIELD PAYOUT <b>+ RATIONS · ALLOY · INTEL</b></span><button class="primary-button" data-action="go-sortie">DEPLOY <span>↗</span></button></div>
+            </section>
+
+            <section class="building-section">
+              <div class="subhead"><div><p class="eyebrow">SHELTER DEVELOPMENT</p><h2>Expand the perimeter</h2></div><span class="subhead-note">Spend supplies · improve your next sortie</span></div>
+              <div class="building-grid">
+                <article class="building-card" data-building="command"><div class="building-art art-command"><span>⌂</span></div><div class="building-info"><div class="card-top"><b>Command Post</b><span class="level-chip" id="level-command">LV 1</span></div><p>Each upgrade adds 8 starting squad HP.</p><div class="building-foot"><span class="cost-label" id="cost-command">⬡ 40 · ▤ 30</span><button class="upgrade-button" data-action="upgrade" data-building="command">UPGRADE</button></div></div></article>
+                <article class="building-card" data-building="farm"><div class="building-art art-farm"><span>▤</span></div><div class="building-info"><div class="card-top"><b>Ration Garden</b><span class="level-chip" id="level-farm">LV 1</span></div><p>Each upgrade adds 10 rations to the daily crate.</p><div class="building-foot"><span class="cost-label" id="cost-farm">⬡ 25 · ⌁ 15</span><button class="upgrade-button" data-action="upgrade" data-building="farm">UPGRADE</button></div></div></article>
+                <article class="building-card" data-building="generator"><div class="building-art art-generator"><span>ϟ</span></div><div class="building-info"><div class="card-top"><b>Generator</b><span class="level-chip" id="level-generator">LV 1</span></div><p>Each upgrade adds 4 crate fuel and 2 patrol fuel.</p><div class="building-foot"><span class="cost-label" id="cost-generator">⬡ 30 · ▤ 10</span><button class="upgrade-button" data-action="upgrade" data-building="generator">UPGRADE</button></div></div></article>
+                <article class="building-card" data-building="barracks"><div class="building-art art-barracks"><span>✣</span></div><div class="building-info"><div class="card-top"><b>Training Yard</b><span class="level-chip" id="level-barracks">LV 1</span></div><p>Each upgrade adds 0.25 damage per shot.</p><div class="building-foot"><span class="cost-label" id="cost-barracks">⬡ 35 · ⌁ 20</span><button class="upgrade-button" data-action="upgrade" data-building="barracks">UPGRADE</button></div></div></article>
+              </div>
+            </section>
+          </div>
+          <aside class="command-rail">
+            <section class="rail-card task-card"><div class="rail-heading"><span class="rail-symbol">☷</span><div><small class="eyebrow">STARTER ORDERS</small><h2>Field checklist</h2></div><span class="task-day">01</span></div><div class="task-line"><span class="task-check" id="task-sortie-check">1</span><div><b>Run a supply patrol</b><small>Complete a lane sortie</small></div><span class="task-reward">+2 ⌖</span></div><div class="task-line"><span class="task-check" id="task-upgrade-check">2</span><div><b>Improve the shelter</b><small>Upgrade any building</small></div><span class="task-reward">+12 ⬡</span></div><div class="task-progress"><span id="task-progress-text">0 / 2 ORDERS</span><div class="progress-track"><i id="task-progress-bar"></i></div></div><button class="rail-action" id="orders-button">VIEW ORDERS <span>→</span></button></section>
+            <section class="rail-card squad-card"><div class="rail-heading"><span class="rail-symbol squad-symbol">♙</span><div><small class="eyebrow">FIELD SQUAD</small><h2 id="squad-title">Mara's Vanguard</h2></div></div><div class="mini-squad"><span class="mini-hero hero-mara">MW</span><span class="mini-hero hero-lock">+</span><span class="mini-hero hero-lock">+</span><div><b id="squad-strength">342</b><small>FORMATION POWER</small></div></div><div class="division-note"><span class="division-badge">V</span><span><b>Vanguard division</b><small>Lead hero · level <span id="hero-level">1</span></small></span><button class="text-link" data-action="go-heroes">ROSTER</button></div></section>
+            <div class="field-note"><span>!</span><p><b>Field note</b><br>One focused squad and a steady alliance can make early patrols safer.</p></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-sortie" aria-labelledby="sortie-title">
+        <div class="section-heading sortie-heading"><div><p class="eyebrow">FIELD OPERATION · ACCESS ROAD 03</p><h1 id="sortie-title">Supply Patrol</h1></div><div class="operation-stamp"><span class="live-dot"></span> <b id="run-status" role="status">READY FOR DEPLOYMENT</b></div></div>
+        <div class="sortie-layout">
+          <div class="sortie-main">
+            <section class="run-card">
+              <div class="run-hud"><div><small>ELAPSED</small><b id="run-time">00:00</b></div><div><small>INFECTED</small><b id="run-kills">0</b></div><div><small>SQUAD HP</small><b id="run-health">100%</b></div><div class="run-objective"><small>OBJECTIVE</small><b id="run-objective">REACH THE EVAC POINT</b></div></div>
+              <div class="canvas-wrap"><canvas id="run-canvas" width="960" height="480" tabindex="0" aria-keyshortcuts="ArrowLeft ArrowRight A D Space Escape" aria-label="Three lane zombie survival route. Left and right arrows or A and D change lanes; hold Space to shoot; Escape pauses.">Three lane patrol: use the movement and fire controls below.</canvas>
+                <div class="run-overlay" id="run-overlay"><div class="overlay-mark">➤</div><p class="eyebrow">QUICK SURVIVAL CHALLENGE</p><h2 id="overlay-title">The road is not clear.</h2><p id="overlay-copy">Shift between three lanes, avoid barricades, and hold fire when the infected close in.</p><button class="primary-button" id="run-start">START PATROL <span>↗</span></button></div>
+              </div>
+              <div class="run-controls"><div class="lane-pad"><span class="control-caption">MOVE LANES</span><button id="lane-left" aria-label="Move to left lane" aria-keyshortcuts="ArrowLeft A">←</button><button id="lane-right" aria-label="Move to right lane" aria-keyshortcuts="ArrowRight D">→</button></div><div class="control-hints"><kbd>A</kbd><kbd>D</kbd><span>CHANGE LANE</span><kbd>SPACE</kbd><span>FIRE</span></div><button class="fire-control" id="fire-control" aria-label="Hold to fire" aria-keyshortcuts="Space" aria-pressed="false" disabled><span>✹</span><b>HOLD TO FIRE</b></button></div>
+            </section>
+            <div class="patrol-actions"><span>FREE DEPLOYMENT · 30 SECOND ROUTE</span><button class="quiet-button" id="run-pause" disabled>PAUSE</button><button class="quiet-button" id="run-recall" disabled>RECALL</button></div>
+            <div class="result-banner" id="result-banner" role="status" hidden><span class="result-icon">✦</span><span><b id="result-title">Patrol complete</b><small id="result-copy">Supplies returned to the shelter.</small></span><button class="quiet-button" id="return-base">RETURN TO SHELTER</button></div>
+          </div>
+          <aside class="operation-rail">
+            <section class="rail-card deploy-card"><div class="rail-heading"><span class="rail-symbol">⌖</span><div><small class="eyebrow">DEPLOYMENT DETAIL</small><h2>Access Road 03</h2></div></div><div class="route-mini"><span class="route-line"></span><i class="route-point point-one">01</i><i class="route-point point-two">02</i><i class="route-point point-three">EVAC</i></div><div class="route-meta"><div><small>THREAT</small><b><i class="threat-dot"></i><i class="threat-dot"></i><i class="threat-dot faint"></i> MODERATE</b></div><div><small>EST. DURATION</small><b>~ 30 SEC</b></div></div><div class="deploy-hero"><div class="mini-hero hero-mara">MW</div><div><small>LEAD SURVIVOR</small><b id="deploy-hero-name">Mara Ward</b></div><button class="text-link" data-action="go-heroes">CHANGE</button></div></section>
+            <section class="rail-card controls-card"><div class="rail-heading"><span class="rail-symbol">⌨</span><div><small class="eyebrow">FIELD CONTROLS</small><h2>Stay mobile</h2></div></div><p>Infected advance in their lane. Hold fire to shoot zombies in your lane. Dodge striped barriers and collect gold supply boxes. Escape pauses; tapping the road selects a lane.</p><div class="control-row"><kbd>←</kbd><kbd>→</kbd><span>Switch between the three roads.</span></div><div class="control-row"><kbd>SPACE</kbd><span>Hold to fire at infected in your lane.</span></div></section>
+            <p class="prototype-tag">LOCAL PRACTICE RUN · NO NETWORK MATCH</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-heroes" aria-labelledby="heroes-title">
+        <div class="section-heading"><div><p class="eyebrow">SURVIVOR ROSTER · THREE DIVISIONS</p><h1 id="heroes-title">Choose your lead</h1></div><span class="intel-display">⌖ <b id="roster-intel">5</b> INTEL</span></div>
+        <div class="heroes-intro"><div class="hero-portrait portrait-main"><span class="portrait-sigil">MW</span></div><div><small class="eyebrow">CURRENT FIELD LEAD</small><h2 id="selected-hero-title">Mara Ward</h2><p id="selected-hero-description">A steady Vanguard who braces the team before a hard push.</p><div class="hero-tags"><span id="selected-branch">VANGUARD</span><span>LEVEL <b id="selected-level">1</b></span><span id="selected-skill">FIELD BARRIER</span></div></div><button class="quiet-button" id="train-hero">TRAIN LEAD · 18 ⬡</button></div>
+        <div class="roster-grid" id="roster-grid"></div>
+        <div class="division-strip"><span>DIVISION MIX</span><i>VANGUARD</i><b>→</b><i>STRIKE</i><b>→</b><i>SUPPORT</i><small>Demo branch labels</small></div>
+      </section>
+
+      <section class="screen" id="screen-alliance" aria-labelledby="alliance-title">
+        <div class="section-heading"><div><p class="eyebrow">REGIONAL COALITION · LOCAL SIMULATION</p><h1 id="alliance-title">Alliance relay</h1></div><span class="alliance-status" id="alliance-status">NO ALLIANCE</span></div>
+        <div class="alliance-layout"><section class="alliance-banner"><div class="alliance-emblem">◎</div><div><small class="eyebrow">INVITATION · REGION 016</small><h2 id="alliance-name">Dawn Watch</h2><p>Share a supply plan and coordinate a joint defense against the infected.</p></div><button class="primary-button" id="alliance-button">JOIN RELAY <span>↗</span></button><div class="alliance-stats"><div><small>MEMBERS</small><b>8 / 20</b></div><div><small>READINESS</small><b>72%</b></div><div><small>DAILY SUPPORT</small><b>AVAILABLE</b></div></div></section>
+          <section class="alliance-bottom"><div class="rail-card roster-card"><div class="rail-heading"><span class="rail-symbol">♧</span><div><small class="eyebrow">FIELD CONTACTS</small><h2>Relay roster</h2></div></div><div class="contact-row"><span class="contact-avatar av-one">R</span><div><b>Rook-7</b><small>RALLY COORDINATOR</small></div><span class="online-dot">ONLINE</span></div><div class="contact-row"><span class="contact-avatar av-two">V</span><div><b>Vega North</b><small>SUPPLY RUNNER</small></div><span class="online-dot">ONLINE</span></div><div class="contact-row"><span class="contact-avatar av-three">K</span><div><b>Kestrel</b><small>DEFENSE LEAD</small></div><span class="offline-dot">ON PATROL</span></div></div>
+            <div class="rail-card alliance-task"><div class="rail-heading"><span class="rail-symbol">✦</span><div><small class="eyebrow">COALITION REQUEST</small><h2>Reinforce the north gate</h2></div></div><p>Contribute 10 alloy for 600 local defense stores. Filling the meter grants 15 HP on the next patrol. The initial 4,200 stores are staged progress.</p><div class="alliance-progress"><i id="alliance-progress-bar"></i></div><div class="alliance-progress-label"><span>DEFENSE STORES</span><b id="alliance-progress-text">4,200 / 6,000</b></div><button class="rail-action" id="donate-button">CONTRIBUTE · 10 ⬡ <span>→</span></button></div>
+          </section>
+          <p class="alliance-note">This screen demonstrates alliance-style goals with simulated contacts. It does not connect to other players or a live server.</p>
+        </div>
+      </section>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+    <footer class="site-footer"><span>LAST WAR: SURVIVAL GAME · GOOGLE PLAY PROTOTYPE</span><span>ORIGINAL LOCAL DEMO · NO OFFICIAL ART OR NETWORK SERVICE</span></footer>
+  </div>
+</body>
+</html>
