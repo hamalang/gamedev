@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111820">
+  <title>Total Battle · Crownfall Orders</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="sigil">TB</span><div><p class="eyebrow">THE NORTHERN MARCHES · LOCAL KINGDOM</p><h1>TOTAL <span>BATTLE</span></h1></div></div>
+      <div class="realm-state"><i></i> CROWN OF ASH · SEASON 04</div>
+    </header>
+
+    <section class="resource-bar" aria-label="Kingdom resources">
+      <div class="resource"><span class="res-icon food">◆</span><div><small>FOOD</small><b id="food">420</b></div></div>
+      <div class="resource"><span class="res-icon wood">▰</span><div><small>WOOD</small><b id="wood">360</b></div></div>
+      <div class="resource"><span class="res-icon stone">⬟</span><div><small>STONE</small><b id="stone">280</b></div></div>
+      <div class="resource"><span class="res-icon gold">✦</span><div><small>GOLD</small><b id="gold">180</b></div></div>
+      <div class="resource power-resource"><span class="res-icon power">⚔</span><div><small>MIGHT</small><b id="might">680</b></div></div>
+      <button class="collect-button" id="collect-resources" aria-label="Collect kingdom production">COLLECT <span>＋</span></button>
+    </section>
+
+    <nav class="tabs" aria-label="Kingdom navigation">
+      <button class="tab active" data-view="city-view"><span>♜</span> CITADEL</button>
+      <button class="tab" data-view="map-view"><span>⌖</span> WORLD MAP</button>
+      <button class="tab" data-view="captains-view"><span>♙</span> CAPTAINS</button>
+      <button class="tab" data-view="clan-view"><span>⚑</span> CLAN</button>
+    </nav>
+
+    <section class="view active" id="city-view" aria-label="Citadel view">
+      <div class="city-layout">
+        <div class="main-column">
+          <section class="city-banner">
+            <div class="castle-scene" aria-hidden="true">
+              <div class="moon"></div><div class="mountains"></div>
+              <div class="castle"><i class="tower tower-left"></i><i class="tower tower-mid"></i><i class="tower tower-right"></i><b>✦</b><span></span></div>
+              <div class="banner-ground"></div>
+            </div>
+            <div class="city-info"><p class="eyebrow">YOUR CAPITAL</p><h2>Ironvale Keep</h2><p id="city-caption">A stone road leads north toward the old crypts.</p><div class="city-pills"><span>LEVEL <b id="city-level">3</b></span><span>GARRISON <b id="garrison">46</b></span><span>CLAN <b>ASHEN OAK</b></span></div></div>
+          </section>
+
+          <div class="section-head"><div><p class="eyebrow">BUILD YOUR STRONGHOLD</p><h2>Citadel buildings</h2></div><span class="queue-badge" id="queue-badge">QUEUE OPEN</span></div>
+          <div class="building-grid" id="building-grid"></div>
+
+          <div class="lower-grid">
+            <section class="panel training-panel">
+              <div class="panel-head"><div><p class="eyebrow">MILITARY YARD</p><h3>Raise a company</h3></div><span class="panel-symbol">⚔</span></div>
+              <p class="panel-copy">Guardsmen hold the line; catapults break a monster's guard.</p>
+              <div class="unit-row"><span class="unit-icon guard-icon">♟</span><span><b>Guardsmen</b><small id="guard-count">32 ready</small></span><button id="train-guards">TRAIN 8 <small>60 food</small></button></div>
+              <div class="unit-row"><span class="unit-icon catapult-icon">♜</span><span><b>Catapults</b><small id="catapult-count">14 ready</small></span><button id="train-catapults">TRAIN 2 <small>45 wood</small></button></div>
+              <div class="queue-note" id="training-status">Training yard ready.</div>
+            </section>
+            <section class="panel research-panel">
+              <div class="panel-head"><div><p class="eyebrow">WAR COLLEGE</p><h3>Field doctrine</h3></div><span class="panel-symbol">⌘</span></div>
+              <div class="research-card"><span class="research-mark">✧</span><div><b id="research-title">Marching Orders</b><small>Raise expedition strength</small><div class="meter"><i id="research-meter"></i></div></div></div>
+              <button class="research-button" id="research-button">STUDY DOCTRINE <small>70 gold</small></button>
+              <div class="queue-note" id="research-status">No doctrine in progress.</div>
+            </section>
+          </div>
+        </div>
+
+        <aside class="side-column">
+          <section class="panel orders-panel"><div class="panel-head"><div><p class="eyebrow">THE REGENT'S ORDERS</p><h3>Campaign steps</h3></div><span class="order-count" id="order-count">0 / 3</span></div><div id="orders-list" class="orders-list"></div><div class="order-reward">REWARD <b>+90 food</b><span>✦</span></div></section>
+          <section class="panel captain-summary"><div class="panel-head"><div><p class="eyebrow">FIELD COMMAND</p><h3 id="featured-captain">Captain Elowen</h3></div><span class="captain-mark" id="featured-mark">E</span></div><p id="captain-summary-copy">A measured hand for a long march.</p><button class="text-action" data-go="captains-view">VIEW CAPTAINS <span>→</span></button></section>
+          <section class="panel dispatch-card"><p class="eyebrow">OPEN WORLD</p><h3>Scouts found movement</h3><p>Fresh tracks cross the northern road. Send a company to investigate.</p><button class="map-link" data-go="map-view">OPEN WORLD MAP <span>↗</span></button></section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="map-view" aria-label="World map" hidden>
+      <div class="view-title"><div><p class="eyebrow">EXPLORE THE NORTHERN MARCHES</p><h2>World map</h2><p>Choose a mine, crypt, monster camp, or abandoned fort.</p></div><span class="map-legend-chip"><i></i> LOCAL EXPEDITION</span></div>
+      <div class="map-layout">
+        <section class="map-board panel"><div class="map-top"><span>IRONVALE KINGDOM · COORDINATES 12:08</span><span>WEATHER <b>OVERCAST</b></span></div><div class="world-map" id="world-map" aria-label="Select a point of interest on the world map"></div><div class="map-legend"><span><i class="legend-home"></i> Capital</span><span><i class="legend-resource"></i> Resource</span><span><i class="legend-monster"></i> Monster</span><span><i class="legend-ruin"></i> Ancient site</span></div></section>
+        <aside class="map-sidebar">
+          <section class="panel target-panel"><p class="eyebrow">SELECTED DESTINATION</p><div class="target-heading"><span class="target-icon" id="target-icon">⌖</span><div><h3 id="target-name">Choose a map location</h3><small id="target-kind">SCOUT REPORT</small></div></div><p id="target-description">Select a marked location to read the scout report.</p><div class="target-reward" id="target-reward"><span>Potential haul</span><b>—</b></div>
+            <label class="field-label" for="march-captain">CAPTAIN</label><select id="march-captain"></select>
+            <label class="field-label" for="march-size">EXPEDITION FORCE</label><select id="march-size"><option value="small">Vanguard · 8 guards</option><option value="balanced">Company · 16 guards, 4 catapults</option><option value="heavy">Warband · 24 guards, 8 catapults</option></select>
+            <button class="send-march" id="send-march" disabled>SEND EXPEDITION <span>➤</span></button><small class="march-hint" id="march-hint">A destination must be selected.</small>
+          </section>
+          <section class="panel march-panel"><div class="panel-head"><div><p class="eyebrow">FIELD REPORTS</p><h3>Active expeditions</h3></div><span class="active-march-count" id="active-march-count">0 / 2</span></div><div id="march-list" class="march-list"><p class="empty-state">No expeditions underway.</p></div></section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="captains-view" aria-label="Captains and heroes" hidden>
+      <div class="view-title"><div><p class="eyebrow">LEADERS OF THE NORTHERN MARCHES</p><h2>Captains &amp; heroes</h2><p>Choose a field commander. Their local might adds to every expedition.</p></div><div class="captain-power"><small>COMMAND MIGHT</small><b id="captain-might">0</b></div></div>
+      <div class="captain-grid" id="captain-grid"></div>
+      <section class="panel captain-detail"><div><p class="eyebrow">SELECTED COMMANDER</p><h3 id="captain-detail-name">Captain Elowen</h3><p id="captain-detail-copy">A measured hand for a long march.</p></div><div class="captain-detail-stats"><span>LEVEL <b id="captain-level">1</b></span><span>SKILL <b id="captain-skill">Trail Sense</b></span><span>MIGHT <b id="captain-detail-might">140</b></span></div><button id="train-captain">TRAIN CAPTAIN <small>50 gold</small></button></section>
+      <p class="notice">Captain names, abilities, strength, and training costs are original local prototype values.</p>
+    </section>
+
+    <section class="view" id="clan-view" aria-label="Clan hall" hidden>
+      <div class="view-title"><div><p class="eyebrow">ALLIES ACROSS THE KINGDOMS</p><h2>Ashen Oak clan</h2><p>Practice the cooperation loop with local, simulated allies.</p></div><div class="clan-crest">⚑</div></div>
+      <div class="clan-layout">
+        <section class="panel clan-goal"><p class="eyebrow">SHARED OBJECTIVE</p><h3>Secure the old road</h3><p>Contribute supplies toward a joint scout expedition.</p><div class="clan-progress-row"><div class="meter"><i id="clan-meter"></i></div><b id="clan-progress">0 / 500</b></div><button class="contribute-button" id="clan-contribute">CONTRIBUTE 80 FOOD</button></section>
+        <section class="panel clan-roster"><div class="panel-head"><div><p class="eyebrow">LOCAL COMPANY</p><h3>Clan members</h3></div><span class="member-online">4 ONLINE</span></div><div class="member"><i class="member-badge you">Y</i><span><b>You · Ironvale</b><small>Marshal · active now</small></span><strong id="clan-player-might">680 <small>MIGHT</small></strong></div><div class="member"><i class="member-badge">K</i><span><b>Kara of Frostmere</b><small>Quartermaster · online</small></span><strong>840 <small>MIGHT</small></strong></div><div class="member"><i class="member-badge">D</i><span><b>Dain Stoneward</b><small>Scout · online</small></span><strong>730 <small>MIGHT</small></strong></div><div class="member"><i class="member-badge">S</i><span><b>Sable Venn</b><small>Captain · online</small></span><strong>910 <small>MIGHT</small></strong></div></section>
+        <section class="panel clan-chat"><div class="panel-head"><div><p class="eyebrow">CLAN SIGNALS</p><h3>Campfire notes</h3></div><span class="local-chip">LOCAL</span></div><div class="chat-log" id="chat-log"></div><form class="chat-form" id="chat-form"><input id="chat-input" maxlength="100" placeholder="Write a note to your clan…" aria-label="Clan note"><button type="submit">POST</button></form><small class="chat-note">Messages are saved in this browser and are not sent to other players.</small></section>
+      </div>
+    </section>
+
+    <footer class="footer"><span>TOTAL BATTLE · CROWNFALL ORDERS</span><span>INDEPENDENT LOCAL STRATEGY PROTOTYPE</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close">×</button><p class="eyebrow">REGENT'S FIELD NOTE</p><h2 id="modal-title">A new order</h2><p id="modal-copy"></p></section></div>
+  <script src="game.js"></script>
+</body>
+</html>
