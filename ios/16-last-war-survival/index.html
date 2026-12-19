@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#202b25">
+  <meta name="description" content="A local shelter strategy and lane-run survival prototype.">
+  <title>Last War: Survival — Shelter 07</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#shelter" aria-label="Shelter 07 command home">
+        <span class="brand-mark" aria-hidden="true"><i></i><b>07</b></span>
+        <span class="brand-copy"><small>LAST WAR · LOCAL COMMAND</small><strong>SHELTER <em>07</em></strong></span>
+      </a>
+      <div class="resource-bar" aria-label="Shelter resources">
+        <div class="resource resource-fuel"><span aria-hidden="true">◈</span><small>FUEL</small><b id="fuel-value">90</b><i>+</i></div>
+        <div class="resource resource-food"><span aria-hidden="true">▤</span><small>RATIONS</small><b id="food-value">105</b><i>+</i></div>
+        <div class="resource resource-parts"><span aria-hidden="true">⬡</span><small>PARTS</small><b id="parts-value">72</b><i>+</i></div>
+      </div>
+      <button class="profile-button" id="commander-button" aria-label="Commander profile"><span class="profile-glyph">N</span><span><small>COMMANDER</small><b>NOVA</b></span><i>⌄</i></button>
+    </header>
+
+    <nav class="primary-nav" aria-label="Command sections">
+      <button class="nav-tab active" data-view="shelter-view"><span>⌂</span><b>SHELTER</b></button>
+      <button class="nav-tab" data-view="heroes-view"><span>✦</span><b>HEROES</b></button>
+      <button class="nav-tab" data-view="alliance-view"><span>◉</span><b>COALITION</b></button>
+      <span class="nav-spacer"></span><span class="sector-status"><i></i> SECTOR 07 · SAFE</span>
+    </nav>
+
+    <main id="main-content">
+      <section class="view shelter-view" id="shelter-view" aria-labelledby="shelter-title">
+        <div class="command-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> SURVIVAL NETWORK · DAY <b id="day-value">01</b></p><h1 id="shelter-title">Build a place to <em>hold on.</em></h1><p class="subhead">Every supply run brings the shelter one step closer to tomorrow.</p></div>
+          <div class="signal-card"><span class="signal-orbit">⌁</span><span><small>FIELD SIGNAL</small><b id="signal-text">Road clear, for now.</b></span><span class="signal-bars"><i></i><i></i><i></i><i></i></span></div>
+        </div>
+
+        <div class="shelter-layout">
+          <section class="base-panel panel">
+            <div class="panel-heading"><div><p class="eyebrow">YOUR OUTPOST · ZONE 07</p><h2>Safehouse <span id="hq-level">01</span></h2></div><span class="safe-badge"><i></i> SHELTER SECURE</span></div>
+            <div class="base-art" role="img" aria-label="Original illustrated survivor shelter in a green valley">
+              <svg viewBox="0 0 920 310" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs><linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#c6d4b7"/><stop offset="1" stop-color="#f1e5c7"/></linearGradient><linearGradient id="hill" x1="0" x2="1"><stop stop-color="#76876a"/><stop offset="1" stop-color="#415b48"/></linearGradient></defs>
+                <rect width="920" height="310" fill="url(#sky)"/><circle cx="747" cy="58" r="30" fill="#e7bd69" opacity=".8"/>
+                <path d="M0 148 122 83 232 147 358 69 510 154 637 77 785 150 920 91v219H0Z" fill="#87917a" opacity=".72"/><path d="M0 192q174-67 350-9t310-4q130-34 260 10v121H0Z" fill="url(#hill)"/><path d="M0 232q182-33 353 10t324-15q133-24 243 15v68H0Z" fill="#314f40"/>
+                <path d="M0 265q158-22 289 2t279-9q178-21 352 14v38H0Z" fill="#ad986d"/>
+                <g stroke="#33483c" stroke-width="5" stroke-linejoin="round"><path d="M326 218h266v75H326z" fill="#bdc1a3"/><path d="M306 220 457 154l153 66z" fill="#685f4d"/><path d="M433 194h43v99h-43z" fill="#816e54"/><path d="M349 237h38v26h-38zM528 237h38v26h-38z" fill="#cae0c2"/><path d="M606 246h89v47h-89z" fill="#8b8067"/><path d="M594 246 650 217l58 29z" fill="#5c5949"/></g>
+                <g fill="#d3be8e" stroke="#394b3d" stroke-width="4"><path d="M177 256h90v38h-90z"/><path d="M164 256 220 228l57 28z"/></g>
+                <g fill="#263b31"><path d="M68 217 83 171l15 46h-9v56H77v-56zM759 213l18-57 18 57h-11v61h-14v-61zM849 228l13-42 14 42h-8v49h-11v-49z"/></g>
+                <g stroke="#f3e9cb" stroke-width="4" opacity=".7"><path d="M100 293h133M278 287h86M693 295h122"/></g>
+              </svg>
+              <div class="art-label"><span>⌖</span> VALLEY SHELTER <b>07</b></div>
+              <div class="art-weather">☼ &nbsp; CLEAR VISIBILITY</div>
+            </div>
+            <div class="base-caption"><div><span class="mini-seal">07</span><span><small>COMMAND POST</small><b>Hope is built one day at a time.</b></span></div><span class="people-count"><i>●</i> <b id="survivor-count">26</b> SURVIVORS</span></div>
+            <div class="building-grid" id="building-grid" aria-label="Shelter buildings"></div>
+          </section>
+
+          <aside class="right-rail">
+            <section class="dispatch-card panel">
+              <div class="dispatch-top"><span class="dispatch-icon">↗</span><span class="eyebrow">SCOUT REPORT · 04 MIN AGO</span><span class="live-tag">NEW</span></div>
+              <p class="eyebrow">SUPPLY OPERATION · 01</p><h2>Take the old road.</h2><p class="dispatch-copy">Zombies have spilled across the supply route. Pick a lane, avoid the debris, and bring useful stores home.</p>
+              <div class="operation-stats"><div><span>ROUTE</span><b>8 sectors</b></div><div><span>THREAT</span><b class="threat">ELEVATED</b></div><div><span>REWARD</span><b>Supplies</b></div></div>
+              <div class="dispatch-squad"><div class="squad-portraits"><span id="dispatch-portrait">N</span><i>+</i><span class="squad-count" id="dispatch-squad-count">05</span></div><div><small>YOUR ROAD CREW</small><b id="dispatch-hero-name">Nova · Pathfinder</b></div><span class="crew-bonus" id="dispatch-bonus">READY</span></div>
+              <button class="deploy-button" id="deploy-button"><span>DEPLOY TO ROAD</span><b>↗</b></button>
+              <p class="demo-note"><span>◉</span> LOCAL TRAINING SIMULATION · NO MATCHMAKING</p>
+            </section>
+            <section class="coalition-teaser panel"><div class="teaser-mark">◉</div><div><p class="eyebrow">COALITION RELAY</p><b>Neighbors are holding the east gate.</b><small>Contribute supplies to prepare your next road crew.</small></div><button id="relay-button" aria-label="Contribute supplies">+ <span>HELP</span></button></section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view secondary-view" id="heroes-view" hidden aria-labelledby="heroes-title">
+        <div class="secondary-heading"><p class="eyebrow"><span class="eyebrow-line"></span> COMMAND ROSTER</p><h1 id="heroes-title">A crew is stronger <em>together.</em></h1><p class="subhead">Choose a specialist to lead the next supply run. Their local drill skill changes how the crew handles the road.</p></div>
+        <div class="hero-roster" id="hero-roster"></div>
+        <section class="branch-note panel"><span class="branch-icon">⌘</span><p><b>Three branches. One road home.</b><br>The listing describes heroes with different skills across three military branches. These original demo specialists express the idea; exact hero names, roster, and branch balance are not provided in the supplied snapshot.</p></section>
+      </section>
+
+      <section class="view secondary-view" id="alliance-view" hidden aria-labelledby="alliance-title">
+        <div class="secondary-heading"><p class="eyebrow"><span class="eyebrow-line"></span> COMMUNITY RADIO · LOCAL DEMO</p><h1 id="alliance-title">Make room for <em>each other.</em></h1><p class="subhead">Spend 10 rations per contribution. Fill six slots to add two crew to your next supply run. All activity here is a local simulation.</p></div>
+        <div class="alliance-layout"><section class="coalition-panel panel"><div class="coalition-banner"><span>◉</span><div><small>COALITION 07 · TRAINING CELL</small><h2>Northstar Relay</h2></div><b>LOCAL</b></div><div class="coalition-progress-label"><span>COMMUNITY SUPPLY CACHE</span><b id="relay-progress-text">3 / 6 contributions</b></div><div class="progress-track"><i id="relay-progress"></i></div><div class="contributor-row"><span class="contributor active">N</span><span class="contributor">K</span><span class="contributor">J</span><span class="contributor empty">+</span><span class="contributor empty">+</span><span class="contributor empty">+</span><small>3 neighbors answered the call</small></div><button class="primary-button" id="contribute-button">CONTRIBUTE 10 RATIONS <span>↗</span></button></section><aside class="alliance-aside panel"><p class="eyebrow">RADIO LOG</p><div class="radio-line"><i></i><p><b>Northstar</b><span>East gate is clear. Save a little fuel for the return trip.</span><small>LOCAL STORY MESSAGE</small></p></div><div class="radio-line"><i></i><p><b>Field notes</b><span>Coalition rewards, message systems, and live alliance activity are not connected.</span><small>PROTOTYPE SCOPE</small></p></div></aside></div>
+      </section>
+
+      <section class="view run-view" id="run-view" hidden aria-labelledby="run-title">
+        <div class="run-heading"><div><button class="back-link" id="return-shelter">← SHELTER</button><p class="eyebrow">SUPPLY OPERATION · SECTOR <b id="run-sector">01</b> / 08</p><h1 id="run-title">The road is <em>alive.</em></h1></div><div class="run-counter"><span><small>CREW LEFT</small><b id="run-units">05</b></span><span><small>SUPPLIES FOUND</small><b id="run-haul">00</b></span></div></div>
+        <section class="road-panel panel">
+          <div class="road-topline"><span><i class="danger-dot"></i> ROAD SCAN</span><b id="road-brief">Choose the safest route through the next sector.</b><span id="road-distance">0 / 8</span></div>
+          <canvas id="road-canvas" width="1000" height="400" aria-label="Illustrated road with three lanes, zombies, obstacles and supplies"></canvas>
+          <div class="lane-grid" id="lane-grid" aria-label="Choose a road lane"></div>
+          <div class="road-message" id="road-message" role="status" aria-live="polite">Pick a lane to advance your crew by one sector.</div>
+          <div class="road-footer"><span><b>1 / 2 / 3</b> or <b>A / S / D</b> to take a lane</span><span>LOCAL DEMO RULES</span></div>
+        </section>
+      </section>
+    </main>
+    <footer class="site-footer"><span>LAST WAR: SURVIVAL · SHELTER 07</span><span>A SMALL ORIGINAL BROWSER PROTOTYPE</span><span>NO EXTERNAL ART OR SERVICES</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="result-modal" hidden><section class="result-modal panel" role="dialog" aria-modal="true" aria-labelledby="result-title"><button class="modal-close" id="modal-close" aria-label="Close result">×</button><div class="result-medal" id="result-medal">✦</div><p class="eyebrow" id="result-kicker">OPERATION COMPLETE</p><h2 id="result-title">The shelter has supplies.</h2><p id="result-copy">Your crew made it home.</p><div class="result-reward" id="result-reward"></div><button class="primary-button" id="result-continue">BACK TO SHELTER <span>↗</span></button></section></div>
+</body>
+</html>
