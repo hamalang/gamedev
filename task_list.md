@@ -2,7 +2,7 @@
 
 Source snapshot: 2026-12-18. One task per platform is developed in each batch; the batch pauses for user review before the next batch.
 Each task folder contains the matching store evidence and research profile. Tasks are ordered by the captured platform rank.
-Current batch: 15 awaiting user review (development and pushes completed on 2026-12-19; batch 14 approved on 2026-12-19).
+Current batch: 16 in progress (batch 15 approved on 2026-12-19).
 
 | Platform | Rank | Game | Task directory | Status |
 |---|---:|---|---|---|
@@ -20,8 +20,8 @@ Current batch: 15 awaiting user review (development and pushes completed on 2026
 | Steam | 12 | Warframe | steam/12-warframe | completed — batch 12 reviewed |
 | Steam | 13 | Marvel Rivals | steam/13-marvel-rivals | completed — batch 13 reviewed |
 | Steam | 14 | Call of Duty® | steam/14-call-of-duty | completed — batch 14 reviewed |
-| Steam | 15 | Slay the Spire 2 | steam/15-slay-the-spire-2 | completed — awaiting batch 15 review |
-| Steam | 16 | War Thunder | steam/16-war-thunder | queued |
+| Steam | 15 | Slay the Spire 2 | steam/15-slay-the-spire-2 | completed — batch 15 reviewed |
+| Steam | 16 | War Thunder | steam/16-war-thunder | in progress — batch 16 |
 | Steam | 17 | Apex Legends™ | steam/17-apex-legendstm | queued |
 | Steam | 18 | Overwatch® | steam/18-overwatch | queued |
 | Steam | 19 | Geometry Dash | steam/19-geometry-dash | queued |
@@ -40,8 +40,8 @@ Current batch: 15 awaiting user review (development and pushes completed on 2026
 | iOS | 12 | Township | ios/12-township | completed — batch 12 reviewed |
 | iOS | 13 | Gardenscapes | ios/13-gardenscapes | completed — batch 13 reviewed |
 | iOS | 14 | Toon Blast | ios/14-toon-blast | completed — batch 14 reviewed |
-| iOS | 15 | Free Fire: Winterlands | ios/15-free-fire-winterlands | completed — awaiting batch 15 review |
-| iOS | 16 | Last War:Survival | ios/16-last-war-survival | queued |
+| iOS | 15 | Free Fire: Winterlands | ios/15-free-fire-winterlands | completed — batch 15 reviewed |
+| iOS | 16 | Last War:Survival | ios/16-last-war-survival | in progress — batch 16 |
 | iOS | 17 | Pokémon GO | ios/17-pokemon-go | queued |
 | iOS | 18 | Genshin Impact | ios/18-genshin-impact | queued |
 | iOS | 19 | NYT Games: Wordle & Crossword | ios/19-nyt-games-wordle-crossword | queued |
@@ -60,8 +60,8 @@ Current batch: 15 awaiting user review (development and pushes completed on 2026
 | Google Play | 12 | Disney Solitaire | google/12-disney-solitaire | completed — batch 12 reviewed |
 | Google Play | 13 | Total Battle: Strategy Games | google/13-total-battle-strategy-games | completed — batch 13 reviewed |
 | Google Play | 14 | Pokémon GO | google/14-pokemon-go | completed — batch 14 reviewed |
-| Google Play | 15 | Toon Blast | google/15-toon-blast | completed — awaiting batch 15 review |
-| Google Play | 16 | Last War:Survival Game | google/16-last-war-survival-game | queued |
+| Google Play | 15 | Toon Blast | google/15-toon-blast | completed — batch 15 reviewed |
+| Google Play | 16 | Last War:Survival Game | google/16-last-war-survival-game | in progress — batch 16 |
 | Google Play | 17 | Last Z: Survival Shooter | google/17-last-z-survival-shooter | queued |
 | Google Play | 18 | Dice Dreams™️ | google/18-dice-dreamstm | queued |
 | Google Play | 19 | RAID: Shadow Legends | google/19-raid-shadow-legends | queued |
