@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#652fc0">
+  <meta name="description" content="Pop groups of colorful blocks, earn stars, and help Poppy's friends on a playful puzzle trail.">
+  <title>Pop Parade — Toon Blast prototype</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#game" aria-label="Pop Parade home">
+        <span class="brand-burst" aria-hidden="true">✦</span>
+        <span class="brand-copy"><strong>POP PARADE</strong><small>BLOCK PUZZLE CLUB</small></span>
+      </a>
+      <div class="top-actions">
+        <button class="icon-button" id="team-open" aria-label="Open team panel" title="Team">♧</button>
+        <span class="offline-pill"><i></i> OFFLINE PLAY</span>
+      </div>
+    </header>
+
+    <main id="game">
+      <section class="resource-strip" aria-label="Player resources">
+        <div class="resource-pill lives-pill"><span class="resource-icon">♥</span><span><b id="lives">5</b><small>LIVES</small></span><button id="lives-help" class="tiny-plus" aria-label="Life information">+</button></div>
+        <div class="season-mark"><span class="season-spark">✦</span><span><b>TOYBOX TRAIL</b><small>EPISODE 1 · SUNNY STREET</small></span></div>
+        <div class="resource-pill coin-pill"><span class="resource-icon">●</span><span><b id="coins">120</b><small>COINS</small></span><button id="coin-help" class="tiny-plus" aria-label="Coin information">+</button></div>
+      </section>
+
+      <div class="level-heading">
+        <button class="map-button" id="map-button"><span>‹</span> MAP</button>
+        <div class="level-ribbon"><small>PUZZLE</small><b>LEVEL <span id="level">1</span></b></div>
+        <button class="settings-button" id="sound-button" aria-pressed="false" title="Toggle sound effects">♫ <span id="sound-label">SOUND ON</span></button>
+      </div>
+
+      <section class="play-layout" aria-label="Puzzle play area">
+        <div class="board-column">
+          <section class="objective-card" aria-label="Level objectives and moves">
+            <div class="target target-berry"><span class="target-cube"><i></i></span><span class="target-copy"><small>COLLECT</small><b><span id="berry-goal">0</span><em> / <span id="berry-total">24</span></em></b></span></div>
+            <div class="target target-sky"><span class="target-cube"><i></i></span><span class="target-copy"><small>COLLECT</small><b><span id="sky-goal">0</span><em> / <span id="sky-total">20</span></em></b></span></div>
+            <div class="target target-box"><span class="box-target">▧</span><span class="target-copy"><small>OPEN BOXES</small><b><span id="box-goal">0</span><em> / <span id="box-total">4</span></em></b></span></div>
+            <div class="moves-badge"><small>MOVES</small><b id="moves">24</b></div>
+          </section>
+
+          <section class="board-frame" aria-label="Block puzzle">
+            <div class="board-topline"><span class="board-note"><span class="note-dot"></span><span id="board-message" aria-live="polite">Tap two or more touching blocks.</span></span><button id="hint-button" class="hint-button" aria-label="Show a possible group">✦</button></div>
+            <div id="board" class="board" role="grid" aria-label="Color block puzzle grid"></div>
+            <div class="board-base"><span>POP A GROUP</span><span class="base-stars">✦ ✦ ✦</span></div>
+          </section>
+
+          <section class="booster-tray" aria-label="Boosters">
+            <div class="booster-heading"><span>BOOSTERS</span><small>Tap a booster, then choose a block.</small></div>
+            <div class="booster-list">
+              <button class="booster" data-booster="rocket"><span class="booster-art rocket-art">➤</span><span><b>Rocket</b><small>clear a row</small></span><i id="rocket-count">2</i></button>
+              <button class="booster" data-booster="bomb"><span class="booster-art bomb-art">✹</span><span><b>Pop bomb</b><small>clear a burst</small></span><i id="bomb-count">1</i></button>
+              <button class="booster" data-booster="disco"><span class="booster-art disco-art">✦</span><span><b>Disco star</b><small>clear one color</small></span><i id="disco-count">1</i></button>
+            </div>
+          </section>
+        </div>
+
+        <aside class="side-column">
+          <section class="mascot-card">
+            <div class="mascot-sky"><span class="mascot-cloud cloud-left"></span><span class="mascot-cloud cloud-right"></span><span class="mascot-star star-one">✦</span><span class="mascot-star star-two">✧</span><div class="mascot-pup" aria-hidden="true"><span class="pup-ear ear-left"></span><span class="pup-ear ear-right"></span><span class="pup-face">●</span><span class="pup-cheek cheek-left"></span><span class="pup-cheek cheek-right"></span><span class="pup-nose"></span></div><span class="mascot-caption">POPPY THE PUP</span></div>
+            <div class="mascot-copy"><span class="speech-tail"></span><b>Poppy says…</b><p id="poppy-message">Find a big group and watch the blocks go pop!</p></div>
+          </section>
+
+          <section class="progress-card">
+            <div class="card-heading"><span class="heading-icon">★</span><div><small>LEVEL REWARD</small><b>Stars for the trail</b></div></div>
+            <p>Clear both color goals and open every parcel before your moves run out.</p>
+            <div class="star-meter" aria-label="Level star progress"><i id="star-progress"></i><span>★</span><span>★</span><span>★</span></div>
+            <div class="reward-row"><span>WIN REWARD</span><b><i>●</i> <span id="coin-reward">60</span> coins</b></div>
+          </section>
+
+          <section class="crew-card">
+            <div class="crew-head"><span class="crew-icon">♧</span><div><small>YOUR PUZZLE CREW</small><b>Cloud Club</b></div><span class="crew-count">4</span></div>
+            <p>Friends can cheer you on and share a little extra life.</p>
+            <div class="crew-avatars"><span class="avatar avatar-coral">M</span><span class="avatar avatar-blue">T</span><span class="avatar avatar-yellow">J</span><span class="avatar avatar-purple">+</span><small>3 pals online<br>in this demo</small></div>
+            <button class="crew-button" id="cheer-button">Send a cheer <span>↗</span></button>
+          </section>
+
+          <section class="daily-card"><span class="daily-stamp">✦</span><div><small>DAILY MINI CHALLENGE</small><b>Pop 30 berry blocks</b><span><i id="daily-progress"></i> / 30 today</span></div><button id="daily-help" aria-label="Daily challenge information">›</button></section>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer"><span>POP PARADE · LOCAL BROWSER DEMO</span><button id="reset-button">Reset level</button><span>Inspired by Toon Blast · original demo art</span></footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-shade" id="modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-x" id="modal-x" aria-label="Close">×</button>
+      <span class="modal-burst" id="modal-icon">✦</span>
+      <small class="modal-kicker" id="modal-kicker">LEVEL COMPLETE</small>
+      <h2 id="modal-title">A great big pop!</h2>
+      <p id="modal-copy"></p>
+      <div class="modal-reward" id="modal-reward"></div>
+      <div class="modal-buttons" id="modal-buttons"></div>
+    </section>
+  </div>
+</body>
+</html>
