@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#dff3ff">
+    <meta name="description" content="A small, playable town-building and farming prototype inspired by Township.">
+    <title>Sunnybrook — Township prototype</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#town" aria-label="Sunnybrook town home">
+          <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M5 22 24 6l19 16v19H5z" fill="#fff2d0"/><path d="M3 22 24 4l21 18-3 3L24 11 6 25z" fill="#e97450"/><path d="M20 28h9v13h-9z" fill="#a95e40"/><path d="M9 28h8v7H9zM32 28h7v7h-7z" fill="#91d8df"/></svg></span>
+          <span><strong>Sunnybrook</strong><small>YOUR LITTLE TOWN</small></span>
+        </a>
+        <div class="level-pill" aria-label="Town level"><span class="level-star">★</span><span>LEVEL <b id="level">1</b></span><span class="xp-track"><i id="xp-fill"></i></span></div>
+      </header>
+
+      <section class="resource-bar" aria-label="Town resources">
+        <div class="resource resource-coins"><span class="resource-icon" aria-hidden="true">🪙</span><span><small>COINS</small><b id="coins">150</b></span><button class="tiny-plus" id="coin-gift" aria-label="Collect daily demo coins">+</button></div>
+        <div class="resource"><span class="resource-icon" aria-hidden="true">🌾</span><span><small>WHEAT</small><b id="wheat">0</b></span></div>
+        <div class="resource"><span class="resource-icon" aria-hidden="true">🍞</span><span><small>BREAD</small><b id="bread">0</b></span></div>
+        <div class="resource"><span class="resource-icon" aria-hidden="true">💵</span><span><small>T-CASH</small><b id="cash">4</b></span></div>
+      </section>
+
+      <nav class="main-tabs" aria-label="Town activities" role="tablist">
+        <button class="tab active" data-screen="town" role="tab" aria-selected="true"><span>🏡</span>Town</button>
+        <button class="tab" data-screen="farm" role="tab" aria-selected="false"><span>🌱</span>Farm</button>
+        <button class="tab" data-screen="orders" role="tab" aria-selected="false"><span>🚁</span>Orders <i class="tab-dot" id="order-dot"></i></button>
+        <button class="tab" data-screen="puzzle" role="tab" aria-selected="false"><span>🧩</span>Puzzle</button>
+      </nav>
+
+      <main>
+        <section class="screen active" id="screen-town" role="tabpanel" aria-labelledby="town-tab">
+          <div class="town-heading"><div><p class="eyebrow">A FRESH MORNING IN</p><h1>Sunnybrook</h1><p class="town-subtitle">A little more room to grow, every day.</p></div><button class="weather-pill" id="weather" aria-label="Today's weather"><span>☀️</span>Sunny <small>24°</small></button></div>
+          <div class="town-layout">
+            <section class="town-map card" aria-label="Your town">
+              <div class="scene-sky"><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span><span class="sun"></span><span class="hill hill-back"></span><span class="hill hill-front"></span></div>
+              <div class="scene-label"><span class="pin">✦</span><span><b>Sunnybrook</b><small id="population">A happy little town</small></span><span class="rating">♥ <b id="hearts">12</b></span></div>
+              <div class="town-terrain">
+                <div class="river"></div><div class="town-road road-horizontal"></div><div class="town-road road-vertical"></div>
+                <div class="tree tree-a">🌳</div><div class="tree tree-b">🌲</div><div class="tree tree-c">🌳</div><div class="tree tree-d">🌲</div>
+                <div class="building school"><span>🏫</span><small>School</small></div>
+                <div class="building bakery"><span>🥐</span><small>Bakery</small></div>
+                <div class="building home home-one"><span>🏠</span><small>Home</small></div>
+                <div class="building home home-two"><span>🏡</span><small>Home</small></div>
+                <div class="building factory"><span>🏭</span><small>Mill</small></div>
+                <div class="building new-home" id="new-home" hidden><span>🏠</span><small>New cottage</small></div>
+                <div class="town-sign">SUNNYBROOK<br><span>POP. <b id="population-sign">12</b></span></div>
+              </div>
+              <div class="map-caption"><span><i></i> Your town</span><span>Tap a building to visit its activity</span></div>
+            </section>
+            <aside class="town-sidebar">
+              <section class="card daily-card"><div class="card-head"><div><p class="eyebrow">TODAY'S LITTLE PLAN</p><h2>Grow & deliver</h2></div><span class="plan-icon">✎</span></div><div class="plan-step"><span class="step-number">1</span><span><b>Gather fresh wheat</b><small>Harvest your ready fields</small></span><em id="wheat-task">0 / 4</em></div><div class="plan-step"><span class="step-number">2</span><span><b>Make a warm loaf</b><small>Start production at the mill</small></span><em id="bread-task">0 / 1</em></div><div class="plan-step"><span class="step-number">3</span><span><b>Send a town order</b><small>Earn coins and town experience</small></span><em id="orders-task">0 / 1</em></div><button class="primary-button" data-go="farm">Visit the farm <span>→</span></button></section>
+              <section class="card town-growth"><div class="growth-top"><span class="growth-medal">🏡</span><div><p class="eyebrow">TOWN PROJECT</p><h2>Build a cottage</h2></div></div><p>A new home makes space for another neighbor. Your next expansion costs <b>80 coins</b>.</p><button class="secondary-button" id="build-home">Build cottage <span>🪙 80</span></button></section>
+              <section class="card event-card"><div class="event-illustration">⛵<span>✦</span></div><div><p class="eyebrow">TOWN REGATTA</p><b>Set sail together</b><small>Friendly races and seasonal prizes</small></div><button class="round-arrow" aria-label="View regatta details" data-message="Regattas and friend features need the live game service.">›</button></section>
+            </aside>
+          </div>
+          <div class="town-lower"><section class="card quick-card"><div class="quick-icon farm-quick">🌻</div><div><p class="eyebrow">YOUR FARM</p><b>Fields are ready for care</b><small id="farm-quick-status">Tap to plant, grow and harvest wheat.</small></div><button class="round-arrow" aria-label="Open farm" data-go="farm">›</button></section><section class="card quick-card"><div class="quick-icon order-quick">🚁</div><div><p class="eyebrow">HELICOPTER ORDERS</p><b>Neighbors need your goods</b><small>Make products, then send them on their way.</small></div><button class="round-arrow" aria-label="Open orders" data-go="orders">›</button></section><section class="card quick-card"><div class="quick-icon puzzle-quick">🍬</div><div><p class="eyebrow">MATCH-3 PUZZLE</p><b>Take a puzzle break</b><small>Win a little extra help for your town.</small></div><button class="round-arrow" aria-label="Open puzzle" data-go="puzzle">›</button></section></div>
+        </section>
+
+        <section class="screen" id="screen-farm" role="tabpanel" aria-label="Farm and factory" hidden>
+          <div class="screen-heading"><div><p class="eyebrow">PLANT · GROW · HARVEST</p><h1>Sunnybrook Farm</h1><p>Tap a field to plant or collect ready wheat.</p></div><span class="weather-pill">🌤️ <b>24°</b></span></div>
+          <div class="farm-layout">
+            <section class="card field-card"><div class="farm-sky"><span class="farm-cloud">☁️</span><span class="farm-sun">☀️</span><div class="farm-barn">🏚️</div></div><div class="field-toolbar"><div><p class="eyebrow">WHEAT PATCH</p><h2>Harvest basket <b id="wheat-basket">0</b></h2></div><span class="ready-label"><i></i> <b id="ready-count">0</b> ready</span></div><div class="field-grid" id="field-grid" aria-label="Wheat fields"></div><div class="field-footer"><span>Wheat grows while you’re away.</span><button class="link-button" id="plant-all">Plant empty fields</button></div></section>
+            <section class="card mill-card"><div class="mill-scenery"><div class="mill-cloud">☁</div><div class="mill-building"><span class="mill-roof"></span><span class="mill-body">🌾</span><span class="mill-wheel">✳</span></div><div class="mill-grass"></div></div><div class="mill-info"><div class="card-head"><div><p class="eyebrow">YOUR FIRST FACTORY</p><h2>Little Mill</h2></div><span class="factory-level">LV. 1</span></div><p>Turn fresh wheat into bread for neighbor orders.</p><div class="recipe-row"><span>🌾 <b>2</b></span><span class="recipe-arrow">→</span><span>🍞 <b>1</b></span><small>12 sec</small></div><div class="production-state" id="production-state"><span class="production-spinner">⏳</span><span><b>Mill is ready</b><small>Queue a loaf when you have wheat.</small></span></div><button class="primary-button" id="start-bread">Bake bread <span>🌾 2</span></button><button class="secondary-button collect-production" id="collect-bread" hidden>Collect bread <span>🍞 1</span></button></div></section>
+          </div>
+          <section class="card crop-guide"><span>💡</span><p><b>Good to know</b> Your fields and factory keep their timers when the page is closed. These short timers are tuned for this demo.</p></section>
+        </section>
+
+        <section class="screen" id="screen-orders" role="tabpanel" aria-label="Neighbor orders" hidden>
+          <div class="screen-heading"><div><p class="eyebrow">A FRIENDLY DELIVERY ROUTE</p><h1>Town Orders</h1><p>Grow and make the goods your neighbors need.</p></div><div class="helicopter-badge">🚁<small>READY TO GO</small></div></div>
+          <div class="orders-layout"><section class="order-list" id="order-list"></section><aside class="card delivery-note"><div class="delivery-art">📦</div><p class="eyebrow">DELIVERY TIP</p><h2>Every good starts somewhere</h2><p>Harvest wheat in the farm, then use the mill to make bread. Complete orders to bring in coins and experience for town projects.</p><button class="secondary-button" data-go="farm">Go to the farm <span>→</span></button></aside></div>
+          <section class="card train-card"><span class="train-emoji">🚂</span><div><p class="eyebrow">TRAIN STATION</p><b>More routes are coming</b><small>Rail and airplane orders are part of the full Township experience.</small></div><button class="round-arrow" data-message="This prototype focuses on the farm, mill, helicopter and puzzle loops." aria-label="About other routes">›</button></section>
+        </section>
+
+        <section class="screen" id="screen-puzzle" role="tabpanel" aria-label="Match-3 puzzle" hidden>
+          <div class="screen-heading puzzle-heading"><div><p class="eyebrow">A LITTLE BREAK FOR YOUR BRAIN</p><h1>Gem Garden</h1><p>Swap neighbors to line up three or more matching gems.</p></div><div class="puzzle-reward">⭐ <b id="puzzle-score">0</b><small> / 18 GEMS</small></div></div>
+          <div class="puzzle-layout"><section class="card puzzle-card"><div class="puzzle-topline"><span>LEVEL <b>1</b> · GARDEN GLOW</span><span>MOVES <b id="puzzle-moves">15</b></span></div><div class="puzzle-board" id="puzzle-board" aria-label="Match three puzzle board" role="grid"></div><div class="puzzle-message" id="puzzle-message" aria-live="polite">Pick a gem, then swap it with a neighbor.</div><button class="secondary-button puzzle-restart" id="puzzle-restart">New puzzle <span>↻</span></button></section><aside class="card puzzle-side"><span class="puzzle-side-art">🌷✨</span><p class="eyebrow">A SMALL GIFT</p><h2>Match 18 gems</h2><p>Clear enough gems before your moves run out to earn a few coins and town experience.</p><div class="puzzle-meter"><i id="puzzle-fill"></i></div><small id="puzzle-reward-state">Finish the goal to claim your reward.</small><div class="puzzle-rules"><span>🍓 <b>Berry</b></span><span>🌼 <b>Sunflower</b></span><span>💎 <b>Blue gem</b></span><span>🍊 <b>Orange</b></span></div><p class="demo-note">This is an original match-3 demo, not an official Township level.</p></aside></div>
+        </section>
+      </main>
+      <footer class="footer"><span>Sunnybrook · local browser demo</span><button id="reset-game" class="link-button">Reset demo</button><span>Inspired by Township · not affiliated with Playrix</span></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="game.js" defer></script>
+  </body>
+</html>
