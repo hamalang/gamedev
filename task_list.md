@@ -2,7 +2,7 @@
 
 Source snapshot: 2026-12-18. One task per platform is developed in each batch; the batch pauses for user review before the next batch.
 Each task folder contains the matching store evidence and research profile. Tasks are ordered by the captured platform rank.
-Current batch: 13 ready for user review (batch 12 approved on 2026-12-19).
+Current batch: 14 in progress (batch 13 approved on 2026-12-19).
 
 | Platform | Rank | Game | Task directory | Status |
 |---|---:|---|---|---|
@@ -18,8 +18,8 @@ Current batch: 13 ready for user review (batch 12 approved on 2026-12-19).
 | Steam | 10 | AION 2 | steam/10-aion-2 | completed — batch 10 reviewed |
 | Steam | 11 | Tom Clancy's Rainbow Six Siege | steam/11-tom-clancy-s-rainbow-six-siege | completed — batch 11 reviewed |
 | Steam | 12 | Warframe | steam/12-warframe | completed — batch 12 reviewed |
-| Steam | 13 | Marvel Rivals | steam/13-marvel-rivals | completed — awaiting batch 13 review |
-| Steam | 14 | Call of Duty® | steam/14-call-of-duty | queued |
+| Steam | 13 | Marvel Rivals | steam/13-marvel-rivals | completed — batch 13 reviewed |
+| Steam | 14 | Call of Duty® | steam/14-call-of-duty | in progress — batch 14 |
 | Steam | 15 | Slay the Spire 2 | steam/15-slay-the-spire-2 | queued |
 | Steam | 16 | War Thunder | steam/16-war-thunder | queued |
 | Steam | 17 | Apex Legends™ | steam/17-apex-legendstm | queued |
@@ -38,8 +38,8 @@ Current batch: 13 ready for user review (batch 12 approved on 2026-12-19).
 | iOS | 10 | Last Z: Survival Shooter | ios/10-last-z-survival-shooter | completed — batch 10 reviewed |
 | iOS | 11 | Total Battle: War Strategy | ios/11-total-battle-war-strategy | completed — batch 11 reviewed |
 | iOS | 12 | Township | ios/12-township | completed — batch 12 reviewed |
-| iOS | 13 | Gardenscapes | ios/13-gardenscapes | completed — awaiting batch 13 review |
-| iOS | 14 | Toon Blast | ios/14-toon-blast | queued |
+| iOS | 13 | Gardenscapes | ios/13-gardenscapes | completed — batch 13 reviewed |
+| iOS | 14 | Toon Blast | ios/14-toon-blast | in progress — batch 14 |
 | iOS | 15 | Free Fire: Winterlands | ios/15-free-fire-winterlands | queued |
 | iOS | 16 | Last War:Survival | ios/16-last-war-survival | queued |
 | iOS | 17 | Pokémon GO | ios/17-pokemon-go | queued |
@@ -58,8 +58,8 @@ Current batch: 13 ready for user review (batch 12 approved on 2026-12-19).
 | Google Play | 10 | Evony: The King's Return | google/10-evony-the-king-s-return | completed — batch 10 reviewed |
 | Google Play | 11 | Whiteout Survival | google/11-whiteout-survival | completed — batch 11 reviewed |
 | Google Play | 12 | Disney Solitaire | google/12-disney-solitaire | completed — batch 12 reviewed |
-| Google Play | 13 | Total Battle: Strategy Games | google/13-total-battle-strategy-games | completed — awaiting batch 13 review |
-| Google Play | 14 | Pokémon GO | google/14-pokemon-go | queued |
+| Google Play | 13 | Total Battle: Strategy Games | google/13-total-battle-strategy-games | completed — batch 13 reviewed |
+| Google Play | 14 | Pokémon GO | google/14-pokemon-go | in progress — batch 14 |
 | Google Play | 15 | Toon Blast | google/15-toon-blast | queued |
 | Google Play | 16 | Last War:Survival Game | google/16-last-war-survival-game | queued |
 | Google Play | 17 | Last Z: Survival Shooter | google/17-last-z-survival-shooter | queued |
