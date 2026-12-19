@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eff8e9">
+  <meta name="description" content="A small match-three and garden restoration prototype inspired by Gardenscapes.">
+  <title>Greenbriar Garden — Gardenscapes prototype</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a href="#garden" class="brand" aria-label="Greenbriar Garden home">
+        <span class="brand-mark" aria-hidden="true">✿</span>
+        <span><strong>Greenbriar</strong><small>GARDEN STORIES</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-button active" data-view="garden"><span aria-hidden="true">⌂</span>Garden</button>
+        <button class="nav-button" data-view="puzzle"><span aria-hidden="true">✣</span>Match-3</button>
+        <button class="nav-button" data-view="story"><span aria-hidden="true">▤</span>Storybook</button>
+      </nav>
+      <div class="wallet" aria-label="Resources">
+        <span class="wallet-item coin"><i>✦</i><b id="coin-count">250</b><small>COINS</small></span>
+        <span class="wallet-item stars"><i>★</i><b id="star-count">0</b><small>STARS</small></span>
+        <span class="wallet-item lives"><i>♥</i><b id="life-count">5</b><small>LIVES</small></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="view active" id="garden-view" aria-labelledby="garden-title">
+        <div class="view-heading">
+          <div><p class="eyebrow">A NEW SEASON FOR AN OLD GARDEN</p><h1 id="garden-title">Greenbriar Estate</h1><p class="subtitle">Restore a quiet corner, one little victory at a time.</p></div>
+          <button class="chapter-chip" data-view="story"><span class="chapter-flower">✿</span><span><small>CHAPTER 01</small><b>The forgotten fountain</b></span><span class="arrow">↗</span></button>
+        </div>
+
+        <div class="garden-layout">
+          <section class="garden-card card" aria-label="Garden restoration area">
+            <div class="garden-card-top"><div><p class="eyebrow">YOUR GARDEN</p><h2>Rosewalk Meadow</h2></div><span class="weather"><i>☀</i> Clear skies</span></div>
+            <div class="garden-art" id="garden-art" data-completed="0">
+              <div class="garden-sky"><span class="sky-sun"></span><i class="cloud cloud-a"></i><i class="cloud cloud-b"></i></div>
+              <div class="distant-hill hill-a"></div><div class="distant-hill hill-b"></div>
+              <div class="garden-fence fence-left"></div><div class="garden-fence fence-right"></div>
+              <div class="garden-lawn"></div>
+              <div class="garden-path"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="weed-clump weed-one">♣</div><div class="weed-clump weed-two">♣</div><div class="weed-clump weed-three">♣</div>
+              <div class="flower-bed bed-left"><i>✿</i><i>✿</i><i>✿</i></div><div class="flower-bed bed-right"><i>✿</i><i>✿</i><i>✿</i></div>
+              <div class="fountain" aria-label="Old stone fountain"><div class="fountain-basin"><span class="water-spark">✦</span><i></i></div><div class="fountain-pedestal"></div><div class="fountain-bowl"><i></i></div><div class="fountain-top"></div></div>
+              <div class="garden-tree tree-left"><i></i><b></b></div><div class="garden-tree tree-right"><i></i><b></b></div>
+              <div class="garden-cat" aria-label="A small garden cat">🐈</div>
+              <div class="garden-sign"><b>GREENBRIAR</b><small>EST. 1898</small></div>
+              <div class="scene-caption"><span class="scene-dot"></span><span id="scene-caption">The path is hidden, and the fountain has gone quiet.</span></div>
+              <div class="scene-badge"><span>✿</span><b id="garden-progress">0 / 3</b><small>tasks</small></div>
+            </div>
+            <div class="garden-card-foot"><span><i class="sparkle">✧</i> Every star helps bring the estate back to life.</span><button class="primary-button" data-view="puzzle">Play a level <span>→</span></button></div>
+          </section>
+
+          <aside class="garden-aside">
+            <section class="card task-card">
+              <div class="section-title"><div><p class="eyebrow">ARDEN'S TO-DO LIST</p><h2>Little garden jobs</h2></div><span class="task-count" id="task-count">0 / 3</span></div>
+              <p class="task-intro">Earn stars in match-3 levels, then choose what to restore next.</p>
+              <div class="task-list" id="task-list"></div>
+            </section>
+            <section class="card neighbor-card">
+              <div class="neighbor-heading"><span class="neighbor-avatar">A</span><div><p class="eyebrow">YOUR GARDEN GUIDE</p><h2>Arden the caretaker</h2></div><span class="online-dot" title="Here to help"></span></div>
+              <p id="neighbor-message">“That fountain used to be the prettiest spot on the grounds. Perhaps a few stars could help us uncover it.”</p>
+              <button class="text-button" data-view="story">Read the garden notes <span>↗</span></button>
+            </section>
+            <section class="card expedition-card">
+              <div class="expedition-icon">🦋</div><div><p class="eyebrow">TODAY'S GARDEN TRAIL</p><b>Collect 12 blossoms</b><small><span id="daily-progress">0</span> / 12 collected · <span id="daily-reward">+35 coins</span></small></div>
+              <div class="mini-progress"><i id="daily-fill"></i></div>
+              <button class="text-button" id="daily-button">View trail details <span>›</span></button>
+            </section>
+          </aside>
+        </div>
+
+        <section class="garden-lower">
+          <article class="card postcard-card"><div class="postcard-art"><span>✿</span><i>✦</i><b>ROSEWALK<br>MEADOW</b><small>GREENBRIAR ESTATE</small></div><div class="postcard-copy"><p class="eyebrow">A GARDEN TO REMEMBER</p><h2>Keep a little piece of the story</h2><p>Each finished job adds a new detail to your garden journal.</p><button class="text-button" data-view="story">Open storybook <span>↗</span></button></div></article>
+          <article class="card progress-card"><div><p class="eyebrow">YOUR JOURNEY</p><h2>Garden keeper <span>✧</span></h2></div><div class="level-row"><span class="level-seal" id="level-seal">1</span><div class="level-copy"><b>Level <span id="level-number">1</span> · Rosewalk</b><small><span id="xp-label">0 / 100</span> garden points</small></div></div><div class="level-progress"><i id="xp-fill"></i></div><div class="progress-foot"><span>Next keepsake</span><b>Bloom ribbon</b></div></article>
+        </section>
+      </section>
+
+      <section class="view" id="puzzle-view" aria-labelledby="puzzle-title">
+        <div class="view-heading puzzle-heading"><div><p class="eyebrow">LEVEL <span id="level-label">1</span> <span class="eyebrow-separator">/</span> ROSEWALK MEADOW</p><h1 id="puzzle-title">Garden glow</h1><p class="subtitle">Line up blossoms and clear the old garden crates.</p></div><button class="back-link" data-view="garden">← Back to garden</button></div>
+        <div class="puzzle-layout">
+          <section class="card puzzle-card">
+            <div class="puzzle-topline"><span><i class="energy-pip"></i> A little puzzle break</span><button id="reset-level" class="link-button">Restart level</button></div>
+            <div class="goal-bar">
+              <div class="goal-item"><span class="goal-icon bloom-goal">✿</span><span><small>GATHER BLOSSOMS</small><b><span id="bloom-count">0</span> / <span id="bloom-target">18</span></b></span><div class="goal-meter"><i id="bloom-fill"></i></div></div>
+              <div class="goal-item"><span class="goal-icon crate-goal">▦</span><span><small>UNCOVER CRATES</small><b><span id="crate-count">6</span> / 6 left</b></span><div class="goal-meter"><i id="crate-fill"></i></div></div>
+              <div class="moves-box"><small>MOVES</small><b id="moves-count">18</b></div>
+            </div>
+            <div class="board-wrap"><div class="match-board" id="match-board" role="grid" aria-label="Match-three garden puzzle"></div></div>
+            <div class="puzzle-bottom"><p class="board-message" id="board-message" aria-live="polite">Swap two neighboring tiles to make a match of three.</p><div class="booster-row"><button class="booster-button" id="shovel-button"><span class="booster-icon">⚒</span><span><b>Garden trowel</b><small id="shovel-count">1 free helper</small></span></button><button class="booster-button" id="extra-moves-button"><span class="booster-icon coin-booster">✦</span><span><b>Extra moves</b><small>5 moves · 60 coins</small></span></button></div></div>
+          </section>
+          <aside class="puzzle-aside">
+            <section class="card guide-card"><div class="guide-top"><span class="neighbor-avatar small-avatar">A</span><div><p class="eyebrow">ARDEN'S TIP</p><b id="guide-title">Open the path</b></div></div><p id="guide-copy">Matches next to a crate loosen the old boards. A match of four makes a larger burst.</p><div class="tip-art"><span>✿</span><i>✦</i><b>→</b><span>🌼</span></div></section>
+            <section class="card level-reward-card"><p class="eyebrow">LEVEL REWARD</p><h2>One garden star</h2><p>Complete both goals to earn a star, coins, and a fresh garden memory.</p><div class="reward-line"><span><i>★</i><b>+1</b><small>STAR</small></span><span><i>✦</i><b>+80</b><small>COINS</small></span><span><i>✿</i><b id="reward-blossoms">+18</b><small>BLOSSOMS</small></span></div><button class="secondary-button" data-view="garden">See garden jobs <span>→</span></button></section>
+            <section class="card fair-play-card"><span class="fair-icon">♡</span><div><p class="eyebrow">A FRIENDLY REMINDER</p><p>This small demo uses local puzzle rules and has no purchases or live events.</p></div></section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="story-view" aria-labelledby="story-title">
+        <div class="view-heading"><div><p class="eyebrow">GREENBRIAR ESTATE <span class="eyebrow-separator">/</span> CHAPTER 01</p><h1 id="story-title">The forgotten fountain</h1><p class="subtitle">Small discoveries make room for new beginnings.</p></div><button class="back-link" data-view="garden">← Return to garden</button></div>
+        <div class="story-layout">
+          <section class="card story-hero"><div class="story-cover"><div class="cover-sun"></div><div class="cover-hills"></div><div class="cover-fountain"><i></i><b></b></div><span class="cover-flower flower-one">✿</span><span class="cover-flower flower-two">✿</span><div class="cover-ribbon">GARDEN NOTES · 01</div></div><div class="story-copy"><p class="eyebrow">A NOTE FROM ARDEN</p><h2>“The garden always remembers how to bloom.”</h2><p>When Arden returned to Greenbriar, vines had wrapped around the old fountain and the rosewalk had disappeared beneath the grass. The estate is quiet now, but every path hides a story waiting for a little care.</p><div class="story-stats"><span><small>JOBS FINISHED</small><b id="story-jobs">0 / 3</b></span><span><small>LEVELS WON</small><b id="story-levels">0</b></span><span><small>POSTCARD PIECES</small><b id="story-pieces">0 / 3</b></span></div><button class="primary-button" data-view="puzzle">Find the first blossom <span>→</span></button></div></section>
+          <section class="card memory-card"><div class="section-title"><div><p class="eyebrow">YOUR STORYBOOK</p><h2>Garden memories</h2></div><span class="memory-count" id="memory-count">0</span></div><div id="memory-list" class="memory-list"></div></section>
+        </div>
+      </section>
+    </main>
+    <footer class="app-footer"><span>GREENBRIAR GARDEN · LOCAL BROWSER PROTOTYPE</span><button class="link-button" id="reset-game">Reset local progress</button><span>Inspired by Gardenscapes · independent demo</span></footer>
+  </div>
+  <nav class="mobile-nav" aria-label="Quick navigation">
+    <button class="mobile-tab active" data-view="garden"><span>⌂</span>Garden</button><button class="mobile-tab" data-view="puzzle"><span>✣</span>Match-3</button><button class="mobile-tab" data-view="story"><span>▤</span>Story</button>
+  </nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close dialog">×</button><span class="modal-flower" id="modal-flower">✿</span><p class="eyebrow" id="modal-kicker">GARDEN UPDATE</p><h2 id="modal-title">A little progress</h2><div class="modal-copy" id="modal-copy"></div><div class="modal-actions" id="modal-actions"></div></section>
+  </div>
+</body>
+</html>
