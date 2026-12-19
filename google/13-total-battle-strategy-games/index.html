@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17251f">
+  <link rel="icon" href="data:,">
+  <title>Total Battle — The Ironwood Realm</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#castle" aria-label="Ironwood Realm home"><span class="brand-mark">♜</span><span><small>REALM OF</small><b>IRONWOOD</b></span></a>
+      <div class="ruler"><span class="ruler-portrait">A</span><span><small>LORD</small><b>Alden Rowan</b></span><span class="level-badge">LV <b id="lord-level">3</b></span></div>
+      <div class="resources" aria-label="Realm resources">
+        <span class="resource"><i>◆</i><span><small>FOOD</small><b id="food">820</b></span><em>+<span id="food-rate">8</span>/m</em></span>
+        <span class="resource"><i>▰</i><span><small>WOOD</small><b id="wood">670</b></span><em>+<span id="wood-rate">7</span>/m</em></span>
+        <span class="resource"><i>⬟</i><span><small>STONE</small><b id="stone">420</b></span><em>+<span id="stone-rate">4</span>/m</em></span>
+        <span class="resource gold"><i>✦</i><span><small>GOLD</small><b id="gold">95</b></span></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="realm-banner">
+        <div class="banner-copy"><p class="eyebrow">THE NORTHERN MARCHES <span>·</span> SEASON 01</p><h1>Build your keep. Lead your host.</h1><p>Gather supplies, prepare a company and explore the frontier.</p></div>
+        <div class="banner-might"><small>REALM MIGHT</small><b id="might">1,260</b><span><i></i> Protected valley</span></div>
+      </section>
+
+      <nav class="main-nav" aria-label="Realm sections">
+        <button class="nav-tab active" data-view="castle"><span>♜</span>Castle</button>
+        <button class="nav-tab" data-view="world"><span>⌖</span>World map</button>
+        <button class="nav-tab" data-view="heroes"><span>♟</span>Captains</button>
+        <button class="nav-tab" data-view="clan"><span>⚑</span>Alliance</button>
+      </nav>
+
+      <section class="view active" id="castle-view">
+        <div class="view-head"><div><p class="eyebrow">YOUR CAPITAL · DAY <b id="day-count">01</b></p><h2>Rowanhold Keep</h2><p>Every expedition begins with a prepared home.</p></div><button class="small-action" id="collect-button">Collect supplies <span>＋</span></button></div>
+        <div class="castle-layout">
+          <article class="keep-card">
+            <div class="keep-scene" aria-label="Original illustration of a stone castle in a green valley">
+              <div class="sun-halo"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div><div class="tree tree-a">♠</div><div class="tree tree-b">♠</div>
+              <div class="keep-wall"></div><div class="keep-main"><span class="keep-roof"></span><span class="keep-door">▯</span><span class="keep-window w1">✦</span><span class="keep-window w2">✦</span></div>
+              <div class="tower tower-left"><i></i><b>♜</b></div><div class="tower tower-right"><i></i><b>♜</b></div><div class="banner-flag">⚑</div>
+              <div class="scene-caption"><span><b>ROWANHOLD KEEP</b><small>VALLEY STARTER REALM</small></span><span class="shield-mark">⬟</span></div>
+            </div>
+            <div class="keep-stats"><span><b id="keep-level">3</b><small>Keep level</small></span><span><b id="population">16 / 24</b><small>Garrison</small></span><span><b id="building-level">2</b><small>Buildings raised</small></span></div>
+          </article>
+          <article class="panel orders-panel"><div class="panel-head"><div><p class="eyebrow">STEWARD'S ADVICE</p><h3>Realm priorities</h3></div><span class="seal">✦</span></div><div class="priority-list" id="priority-list"></div><div class="realm-progress"><div><span>Frontier renown</span><b id="renown-label">0 / 3</b></div><div class="progress-track"><i id="renown-fill"></i></div><small>Complete local actions to earn a banner mark.</small></div></article>
+        </div>
+
+        <div class="section-title"><div><p class="eyebrow">CAPITAL WORKS</p><h2>Buildings</h2></div><span class="section-note">Improve the realm's capacity</span></div>
+        <div class="building-grid" id="building-grid"></div>
+
+        <div class="lower-grid">
+          <article class="panel research-panel"><div class="panel-head"><div><p class="eyebrow">SCRIBE'S TOWER</p><h3 id="research-name">Field Logistics</h3></div><span class="chip" id="research-state">READY</span></div><p id="research-copy">Study supply routes to improve the amount recovered from each expedition.</p><div class="research-meter"><i id="research-meter"></i></div><button class="button secondary" id="research-button">Begin research <small>80 wood · 55 stone</small></button></article>
+          <article class="panel barracks-panel"><div class="panel-head"><div><p class="eyebrow">TRAINING YARD</p><h3>Frontier Guards</h3></div><span class="chip" id="troop-status" role="status" aria-live="polite">READY</span><span class="troop-medal">⚔</span></div><div class="troop-row"><span class="unit-crest">♟</span><span><b><span id="troop-count">28</span> guards</b><small>Reliable foot soldiers · 12 might each</small></span><button class="button secondary" id="train-button">Train <small>45 food · 25 wood</small></button></div><div class="wounded-row"><span>Wounded in the infirmary</span><b id="wounded-count">0</b><button id="heal-button">Tend</button></div></article>
+        </div>
+      </section>
+
+      <section class="view" id="world-view">
+        <div class="view-head"><div><p class="eyebrow">THE OLD ROAD · FRONTIER</p><h2>Explore the marches</h2><p>Choose a destination and send your captain with a company.</p></div><span class="map-key"><i></i> Your realm</span></div>
+        <div class="world-layout">
+          <section class="panel map-panel"><div class="map-topline"><span>IRONWOOD VALLEY</span><span>SECTOR 04 · NORTH</span></div><div class="world-map" id="world-map" role="group" aria-label="Map destinations"></div><div class="map-legend"><span><i class="legend-home"></i>Capital</span><span><i class="legend-pve"></i>Expedition</span><span><i class="legend-pvp"></i>Rival keep</span></div></section>
+          <aside class="panel target-panel"><div class="target-art" id="target-art">⌖</div><p class="eyebrow" id="target-kind">SCOUT REPORT</p><h3 id="target-name">Choose a destination</h3><p id="target-copy">Select a marker on the map to review its challenge and possible haul.</p><div class="target-reward"><span>Possible supplies</span><b id="target-reward">—</b></div><div class="captain-picker"><label for="captain-select">March captain</label><select id="captain-select"></select></div><div class="dragon-toggle"><span><b>Emberwing</b><small>Young dragon · adds 35 might</small></span><button id="dragon-toggle" aria-pressed="false">Call</button></div><button class="button primary wide" id="march-button" disabled>Send expedition <span>→</span></button><p class="target-footnote" id="march-hint">Choose a marked location to begin.</p></aside>
+        </div>
+        <section class="panel march-panel"><div class="panel-head"><div><p class="eyebrow">MARCH LEDGER</p><h3>Expedition report</h3></div><span class="chip" id="march-state">NO ACTIVE MARCH</span></div><div id="march-report" class="march-report">The roads are quiet. Your company is at the keep.</div></section>
+      </section>
+
+      <section class="view" id="heroes-view">
+        <div class="view-head"><div><p class="eyebrow">COMPANIONS OF THE REALM</p><h2>Captains & companions</h2><p>Choose a leader to guide your army's next march.</p></div><span class="captain-count"><b id="captain-count">2</b> available</span></div>
+        <div class="captain-grid" id="captain-grid"></div>
+        <article class="panel dragon-panel"><div class="dragon-art">♨</div><div><p class="eyebrow">A BOND STILL GROWING</p><h3>Emberwing, the young dragon</h3><p>Call the dragon on a frontier march for a small local strength bonus. Dragon growth values in this demo are invented.</p><div class="dragon-xp"><span>Trust <b id="dragon-trust">1</b></span><div class="progress-track"><i id="dragon-meter"></i></div></div></div><button class="button secondary" id="dragon-feed">Offer a ration <small>30 food</small></button></article>
+      </section>
+
+      <section class="view" id="clan-view">
+        <div class="view-head"><div><p class="eyebrow">UNITED BANNERS</p><h2>Join the alliance</h2><p>Neighbors can share supplies and work toward a common goal.</p></div><span class="chip green">LOCAL SIMULATION</span></div>
+        <div class="alliance-layout"><article class="panel alliance-card"><div class="alliance-crest">⚑</div><div><p class="eyebrow">YOUR NEIGHBORING CLAN</p><h3>Oakshield Compact</h3><p>Seven local lords keep watch along the valley road.</p></div><div class="alliance-stats"><span><b id="alliance-members">7</b><small>Members</small></span><span><b id="alliance-points">0</b><small>Shared renown</small></span><span><b>03</b><small>Outposts</small></span></div><div class="alliance-meter"><div><span>Community supply chest</span><b id="chest-label">0 / 120</b></div><div class="progress-track"><i id="chest-meter"></i></div></div><button class="button primary" id="donate-button">Contribute 35 wood</button><button class="button secondary" id="claim-chest" disabled>Claim supply chest</button></article>
+          <article class="panel alliance-chat"><div class="panel-head"><div><p class="eyebrow">CAMPFIRE MESSAGES</p><h3>Alliance board</h3></div><span class="chip">LOCAL STORY</span></div><div class="message-list" id="message-list"><p><b>Captain Briar</b><span>Scouts report movement by the old mine.</span></p><p><b>Warden Sela</b><span>The eastern road is safe for new companies.</span></p><p><b>Steward Rowan</b><span>Supplies are welcome at the common chest.</span></p></div><form class="message-form" id="message-form"><label for="message-input" class="sr-only">Write a camp message</label><input id="message-input" maxlength="80" placeholder="Share a short message…"><button type="submit">Post</button></form></article></div>
+        <p class="disclosure">Alliance members and messages are local demo characters. No online service or player communication is connected.</p>
+      </section>
+    </main>
+    <footer class="footer"><span>IRONWOOD REALM · LOCAL STRATEGY PROTOTYPE</span><button id="reset-button">Reset realm</button><span>Inspired by documented strategy loops · no official assets</span></footer>
+  </div>
+  <nav class="mobile-nav" aria-label="Quick navigation"><button class="active" data-view="castle"><span>♜</span>Keep</button><button data-view="world"><span>⌖</span>March</button><button data-view="heroes"><span>♟</span>Captains</button><button data-view="clan"><span>⚑</span>Alliance</button></nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button id="modal-close" class="modal-close" aria-label="Close">×</button><span class="modal-icon" id="modal-icon">⚔</span><p class="eyebrow" id="modal-kicker">EXPEDITION REPORT</p><h2 id="modal-title">The company returns</h2><div id="modal-content"></div><button class="button primary wide" id="modal-ok">Return to the keep</button></section></div>
+</body>
+</html>
