@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0c16">
+  <link rel="icon" href="data:,">
+  <title>Marvel Rivals — Rift Arena Prototype</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Marvel Rivals prototype home"><span class="brand-mark">R</span><span><small>MARVEL RIVALS · LOCAL PROTOTYPE</small><b>RIFT <i>ARENA</i></b></span></a>
+      <div class="season-chip"><span class="live-pip"></span><span>RIFT FRONTIER <small>QUICK MATCH · 6V6</small></span></div>
+      <div class="profile-chip"><span class="profile-avatar">T</span><span><small>TRAINING PROFILE</small><b>RIFT RUNNER <i>LV 01</i></b></span></div>
+    </header>
+
+    <section class="match-strip" aria-label="Match status">
+      <div class="side-score friendly"><small>AZURE SQUAD</small><b id="ally-score">00</b><span id="ally-label">BLUE TEAM</span></div>
+      <div class="match-core"><span id="match-state">READY TO DEPLOY</span><b id="match-clock">02:00</b><span>CONTROL POINT · RIFT CORE</span></div>
+      <div class="side-score hostile"><small>RIVALS</small><b id="enemy-score">00</b><span>RED TEAM</span></div>
+    </section>
+
+    <section class="game-grid">
+      <aside class="hero-rail panel">
+        <div class="section-title"><div><small>CHOOSE YOUR HERO</small><h1>Squad Select</h1></div><span class="count-pill">3 TEST KITS</span></div>
+        <p class="rail-copy">Pick a combat style, then join the fight around the Rift Core.</p>
+        <div id="hero-list" class="hero-list"></div>
+        <div class="synergy-card"><div class="synergy-heading"><span class="synergy-icon">✧</span><span><small>TEAM-UP SKILL</small><b id="synergy-name">COMET LINK</b></span><span class="synergy-status" id="synergy-status">READY</span></div><p id="synergy-copy">Pair with an ally inside the control zone. Team-up energy grows as your squad fights together.</p><div class="synergy-track"><i id="synergy-fill"></i></div><span class="synergy-foot"><span id="synergy-meter">0 / 100</span><span>PRESS E TO LINK</span></span></div>
+        <div class="kit-card"><small>ACTIVE KIT</small><b id="kit-title">PULSE VOLLEY</b><p id="kit-copy">A focused burst that rewards clean aim.</p><div class="kit-stats"><span>ROLE <b id="kit-role">DUELIST</b></span><span>RANGE <b id="kit-range">MID</b></span></div></div>
+      </aside>
+
+      <section class="arena-panel panel" aria-label="Rift arena">
+        <div class="arena-head"><div><small>ORIGINAL TRAINING GROUNDS <i>·</i> HARBOR OF SHARDS</small><h2>Capture the Rift Core</h2></div><div class="objective-badge"><span class="core-glyph">✦</span><span><small>CONTROL</small><b id="capture-label">0%</b></span></div></div>
+        <div class="arena-wrap" id="arena-wrap">
+          <canvas id="arena" width="1120" height="660" aria-label="Top-down 6 versus 6 arena. Use WASD to move, aim with pointer and hold click to fire. Capture the glowing objective."></canvas>
+          <div class="arena-vignette"></div>
+          <div class="round-banner" id="round-banner"><div class="banner-mark">✦</div><small>RIFT ARENA · QUICK MATCH</small><h2 id="banner-title">Your squad is ready.</h2><p id="banner-copy">Control the core, coordinate a team-up and break enemy cover to open the map.</p><button id="start-match" class="primary-button">DEPLOY SQUAD <span>↗</span></button><span class="banner-controls">WASD MOVE <i>·</i> CLICK FIRE <i>·</i> Q ABILITY <i>·</i> E TEAM-UP</span></div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+          <div class="touch-pad" id="touch-pad" aria-label="Movement controls"><button data-move="up" aria-label="Move up">▲</button><button data-move="left" aria-label="Move left">◀</button><button data-move="down" aria-label="Move down">▼</button><button data-move="right" aria-label="Move right">▶</button></div>
+          <button class="touch-fire" id="touch-fire">FIRE</button>
+        </div>
+        <div class="arena-footer"><div class="point-progress"><span><i class="blue-dot"></i> YOUR SQUAD <b id="ally-progress">0</b></span><div><i id="capture-fill"></i></div><span><b id="enemy-progress">0</b> RIVALS <i class="red-dot"></i></span></div><div class="arena-note" id="arena-note">Hold the Rift Core to build control. Breakable barriers can open a new lane.</div></div>
+      </section>
+
+      <aside class="right-rail">
+        <section class="panel squad-panel"><div class="section-title compact"><div><small>YOUR FIRETEAM</small><h2>Six in the rift</h2></div><span class="squad-count">6</span></div><div id="squad-list" class="squad-list"></div><div class="team-rule"><span>⟡</span><p><b>Team-up window</b><br>Stay close to your allies to charge a combined ability.</p></div></section>
+        <section class="panel combat-panel"><div class="section-title compact"><div><small>COMBAT READOUT</small><h2>Field status</h2></div><span class="status-tag" id="status-tag">STANDBY</span></div><div class="vital-block"><div class="vital-label"><span>VITALS</span><b id="health-value">100 / 100</b></div><div class="vital-track"><i id="health-fill"></i></div></div><div class="vital-block energy-block"><div class="vital-label"><span>ABILITY ENERGY</span><b id="energy-value">100</b></div><div class="vital-track"><i id="energy-fill"></i></div></div><div class="combat-actions"><button id="ability-button" class="ability-button"><span class="ability-icon">⌁</span><span><b id="ability-label">PULSE VOLLEY</b><small>Q · 35 ENERGY</small></span><kbd>Q</kbd></button><button id="teamup-button" class="ability-button teamup-button" disabled><span class="ability-icon">✧</span><span><b>COMET LINK</b><small>TEAM-UP · 100 CHARGE</small></span><kbd>E</kbd></button></div><div class="action-tip" id="action-tip">Move through the arena and hold the point with your squad.</div></section>
+        <section class="panel intel-panel"><div class="section-title compact"><div><small>RIFT SIGNALS</small><h2>Match feed</h2></div><span class="feed-dot"></span></div><div class="feed-list" id="feed-list" aria-live="polite"></div></section>
+      </aside>
+    </section>
+
+    <footer class="footer"><span>MARVEL RIVALS · FAN-MADE INTERACTIVE PROTOTYPE</span><span>Local solo simulation · Original placeholder heroes and arena</span><button id="reset-button">RESET MATCH ↻</button></footer>
+  </main>
+</body>
+</html>
