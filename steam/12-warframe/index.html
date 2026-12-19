@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090c12">
+    <meta name="description" content="A small, original browser prototype inspired by Warframe's mission, combat, and Arsenal loops.">
+    <title>Warframe // Tenno Relay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <div class="app-frame">
+      <header class="topbar">
+        <a class="brand" href="#mission" aria-label="Tenno Relay home">
+          <span class="brand-emblem"><i></i><b></b></span>
+          <span class="brand-copy"><strong>TENNO RELAY</strong><small>ORIGIN SYSTEMS</small></span>
+        </a>
+        <div class="system-status"><i class="online-dot"></i><span>RELAY CONNECTION</span><b>STABLE</b></div>
+        <div class="resource-cluster" aria-label="Resources">
+          <span class="resource"><i class="credit-icon">◇</i><b id="credits">460</b><small>CR</small></span>
+          <span class="resource"><i class="alloy-icon">⬡</i><b id="alloy">3</b><small>ALLOY</small></span>
+          <button class="profile-chip" type="button" data-view="arsenal" aria-label="Open operator Arsenal"><span class="profile-glyph">T</span><span><b>TENNO</b><small>RANK <span id="rank">01</span></small></span><span class="profile-caret">⌄</span></button>
+        </div>
+      </header>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="mission"><span class="nav-glyph">⌖</span> NAVIGATION</button>
+        <button class="nav-item" data-view="arsenal"><span class="nav-glyph">◈</span> ARSENAL</button>
+        <button class="nav-item" data-view="foundry"><span class="nav-glyph">⚒</span> FOUNDRY <span class="nav-badge" id="blueprint-count">01</span></button>
+        <span class="nav-spacer"></span>
+        <span class="cycle-label"><i></i> CYCLE 08 · EARTH</span>
+      </nav>
+
+      <main>
+        <section class="view active" id="mission-view" aria-labelledby="mission-title">
+          <div class="view-heading">
+            <div><p class="eyebrow">NAVIGATION <span>/</span> AVAILABLE MISSIONS</p><h1 id="mission-title">Earth <em>—</em> Mantle</h1></div>
+            <div class="mission-tags"><span class="tag"><i class="tag-dot"></i> GRINEER</span><span class="tag">EXTERMINATE</span><span class="tag tag-level">LVL 03–05</span></div>
+          </div>
+
+          <div class="mission-layout">
+            <div class="mission-main">
+              <section class="mission-card panel">
+                <div class="mission-topline"><span><i class="red-signal"></i> TACTICAL FEED <b>LIVE</b></span><span class="mission-code">MNT-04 // 00<span id="mission-clock">:00</span></span></div>
+                <div class="game-stage">
+                  <canvas id="arena" width="1000" height="562" aria-label="Top-down Warframe-inspired mission arena. Move with WASD, aim and fire with the mouse."></canvas>
+                  <div class="stage-vignette" aria-hidden="true"></div>
+                  <div class="stage-hud stage-hud-left"><span class="hud-label">OPERATOR</span><b id="frame-name">ASTRA</b><small id="weapon-name">BURST RIFLE · MK I</small></div>
+                  <div class="stage-hud stage-hud-right"><span class="signal-bars"><i></i><i></i><i></i><i></i></span><span>LINK <b>100%</b></span></div>
+                  <div class="stage-bottom-left"><span class="crosshair-mark">+</span><span id="stage-message">AWAITING DROP SIGNAL</span></div>
+                  <div class="stage-bottom-right"><span class="mini-key">WASD</span> MOVE <span class="mini-key">MOUSE</span> AIM</div>
+                  <div class="touch-pad" id="touch-pad" aria-label="Movement controls"><button type="button" data-touch="up" aria-label="Move up">▲</button><button type="button" data-touch="left" aria-label="Move left">◀</button><button type="button" data-touch="down" aria-label="Move down">▼</button><button type="button" data-touch="right" aria-label="Move right">▶</button></div>
+                  <button class="touch-fire" id="touch-fire" type="button">FIRE</button>
+                  <div class="mission-overlay" id="mission-overlay">
+                    <div class="overlay-sigil"><span>◇</span><i></i></div>
+                    <p class="eyebrow">LOTUS TRANSMISSION</p>
+                    <h2 id="overlay-title">Tenno, the outpost is yours.</h2>
+                    <p id="overlay-copy">Clear the Grineer patrol, synchronize the relay and return to your landing craft. Keep moving.</p>
+                    <button class="button button-primary" id="launch-mission" type="button"><span>BEGIN MISSION</span><b>→</b></button>
+                    <small class="overlay-tip">AIM WITH MOUSE · FIRE WITH LEFT CLICK</small>
+                  </div>
+                </div>
+                <div class="mission-footer">
+                  <div class="objective-list">
+                    <div class="objective-row" id="kill-objective"><span class="objective-index">01</span><span><b>NEUTRALIZE HOSTILES</b><small>Clear the patrol near the relay</small></span><strong id="kill-count">0 / 8</strong></div>
+                    <div class="objective-row muted" id="relay-objective"><span class="objective-index">02</span><span><b>SYNCHRONIZE RELAY</b><small>Access the uplink after the area is clear</small></span><strong id="relay-status">LOCKED</strong></div>
+                  </div>
+                  <div class="mission-actions"><button class="button button-secondary" id="reset-mission" type="button">RESET RUN</button><span class="mission-award"><small>MISSION REWARD</small><b>+250 <i>CR</i></b></span></div>
+                </div>
+              </section>
+
+              <section class="combat-deck panel">
+                <div class="deck-operator">
+                  <div class="frame-portrait" id="frame-portrait"><span id="portrait-mark">A</span><i class="portrait-slice"></i></div>
+                  <div class="operator-info"><small class="eyebrow">WARFRAME</small><b id="deck-frame-name">ASTRA</b><span id="frame-role">ASSAULT / CONTROL</span></div>
+                  <div class="vitals">
+                    <div class="vital-row"><span>SHIELDS</span><div class="meter shield-meter"><i id="shield-meter"></i></div><b id="shield-value">100</b></div>
+                    <div class="vital-row"><span>HEALTH</span><div class="meter health-meter"><i id="health-meter"></i></div><b id="health-value">100</b></div>
+                  </div>
+                </div>
+                <div class="combat-tools">
+                  <div class="weapon-card"><span class="weapon-mark">⌁</span><span class="tool-copy"><b id="deck-weapon-name">BURST RIFLE</b><small>PRIMARY · <i id="ammo">∞</i> AMMO</small></span><span class="tool-hotkey">LMB</span></div>
+                  <button class="ability-card" data-ability="pulse" type="button"><span class="ability-key">1</span><span class="ability-icon pulse-icon">✦</span><span class="tool-copy"><b id="ability-one-name">VOID PULSE</b><small>AREA DAMAGE · 25 ENERGY</small></span><span class="ability-meter"><i id="energy-one"></i></span></button>
+                  <button class="ability-card" data-ability="surge" type="button"><span class="ability-key">2</span><span class="ability-icon surge-icon">◉</span><span class="tool-copy"><b id="ability-two-name">AEGIS SURGE</b><small>RESTORE SHIELDS · 30 ENERGY</small></span><span class="ability-meter"><i id="energy-two"></i></span></button>
+                  <button class="ability-card" data-ability="dash" type="button"><span class="ability-key">Q</span><span class="ability-icon dash-icon">➤</span><span class="tool-copy"><b>VOID DASH</b><small>PARKOUR · NO COST</small></span><span class="dash-indicator" id="dash-ready">READY</span></button>
+                </div>
+                <div class="deck-foot"><span><i class="green-signal"></i> <b id="energy-readout">100</b> / 100 ENERGY</span><span><kbd>F</kbd> MELEE FINISHER <i class="deck-divider"></i><kbd>E</kbd> INTERACT</span></div>
+              </section>
+            </div>
+
+            <aside class="mission-rail">
+              <section class="panel briefing-panel">
+                <div class="panel-title"><div><p class="eyebrow">MISSION BRIEFING</p><h2>Silent Assembly</h2></div><span class="briefing-icon">⌖</span></div>
+                <p class="briefing-text">A Grineer patrol has disrupted relay traffic on the forest moon. Sweep the site, then restore the uplink so the Tenno fleet can pass through.</p>
+                <div class="briefing-meta"><span>FACTION <b>GRINEER</b></span><span>THREAT <b class="threat">LOW</b></span><span>REGION <b>EARTH</b></span></div>
+              </section>
+
+              <section class="panel comms-panel">
+                <div class="panel-title compact"><div><p class="eyebrow">INCOMING TRANSMISSION</p><h2>Lotus</h2></div><span class="comms-live">● LIVE</span></div>
+                <div class="comms-copy"><span class="lotus-avatar">L</span><p id="comms-message">“Move through the outpost quickly. The relay can guide us deeper into the Origin System.”</p></div>
+                <div class="comms-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </section>
+
+              <section class="panel reward-panel">
+                <div class="panel-title compact"><div><p class="eyebrow">POTENTIAL DROPS</p><h2>Field Cache</h2></div><span class="cache-icon">▱</span></div>
+                <div class="drop-row"><span class="drop-symbol alloy-symbol">⬡</span><span><b>ALLOY PLATE</b><small>COMMON MATERIAL</small></span><strong id="alloy-drop">+14</strong></div>
+                <div class="drop-row"><span class="drop-symbol affinity-symbol">✳</span><span><b>AFFINITY</b><small>WARFRAME / WEAPON XP</small></span><strong>+320</strong></div>
+                <div class="reward-note"><span>◈</span> Loot is collected automatically as you move through the field.</div>
+              </section>
+
+              <section class="panel controls-panel"><div class="panel-title compact"><div><p class="eyebrow">FIELD CONTROLS</p><h2>Combat Guide</h2></div><span class="guide-icon">⌘</span></div><div class="control-row"><kbd>W A S D</kbd><span>Move through the arena</span></div><div class="control-row"><kbd>CLICK</kbd><span>Aim and fire primary weapon</span></div><div class="control-row"><kbd>1 / 2</kbd><span>Cast equipped abilities</span></div><div class="control-row"><kbd>Q</kbd><span>Quick dash through danger</span></div><div class="control-row"><kbd>F</kbd><span>Close-range melee strike</span></div></section>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" id="arsenal-view" aria-labelledby="arsenal-title">
+          <div class="view-heading"><div><p class="eyebrow">OPERATOR SYSTEMS <span>/</span> EQUIPMENT</p><h1 id="arsenal-title">The Arsenal</h1></div><span class="tag">LOADOUT <b>01</b></span></div>
+          <div class="arsenal-layout">
+            <section class="panel frame-select-panel"><div class="panel-title"><div><p class="eyebrow">WARFRAME CONFIGURATION</p><h2>Choose your frame</h2></div><span class="tag tag-level">3 ARCHETYPES</span></div><p class="section-copy">Select an operator to set your starting shields, health and ability focus. These three prototype frames are local design interpretations.</p><div class="frame-options" id="frame-options"></div><div class="selected-frame-preview" id="selected-frame-preview"></div></section>
+            <section class="panel loadout-panel"><div class="panel-title"><div><p class="eyebrow">WEAPONS & MODS</p><h2>Configure loadout</h2></div><span class="loadout-mark">◈</span></div><div class="loadout-weapon"><div class="weapon-illustration">⌁</div><div><b id="arsenal-weapon">BURST RIFLE · MK I</b><small>PRIMARY WEAPON <span>·</span> AUTOMATIC</small></div><span class="mastery-tag">MR 01</span></div><p class="eyebrow mod-heading">MOD CAPACITY <b><span id="mod-count">2</span> / 4</b></p><div class="mod-grid" id="mod-grid"></div><div class="arsenal-tip"><span>✳</span><p>Mods are local prototype choices. Equip up to two to change your mission stats.</p></div></section>
+            <section class="panel progression-panel"><div class="panel-title compact"><div><p class="eyebrow">MASTERY PROFILE</p><h2>Tenno progression</h2></div><span class="rank-emblem">01</span></div><div class="rank-progress"><div><span>RANK 1 · INITIATE</span><b id="mastery-xp">0 / 1000 XP</b></div><div class="mastery-track"><i id="mastery-meter"></i></div></div><div class="progression-stat"><span>MISSIONS CLEARED</span><b id="missions-cleared">0</b></div><div class="progression-stat"><span>FIELD MATERIAL</span><b><i class="alloy-icon">⬡</i> <span id="arsenal-alloy">3</span> ALLOY</b></div><div class="progression-stat"><span>BLUEPRINTS</span><b id="arsenal-blueprints">1</b></div><button class="button button-primary wide-button" data-view="mission" type="button">RETURN TO NAVIGATION <b>→</b></button></section>
+          </div>
+        </section>
+
+        <section class="view" id="foundry-view" aria-labelledby="foundry-title">
+          <div class="view-heading"><div><p class="eyebrow">ORBITER <span>/</span> FABRICATION</p><h1 id="foundry-title">The Foundry</h1></div><span class="tag">LOCAL PROTOTYPE</span></div>
+          <div class="foundry-layout">
+            <section class="panel foundry-main"><div class="foundry-blueprint"><div class="blueprint-art"><div class="schematic-core"><i></i><b></b><span></span></div><div class="schematic-lines"></div><span class="blueprint-number">WF-014</span></div><div class="blueprint-info"><p class="eyebrow">PRIMARY WEAPON BLUEPRINT</p><h2>Solstice Carbine</h2><p>A compact prototype carbine with a faster cycle and reinforced receiver. This fabricated weapon is a local demo item, not a documented Warframe blueprint.</p><div class="recipe"><div class="recipe-item"><span>CR</span><b>80</b><small>CREDITS</small></div><div class="recipe-item"><span>⬡</span><b>8</b><small>ALLOY PLATE</small></div><div class="recipe-item"><span>◇</span><b>1</b><small>BLUEPRINT</small></div></div><button class="button button-primary" id="craft-weapon" type="button"><span>BEGIN FABRICATION</span><b>→</b></button><p class="craft-status" id="craft-status">Fabrication is instant in this local prototype.</p></div></div></section>
+            <aside class="foundry-aside"><section class="panel inventory-panel"><div class="panel-title compact"><div><p class="eyebrow">INVENTORY</p><h2>Resources</h2></div><span class="cache-icon">▱</span></div><div class="inventory-item"><span class="inventory-symbol">◇</span><span><b>Credits</b><small>Common currency</small></span><strong id="foundry-credits">460</strong></div><div class="inventory-item"><span class="inventory-symbol alloy-icon">⬡</span><span><b>Alloy Plate</b><small>Found in mission caches</small></span><strong id="foundry-alloy">3</strong></div><div class="inventory-item"><span class="inventory-symbol">⌑</span><span><b>Weapon Blueprint</b><small>Uncommon schematic</small></span><strong id="foundry-blueprints">1</strong></div></section><section class="panel forge-note"><p class="eyebrow">LOTUS</p><p>“What we build gives us another way to meet the next challenge. The materials you recover are only a beginning.”</p></section></aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer"><span>© TENNO RELAY // FAN-MADE INTERACTIVE PROTOTYPE</span><span>LOCAL SAVE <i>●</i> <b id="save-state">READY</b></span></footer>
+    </div>
+  </body>
+</html>
