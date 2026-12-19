@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171613">
+  <title>Ashen Ascent — a deckbuilding climb</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2323211c'/%3E%3Cpath d='M16 4 28 27H4z' fill='%23d79a4a'/%3E%3Cpath d='M16 13v7m0 3v1' stroke='%2323211c' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Ashen Ascent home" id="home-link">
+        <span class="brand-sigil" aria-hidden="true"><i></i><b></b></span>
+        <span class="brand-copy"><span class="brand-kicker">A DECKBUILDING DESCENT</span><strong>ASHEN <em>ASCENT</em></strong></span>
+      </a>
+      <div class="topbar-center"><span class="status-dot"></span><span>THE SPIRE IS AWAKE</span><span class="topbar-divider"></span><span id="header-run-label">A fresh climb awaits</span></div>
+      <button class="help-button" type="button" data-action="help"><span class="help-mark">?</span> HOW TO PLAY</button>
+    </header>
+    <main id="app" aria-live="polite"></main>
+    <footer class="site-footer"><span>ASHEN ASCENT · AN ORIGINAL LOCAL DEMO</span><span>NO ACCOUNT · NO NETWORK · ONE CLIMB AT A TIME</span></footer>
+  </div>
+
+  <dialog id="help-dialog" class="help-dialog">
+    <form method="dialog">
+      <button class="dialog-x" aria-label="Close">×</button>
+      <p class="eyebrow">FIELD NOTES · 01</p>
+      <h2>Climb with intent.</h2>
+      <p>Choose a traveler and a route. In combat, spend energy to play cards before the enemy’s shown intent resolves. Block absorbs damage until the turn ends; then draw a fresh hand and keep climbing.</p>
+      <div class="help-columns"><div><b>THE ROUTE</b><span>Choose battles for cards, or visit a shrine, rest site, or cache. A short climb leads to the Ashen Regent.</span></div><div><b>YOUR DECK</b><span>Take a reward that fits your plan. Rest to heal or upgrade a card. Use your potion when the timing matters.</span></div><div><b>LOCAL PARTY</b><span>Party size adds automated ally echoes in this prototype. It represents cooperative play without online matchmaking.</span></div></div>
+      <button class="primary-button dialog-close-button">BACK TO THE CLIMB <span>↗</span></button>
+    </form>
+  </dialog>
+  <script src="game.js"></script>
+</body>
+</html>
