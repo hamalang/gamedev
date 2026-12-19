@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101d2a">
+  <meta name="description" content="A local winter survival-shooter field simulation. Drop, loot, fight, and escape the Frost Castle before the zone closes.">
+  <title>Winterlands: Last Drop</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23172b37'/%3E%3Cpath d='M16 4v24M5.6 10l20.8 12M5.6 22L26.4 10M11 5.3l5 3 5-3m-10 21.4 5-3 5 3M5.5 15l5 .5 1.5-4.7m13 10.4-5-.5-1.5 4.7m0-15 1.5 4.7 5-.5m-13 10.4-1.5-4.7-5 .5' fill='none' stroke='%23a8e8e3' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Winterlands Last Drop home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span><span class="eyebrow">FIELD SIMULATION · 01</span><strong>WINTER<span>LANDS</span></strong></span>
+      </a>
+      <div class="live-pill"><i></i><span>LOCAL SIM</span><b>10</b><small>RIVALS</small></div>
+    </header>
+
+    <section class="event-banner" aria-label="Winterlands event objective">
+      <div class="event-icon" aria-hidden="true">❄</div>
+      <div class="event-copy"><span class="eyebrow">LIMITED EVENT · BERMUDA</span><h1>Frost Castle: Capture &amp; Escape</h1><p>Secure a Yeti sculpture, gather supplies, and reach the Snowy Owl before the area collapses.</p></div>
+      <div class="event-stamp"><strong>WINTER</strong><span>LANDS</span><i>✳</i></div>
+    </section>
+
+    <nav class="match-strip" aria-label="Match status">
+      <div class="match-stat"><span class="stat-icon alive-icon">◉</span><span><small>ALIVE</small><b id="alive-value">50</b></span></div>
+      <div class="match-stat"><span class="stat-icon zone-icon">◎</span><span><small>SAFE ZONE</small><b id="zone-value">WAITING</b></span></div>
+      <div class="match-stat"><span class="stat-icon timer-icon">◷</span><span><small>COLLAPSE IN</small><b id="timer-value">—:—</b></span></div>
+      <div class="match-stat compact-stat"><span class="stat-icon kill-icon">✦</span><span><small>ELIMS</small><b id="kills-value">0</b></span></div>
+    </nav>
+
+    <div class="play-layout">
+      <section class="match-card" aria-label="Winterlands match">
+        <div class="map-topline">
+          <div><span class="map-dot"></span><b id="match-state">DROP SHIP READY</b><span class="map-separator">/</span><span id="location-label">BERMUDA · FROST CASTLE</span></div>
+          <span class="map-coords" id="coordinates">N 14° · E 22°</span>
+        </div>
+        <div class="arena-wrap" id="arena-wrap">
+          <canvas id="arena" aria-label="Top-down winter survival match. Move with WASD or the on-screen pad, aim with your pointer, and press fire."></canvas>
+          <div class="map-hud" aria-live="polite">
+            <div class="health-hud"><span>♥ <b id="health-value">100</b></span><div class="health-track"><i id="health-bar"></i></div></div>
+            <div class="armor-hud"><span>⬟ <b id="armor-value">0</b></span></div>
+            <div class="ammo-hud"><span>▣ <b id="weapon-name">M9</b></span><strong><b id="ammo-value">12</b><i>/</i><small id="reserve-value">36</small></strong></div>
+          </div>
+          <div class="arena-callout" id="start-overlay">
+            <div class="drop-mark">✦</div><span class="eyebrow">BR FORMAT · 50-PLAYER REFERENCE</span><h2>Choose your drop.</h2>
+            <p>Land smart, find a weapon, and stay inside the safe zone.</p>
+            <div class="drop-choices" role="group" aria-label="Choose landing area">
+              <button class="drop-choice selected" data-drop="castle" aria-pressed="true"><b>FROST CASTLE</b><small>HIGH LOOT · EVENT</small></button>
+              <button class="drop-choice" data-drop="ridge" aria-pressed="false"><b>SNOWY RIDGE</b><small>QUIETER · WIDE ROTATION</small></button>
+            </div>
+            <button class="primary-button drop-button" id="drop-button"><span>↘</span> DROP INTO BERMUDA</button>
+          </div>
+          <div class="result-overlay" id="result-overlay" hidden>
+            <span class="eyebrow" id="result-kicker">MATCH COMPLETE</span><h2 id="result-title">Winterlands secured</h2><p id="result-copy">You escaped the collapsing zone.</p>
+            <div class="result-stats"><span><b id="result-kills">0</b><small>ELIMS</small></span><span><b id="result-loot">0</b><small>SUPPLIES</small></span><span><b id="result-time">0:00</b><small>TIME</small></span></div>
+            <button class="primary-button" id="again-button">PLAY AGAIN <span>↻</span></button>
+          </div>
+          <div class="zone-warning" id="zone-warning" hidden><span>⚠</span><b>THE SAFE ZONE IS SHRINKING</b></div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="control-deck">
+          <div class="move-pad" aria-label="Movement controls">
+            <button data-move="up" aria-label="Move north">▲</button>
+            <div><button data-move="left" aria-label="Move west">◀</button><button data-move="down" aria-label="Move south">▼</button><button data-move="right" aria-label="Move east">▶</button></div>
+          </div>
+          <div class="control-hint"><b>WASD</b><span>MOVE</span><i>·</i><b>POINTER</b><span>AIM</span><i>·</i><b>SPACE</b><span>FIRE</span></div>
+          <div class="action-pad">
+            <button class="interact-button" id="interact-button" disabled><span>↗</span><b id="interact-label">INTERACT</b><small id="interact-hint">MOVE NEAR AN ITEM</small></button>
+            <button class="fire-button" id="fire-button" disabled><span>✹</span><b>FIRE</b></button>
+          </div>
+        </div>
+        <div class="map-footer"><span>✦ <b>FROST CASTLE</b> · BERMUDA</span><span>LOCAL SOLO DRILL · ORIGINAL ART</span></div>
+      </section>
+
+      <aside class="intel-panel" aria-label="Match objectives and inventory">
+        <section class="intel-card mission-card">
+          <div class="section-kicker"><span class="kicker-icon">⌖</span><span>WINTERLANDS OBJECTIVE</span><i class="event-tag">LIVE EVENT</i></div>
+          <h2>Capture &amp; escape</h2>
+          <ol class="objective-list">
+            <li id="objective-yeti"><i>1</i><span><b>Capture a Yeti sculpture</b><small>Hold the Frost Castle site</small></span><em>—</em></li>
+            <li id="objective-supplies"><i>2</i><span><b>Collect 2 supply crates</b><small>Search the marked drops</small></span><em id="supply-count">0 / 2</em></li>
+            <li id="objective-owl"><i>3</i><span><b>Escape on the Snowy Owl</b><small>Reach the updraft before collapse</small></span><em>—</em></li>
+          </ol>
+          <div class="event-progress"><span>FROSTY TOUR TOKEN</span><b id="token-status">NOT SECURED</b><div class="progress-line"><i id="event-progress-bar"></i></div></div>
+        </section>
+
+        <section class="intel-card kit-card">
+          <div class="section-kicker"><span class="kicker-icon">▣</span><span>FIELD KIT</span><span class="kit-bag">BACKPACK <b id="backpack-count">0</b>/5</span></div>
+          <div class="weapon-row"><div class="weapon-glyph">⌁</div><div><small>PRIMARY WEAPON</small><b id="primary-name">M9 SIDEARM</b></div><span id="weapon-tier">T1</span></div>
+          <div class="kit-items"><div><span class="kit-glyph med">✚</span><small>MEDKIT</small><b id="medkit-count">1</b></div><div><span class="kit-glyph supply">▰</span><small>SUPPLIES</small><b id="supplies-count">0</b></div><div><span class="kit-glyph token">✧</span><small>EVENT</small><b id="event-token-count">0</b></div></div>
+          <button class="medkit-button" id="medkit-button" disabled><span>✚</span> USE MEDKIT <small>H</small></button>
+        </section>
+
+        <section class="intel-card tip-card">
+          <div class="section-kicker"><span class="kicker-icon">✦</span><span>FIELD TIP</span></div>
+          <p id="field-tip">Look for blue supply markers and gold weapon crates. Carry one Yeti token to the Owl updraft.</p>
+          <div class="tip-rule"><span></span><small>WINTERLANDS · SEASONAL ACTIVITY</small></div>
+        </section>
+        <p class="prototype-note">LOCAL PROTOTYPE · ONLINE MATCHMAKING AND VOICE CHAT ARE NOT CONNECTED</p>
+      </aside>
+    </div>
+    <footer class="site-footer"><span>WINTERLANDS: LAST DROP</span><span>A SMALL, ORIGINAL BROWSER FIELD SIMULATION</span><span>NO EXTERNAL ASSETS</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
