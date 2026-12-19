@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6044c4">
+  <meta name="description" content="A bright, local cube-popping puzzle prototype.">
+  <title>Toon Blast — Bubble Bay</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#game" aria-label="Toon Blast home">
+        <span class="brand-art" aria-hidden="true"><span>🐱</span><span>🐻</span></span>
+        <span class="brand-copy"><strong>TOON BLAST</strong><small>THE CUBE CREW</small></span>
+      </a>
+      <nav class="top-actions" aria-label="Game resources">
+        <button class="resource-pill lives-pill" id="lives-button" aria-label="Lives: 5 of 5"><span aria-hidden="true">♥</span><b id="lives-count">5</b><small>/ 5</small><i aria-hidden="true">＋</i></button>
+        <button class="resource-pill coins-pill" id="coins-button" aria-label="Open coin shop"><span class="coin-icon" aria-hidden="true">✦</span><b id="coin-count">120</b><i aria-hidden="true">＋</i></button>
+        <button class="icon-button" id="settings-button" aria-label="Settings" title="Settings">⚙</button>
+      </nav>
+    </header>
+
+    <main class="game-layout" id="game">
+      <aside class="journey-column" aria-label="Journey and team">
+        <section class="journey-card">
+          <div class="journey-art" role="img" aria-label="Original illustration of a sunny bay with hills, clouds, and a little lighthouse">
+            <svg viewBox="0 0 520 185" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="bay-sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#a8e4ff"/><stop offset="1" stop-color="#e9fbff"/></linearGradient>
+                <linearGradient id="bay-water" x1="0" x2="1"><stop stop-color="#47cbd7"/><stop offset="1" stop-color="#57a9df"/></linearGradient>
+              </defs>
+              <rect width="520" height="185" fill="url(#bay-sky)"/>
+              <circle cx="420" cy="42" r="22" fill="#fff4a5"/>
+              <g fill="#fff" opacity=".9"><ellipse cx="92" cy="54" rx="42" ry="13"/><ellipse cx="112" cy="45" rx="24" ry="18"/><ellipse cx="334" cy="69" rx="37" ry="11"/><ellipse cx="350" cy="62" rx="20" ry="15"/></g>
+              <path d="M0 119Q90 68 180 116T360 108T520 95V185H0Z" fill="#8ed789"/>
+              <path d="M0 139Q95 104 183 134T371 125T520 117V185H0Z" fill="#62c875"/>
+              <path d="M0 150Q95 132 175 147T345 139T520 138V185H0Z" fill="url(#bay-water)"/>
+              <g transform="translate(365 59)" stroke="#9462aa" stroke-width="3" stroke-linejoin="round"><path d="M36 85V39h30v46z" fill="#fff6dc"/><path d="M31 42h40L65 31H38z" fill="#f77d78"/><path d="M42 31V21h18v10z" fill="#ffe79b"/><path d="M39 39h24" fill="none"/><path d="M47 52h8v10h-8z" fill="#8edcf1"/><path d="M48 85V70q8-11 16 0v15z" fill="#f49a72"/></g>
+              <g fill="#fff" opacity=".6"><path d="M50 156q24-9 42 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M238 166q20-7 39 0" stroke="#fff" stroke-width="3" fill="none"/></g>
+            </svg>
+            <span class="episode-ribbon">EPISODE 01 · BUBBLE BAY</span>
+          </div>
+          <div class="journey-copy">
+            <div class="journey-title-line"><div><small class="eyebrow">YOUR ADVENTURE</small><h1 id="level-heading">Level 1</h1></div><span class="crew-bubble" aria-label="Your toon crew"><span>🐱</span><span>🐺</span><span>🐻</span></span></div>
+            <p>Pop cubes, clear the way, and help the crew explore.</p>
+            <div class="episode-progress-label"><span>Episode stars</span><b id="episode-stars-text">0 / 12</b></div>
+            <div class="progress-track"><span id="episode-stars-progress" style="width:0%"></span></div>
+          </div>
+        </section>
+        <section class="team-card">
+          <div class="team-icon" aria-hidden="true">✦</div>
+          <div class="team-copy"><small class="eyebrow">YOUR LITTLE TEAM</small><b>Bubble Pals</b><span id="team-progress">3 friends · 2 lives shared today</span></div>
+          <button class="team-button" id="team-button" aria-label="Open team">›</button>
+        </section>
+        <section class="journey-tip"><span aria-hidden="true">💡</span><p><b>Quick tip</b><br>Big groups make powerful cubes. Tap a rocket or bomb to set it off!</p></section>
+      </aside>
+
+      <section class="play-column" aria-label="Cube puzzle">
+        <section class="level-card">
+          <header class="level-card-header">
+            <div class="level-name"><span class="level-badge" aria-hidden="true">✦</span><span><small>PUZZLE TIME</small><b id="level-number">LEVEL 1</b></span></div>
+            <div class="move-counter"><small>MOVES</small><b id="moves-count">24</b></div>
+          </header>
+          <div class="goals-row" aria-label="Level goals">
+            <div class="goal-item"><span class="goal-art crate-goal" aria-hidden="true">▧</span><span><small>CRATES</small><b id="crate-goal">8</b></span></div>
+            <span class="goal-divider" aria-hidden="true"></span>
+            <div class="goal-item"><span class="goal-art star-goal" aria-hidden="true">★</span><span><small>STARS</small><b id="star-goal">6</b></span></div>
+            <span class="goal-spacer"></span>
+            <button class="help-button" id="hint-button" aria-label="Show a hint" title="Show a hint">✦</button>
+            <button class="help-button" id="help-button" aria-label="How to play" title="How to play">?</button>
+          </div>
+          <div class="board-wrap">
+            <div class="board-frame"><div class="board" id="board" role="grid" aria-label="Eight by eight cube board"></div></div>
+          </div>
+          <div class="board-message" id="board-message" role="status" aria-live="polite">Tap a group of two or more matching cubes.</div>
+          <div class="booster-bar" aria-label="Boosters">
+            <button class="booster-button" data-booster="hammer" aria-label="Use hammer booster, 3 left"><span class="booster-art hammer-art" aria-hidden="true">🔨</span><span class="booster-copy"><b>Hammer</b><small><span id="hammer-count">3</span> left</small></span></button>
+            <button class="booster-button" data-booster="glove" aria-label="Use row blast booster, 2 left"><span class="booster-art glove-art" aria-hidden="true">🥊</span><span class="booster-copy"><b>Row blast</b><small><span id="glove-count">2</span> left</small></span></button>
+            <button class="booster-button" data-booster="anvil" aria-label="Use column blast booster, 2 left"><span class="booster-art anvil-art" aria-hidden="true">🔨</span><span class="booster-copy"><b>Column</b><small><span id="anvil-count">2</span> left</small></span></button>
+          </div>
+          <footer class="level-footer"><span><i class="status-dot"></i> Free local demo · saves on this device</span><button id="restart-button" class="restart-button">↻ Restart level</button></footer>
+        </section>
+        <nav class="bottom-nav" aria-label="Game sections">
+          <button class="nav-item selected" data-page="journey"><span aria-hidden="true">⌂</span><small>Journey</small></button>
+          <button class="nav-item" data-page="teams"><span aria-hidden="true">♟</span><small>Teams</small></button>
+          <button class="nav-item" data-page="events"><span aria-hidden="true">✧</span><small>Events</small></button>
+          <button class="nav-item" data-page="shop"><span aria-hidden="true">▱</span><small>Shop</small></button>
+        </nav>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close dialog">×</button>
+      <div class="modal-art" id="modal-art" aria-hidden="true">✦</div>
+      <small class="eyebrow" id="modal-kicker">BUBBLE BAY</small>
+      <h2 id="modal-title">A little more adventure</h2>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </section>
+  </div>
+</body>
+</html>
