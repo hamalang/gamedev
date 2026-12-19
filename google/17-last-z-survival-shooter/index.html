@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#111918">
+    <meta name="description" content="A local survival shooter prototype about clearing a road, growing a squad, and rebuilding a shelter.">
+    <title>Last Z — The Broken Causeway</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a id="brand-home" class="brand" href="#shelter-screen" aria-label="Last Z shelter home">
+          <span class="brand-mark">LZ</span>
+          <span><strong>LAST Z</strong><small>SURVIVAL DIVISION</small></span>
+        </a>
+        <div class="resource-strip" aria-label="Shelter resources">
+          <div class="resource"><span class="resource-icon scrap-icon">▧</span><span><small>PARTS</small><b id="parts-value">40</b></span></div>
+          <div class="resource"><span class="resource-icon food-icon">✣</span><span><small>RATIONS</small><b id="rations-value">28</b></span></div>
+          <div class="resource"><span class="resource-icon med-icon">＋</span><span><small>MEDS</small><b id="meds-value">6</b></span></div>
+        </div>
+      </header>
+
+      <section id="shelter-screen" class="screen shelter-screen" aria-labelledby="shelter-title">
+        <div class="shelter-overview">
+          <div class="base-scene" aria-hidden="true">
+            <div class="scene-sun"></div><div class="scene-smoke smoke-one"></div><div class="scene-smoke smoke-two"></div>
+            <div class="radio-tower"><i></i><b></b></div>
+            <div class="ruin ruin-left"><i></i><i></i><i></i></div>
+            <div class="ruin ruin-right"><i></i><i></i><i></i></div>
+            <div class="shelter-wall"><i></i><i></i><i></i><i></i><b></b></div>
+            <div class="gate"><i></i><i></i><b></b></div>
+            <div class="road-line"></div>
+            <span class="scene-label">SHELTER 08 · ZONE 04</span>
+          </div>
+          <div class="overview-copy">
+            <div class="eyebrow"><span class="status-dot"></span> SAFEHOUSE ONLINE <span class="eyebrow-line"></span> DAY <b id="day-value">03</b></div>
+            <h1 id="shelter-title">Rebuild the gate.<br><em>Keep the road clear.</em></h1>
+            <p>The bridge still connects the valley. Send a squad to scavenge it, then bring home the parts to reinforce this shelter.</p>
+            <div class="squad-status">
+              <span class="squad-portrait" aria-hidden="true"><i></i><b></b></span>
+              <span><small>READY TO DEPLOY</small><strong><b id="team-value">3</b> survivors · <b id="armory-value">Rifle kit I</b></strong></span>
+              <span class="ready-tag">READY</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="home-grid">
+          <section class="mission-card" aria-labelledby="mission-title">
+            <div class="card-heading"><span class="eyebrow">FIELD OPERATION / 01</span><span class="mission-status"><i></i> OPEN</span></div>
+            <div class="route-art" aria-hidden="true"><span class="route-sky"></span><span class="route-bridge"></span><span class="route-zombie zombie-a"></span><span class="route-zombie zombie-b"></span><span class="route-gate">+2</span><span class="route-marker">900 M</span></div>
+            <div class="mission-copy"><div><h2 id="mission-title">The Broken Causeway</h2><p>Cross the bridge, dodge the dead, and bring back salvage.</p></div><span class="difficulty"><i></i><i></i><i></i> LOW RISK</span></div>
+            <div class="mission-meta"><span><small>ROUTE LENGTH</small><b>900 m</b></span><span><small>THREAT</small><b>Rising</b></span><span><small>KNOWN SALVAGE</small><b>Parts · food</b></span></div>
+            <button id="deploy-button" class="primary-button" type="button"><span>DEPLOY SQUAD</span><b aria-hidden="true">↗</b></button>
+          </section>
+
+          <section class="shelter-card" aria-labelledby="shelter-works-title">
+            <div class="card-heading"><span class="eyebrow">SHELTER MANAGEMENT</span><span class="power-readout">DEF <b id="defense-value">I</b></span></div>
+            <h2 id="shelter-works-title">Patch what keeps us alive.</h2>
+            <p class="card-intro">A stronger wall gives the squad more room to survive the next wave.</p>
+            <div class="upgrade-row">
+              <div class="upgrade-symbol wall-symbol" aria-hidden="true"><span></span></div>
+              <div class="upgrade-copy"><small>PERIMETER WALL <b id="wall-level">LV 1</b></small><strong>Reinforce the gate</strong><span>+10 squad health per level</span></div>
+              <button id="wall-upgrade" class="upgrade-button" type="button" aria-label="Upgrade perimeter wall"><span>UPGRADE</span><small>▧ <b id="wall-cost">24</b> · ✣ <b id="wall-food-cost">12</b></small></button>
+            </div>
+            <div class="upgrade-row">
+              <div class="upgrade-symbol rifle-symbol" aria-hidden="true"><span></span></div>
+              <div class="upgrade-copy"><small>FIELD ARMORY <b id="armory-level">LV 1</b></small><strong>Improve the rifle kit</strong><span>Hit harder, clear groups faster</span></div>
+              <button id="armory-upgrade" class="upgrade-button" type="button" aria-label="Upgrade field armory"><span>UPGRADE</span><small>▧ <b id="armory-cost">20</b></small></button>
+            </div>
+            <div class="shelter-footer"><span class="mini-emblem">✚</span><span><b>Field note</b> Gates recruit survivors. Escort them home to grow the roster.</span></div>
+          </section>
+        </div>
+        <footer class="screen-footer"><span>LOCAL FIELD SIMULATION · PROGRESS SAVED IN THIS BROWSER</span><span>NO SIGNAL / NO MATCHMAKING</span></footer>
+      </section>
+
+      <section id="mission-screen" class="screen mission-screen is-hidden" aria-labelledby="run-title">
+        <div class="run-header">
+          <button id="evacuate-button" class="text-button" type="button"><span aria-hidden="true">←</span> EVACUATE</button>
+          <div class="run-heading"><span class="eyebrow">LIVE FEED / BRIDGE 09</span><h1 id="run-title">The Broken Causeway</h1></div>
+          <div class="run-indicator"><i></i> IN THE FIELD</div>
+        </div>
+        <div class="run-stats">
+          <div><small>DISTANCE</small><strong><span id="distance-value">0</span><i> / 900 m</i></strong><div class="distance-track"><span id="distance-fill"></span></div></div>
+          <div><small>SQUAD</small><strong><span id="run-team-value">3</span> <i>survivors</i></strong></div>
+          <div><small>INTEGRITY</small><strong><span id="health-value">100</span><i> / 100</i></strong><div class="health-track"><span id="health-fill"></span></div></div>
+        </div>
+        <div class="stage-wrap">
+          <canvas id="field-canvas" aria-label="Playable road survival shooter. Use the controls to steer your squad between lanes; the squad fires automatically."></canvas>
+          <div class="stage-vignette" aria-hidden="true"></div>
+          <div id="stage-callout" class="stage-callout" aria-live="polite">WATCH THE ROAD</div>
+          <div class="stage-caption"><span>SECTOR 04 / CAUSEWAY</span><span>AUTO FIRE <i></i></span></div>
+        </div>
+        <div class="controls" aria-label="Movement controls">
+          <div class="control-instruction"><span class="control-glyph">↔</span><span><b>DODGE THE ROAD</b><small>Tap a lane or drag to move</small></span></div>
+          <div class="lane-controls">
+            <button type="button" data-lane="0" aria-label="Move to left lane">◀<small>LEFT</small></button>
+            <button type="button" data-lane="1" aria-label="Move to center lane">●<small>CENTER</small></button>
+            <button type="button" data-lane="2" aria-label="Move to right lane">▶<small>RIGHT</small></button>
+          </div>
+          <div class="control-instruction auto-fire"><span class="fire-glyph">✦</span><span><b>HOLD THE LINE</b><small>Your squad fires at nearby threats</small></span></div>
+        </div>
+        <p class="run-hint">Road gates can add survivors or double your squad. Match their lane to collect the boost.</p>
+      </section>
+
+      <section id="results-screen" class="screen results-screen is-hidden" aria-labelledby="result-title" aria-live="polite">
+        <div class="result-banner"><span class="result-stamp" id="result-stamp">FIELD REPORT</span><div class="result-mark" id="result-mark">✓</div><span class="eyebrow" id="result-kicker">OPERATION COMPLETE</span><h1 id="result-title">The road is clear.</h1><p id="result-message">Your team made it back with supplies.</p></div>
+        <div class="result-grid">
+          <div class="result-card"><small>DISTANCE COVERED</small><strong><span id="result-distance">900</span> m</strong></div>
+          <div class="result-card"><small>INFECTED CLEARED</small><strong id="result-kills">0</strong></div>
+          <div class="result-card"><small>ROSTER RETURNED</small><strong><span id="result-team">3</span> <i>survivors</i></strong></div>
+        </div>
+        <div class="salvage-card"><div><span class="eyebrow">RECOVERED SALVAGE</span><p id="result-salvage-note">The shelter can use every part.</p></div><div class="salvage-values"><span>▧ <b id="reward-parts">0</b><small>PARTS</small></span><span>✣ <b id="reward-rations">0</b><small>RATIONS</small></span><span>＋ <b id="reward-meds">0</b><small>MEDS</small></span></div></div>
+        <div id="loss-note" class="loss-note is-hidden">The team brought back part of the haul. One survivor needs time to recover; shelter stock is protected.</div>
+        <button id="return-button" class="primary-button return-button" type="button"><span>RETURN TO SHELTER</span><b aria-hidden="true">↗</b></button>
+      </section>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </main>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
