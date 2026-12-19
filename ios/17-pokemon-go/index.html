@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="An offline neighborhood walk, catch, and collection demo inspired by Pokémon GO.">
+  <title>Pokémon GO — Field Journal</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#explore" data-view="explore" aria-label="Pokémon GO Field Journal home">
+        <span class="brand-ball" aria-hidden="true"><i></i></span>
+        <span class="brand-copy"><strong>Pokémon GO</strong><small>FIELD JOURNAL</small></span>
+      </a>
+      <div class="trainer-chip" aria-label="Trainer progress">
+        <span class="trainer-avatar">A</span>
+        <span class="trainer-progress"><small>TRAINER · LEVEL <b id="trainer-level">1</b></small><i><span id="xp-fill"></span></i></span>
+      </div>
+      <div class="inventory" aria-label="Bag inventory">
+        <span class="inventory-item"><i class="ball-dot"></i><b id="ball-count">12</b><small>BALLS</small></span>
+        <span class="inventory-item"><i class="berry-dot">●</i><b id="berry-count">3</b><small>BERRIES</small></span>
+        <span class="inventory-item"><i class="dust-dot">✦</i><b id="dust-count">220</b><small>STARDUST</small></span>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="screen active" id="explore-screen" aria-labelledby="explore-title">
+        <div class="screen-heading">
+          <div><p class="eyebrow">A LOCAL WALK · OFFLINE DEMO</p><h1 id="explore-title">Cedarvale field notes</h1><p class="subhead">Take a short walk and see who is nearby.</p></div>
+          <div class="weather-pill"><span aria-hidden="true">☀</span><span>Clear skies</span><small>DEMO WEATHER</small></div>
+        </div>
+
+        <div class="explore-layout">
+          <section class="map-card card" aria-label="Fictional neighborhood map">
+            <div class="map-toolbar"><span class="location-status"><i></i> Cedarvale Loop <small>LOCAL MAP</small></span><button class="small-pill" id="recenter-button" type="button">⌖ <span>Recenter</span></button></div>
+            <div class="map-stage" id="map-stage">
+              <div class="map-world" aria-hidden="true">
+                <div class="map-park park-north"><span>CEDAR PARK</span><i>♧</i><i>♧</i><i>♧</i><i>♧</i></div>
+                <div class="map-park park-south"><span>COMMUNITY GARDEN</span><i>✿</i><i>✿</i></div>
+                <div class="map-water"></div>
+                <div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div>
+                <div class="map-road road-d"></div><div class="map-road road-e"></div><div class="map-road road-f"></div>
+                <div class="map-block block-a"></div><div class="map-block block-b"></div><div class="map-block block-c"></div>
+                <div class="map-block block-d"></div><div class="map-block block-e"></div><div class="map-block block-f"></div>
+                <span class="street-label street-one">Willow Street</span><span class="street-label street-two">Juniper Ave</span>
+                <span class="street-label street-three">Cedar Trail</span><span class="street-label street-four">Library Walk</span>
+              </div>
+              <div id="map-markers" class="map-markers" aria-label="Nearby map markers"></div>
+              <div class="player-pin" id="player-pin" aria-label="Your location"><span class="pin-pulse"></span><span class="pin-head">A</span><span class="pin-label">YOU</span></div>
+              <div class="map-legend"><span><i class="legend-wild">✦</i> Wild</span><span><i class="legend-stop">✿</i> PokéStop</span><span><i class="legend-gym">⌂</i> Gym</span></div>
+              <span class="map-step-label" id="map-step-label">0 local steps</span>
+            </div>
+            <div class="map-footer"><span>Walk the fictional blocks to approach nearby places.</span><span class="safe-note">No GPS or location permission</span></div>
+          </section>
+
+          <aside class="explore-side">
+            <section class="card walk-card">
+              <div class="card-heading"><div><p class="eyebrow">ON FOOT</p><h2>Take a short walk</h2></div><span class="step-badge"><b id="step-count">0</b><small>steps</small></span></div>
+              <p>Move around this made-up neighborhood. Each tap is one local block.</p>
+              <div class="dpad" aria-label="Walking controls">
+                <span></span><button type="button" data-action="walk" data-dir="north" aria-label="Walk north">↑</button><span></span>
+                <button type="button" data-action="walk" data-dir="west" aria-label="Walk west">←</button><button class="dpad-center" id="recenter-pad" type="button" aria-label="Return to starting point">•</button><button type="button" data-action="walk" data-dir="east" aria-label="Walk east">→</button>
+                <span></span><button type="button" data-action="walk" data-dir="south" aria-label="Walk south">↓</button><span></span>
+              </div>
+              <div class="walk-note" id="walk-note">Choose a direction to explore.</div>
+            </section>
+            <section class="card nearby-card">
+              <div class="card-heading"><div><p class="eyebrow">NEARBY</p><h2>Within reach</h2></div><span class="nearby-count" id="nearby-count">0</span></div>
+              <div id="nearby-list" class="nearby-list"></div>
+            </section>
+            <section class="card research-card">
+              <span class="research-stamp" aria-hidden="true">✎</span>
+              <div class="research-copy"><p class="eyebrow">FIELD RESEARCH</p><b>Explore the loop</b><small id="research-summary">Walk 4 blocks · catch 1 · spin 1 stop</small></div>
+              <div class="research-track"><i id="research-fill"></i></div>
+              <button class="text-button" id="research-button" type="button" disabled>Reward · 80 XP + 3 balls</button>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="screen" id="dex-screen" aria-labelledby="dex-title">
+        <div class="screen-heading"><div><p class="eyebrow">A COLLECTION OF DISCOVERIES</p><h1 id="dex-title">Pokédex</h1><p class="subhead">Every encounter adds a note to your field journal.</p></div><div class="dex-progress"><b id="dex-progress-count">0 / 7</b><small>SPECIES SEEN</small></div></div>
+        <div class="dex-toolbar"><div class="dex-filters"><button type="button" class="filter-button active" data-filter="all">All</button><button type="button" class="filter-button" data-filter="caught">Caught</button></div><span id="dex-caption">Seven local encounters are in this demo.</span></div>
+        <div class="dex-grid" id="dex-grid"></div>
+      </section>
+
+      <section class="screen" id="buddy-screen" aria-labelledby="buddy-title">
+        <div class="screen-heading"><div><p class="eyebrow">JOURNEY TOGETHER</p><h1 id="buddy-title">Your Buddy</h1><p class="subhead">Walk together to earn a little candy.</p></div><span class="buddy-heart" aria-hidden="true">♡</span></div>
+        <div class="buddy-layout"><section class="card buddy-hero" id="buddy-hero"></section><aside class="buddy-side"><section class="card buddy-how"><p class="eyebrow">ON THE ROUTE</p><h2>Small steps add up</h2><p>In this local demo, four blocks count as one kilometer. Your Buddy finds a candy at each kilometer.</p><div class="buddy-milestone"><span>✦</span><div><b>Next candy</b><small id="buddy-next-reward">Catch a friend to begin.</small></div></div></section><section class="card buddy-roster"><div class="card-heading"><div><p class="eyebrow">YOUR FRIENDS</p><h2>Choose a Buddy</h2></div></div><div id="buddy-roster" class="buddy-list"></div></section></aside></div>
+      </section>
+
+      <section class="screen" id="battle-screen" aria-labelledby="battle-title">
+        <div class="screen-heading"><div><p class="eyebrow">LOCAL PRACTICE · NO OTHER PLAYERS</p><h1 id="battle-title">Gyms & Raids</h1><p class="subhead">Bring a caught friend to a nearby challenge.</p></div><span class="battle-seal" aria-hidden="true">⚔</span></div>
+        <div class="battle-layout"><section class="card battle-card" id="battle-card"></section><aside class="battle-aside"><section class="card team-card"><div class="card-heading"><div><p class="eyebrow">YOUR PARTY</p><h2>Ready for a walk?</h2></div></div><div id="team-preview"></div></section><section class="card battle-note"><p class="eyebrow">LOCAL SIMULATION</p><p>Gym and Raid outcomes are solo examples. There are no live teams, other Trainers, or multiplayer battles here.</p><small id="raid-pass-count">Local practice · free to retry</small></section></aside></div>
+      </section>
+    </main>
+
+    <nav class="main-nav" aria-label="Game sections">
+      <button class="nav-button active" data-view="explore" type="button"><span>⌖</span><b>Explore</b></button>
+      <button class="nav-button" data-view="dex" type="button"><span>▦</span><b>Pokédex</b><em id="nav-dex-count">0</em></button>
+      <button class="nav-button" data-view="buddy" type="button"><span>♡</span><b>Buddy</b></button>
+      <button class="nav-button" data-view="battle" type="button"><span>⚔</span><b>Gyms</b></button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="encounter-modal" hidden>
+    <section class="encounter-dialog" role="dialog" aria-modal="true" aria-labelledby="encounter-title">
+      <button class="modal-close" id="encounter-close" type="button" aria-label="Close encounter">×</button>
+      <div class="encounter-heading"><p class="eyebrow" id="encounter-kicker">WILD ENCOUNTER</p><h2 id="encounter-title">A wild Pokémon appeared!</h2><span class="cp-chip">CP <b id="encounter-cp">48</b></span></div>
+      <div class="catch-scene" id="catch-scene"><div class="catch-halo"></div><div class="encounter-creature" id="encounter-creature">🍃</div><div class="catch-ring" id="catch-ring" aria-hidden="true"></div><div class="catch-ground"></div></div>
+      <p class="encounter-message" id="encounter-message">Tap Throw when the ring is small for a better chance.</p>
+      <div class="encounter-actions"><button class="secondary-button" id="berry-button" type="button">Use Razz Berry <span id="encounter-berries">3</span></button><button class="primary-button" id="throw-button" type="button">Throw Poké Ball <span class="button-ball" aria-hidden="true"></span></button></div>
+      <div class="encounter-footer"><span><i class="ball-dot"></i> <b id="encounter-balls">12</b> balls ready</span><small>Original demo encounter</small></div>
+    </section>
+  </div>
+</body>
+</html>
