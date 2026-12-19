@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e1720">
+  <meta name="description" content="A small offline team hero brawl with original heroes and objective play.">
+  <title>Overwatch® · Beaconfall Drill</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#lobby" aria-label="Beaconfall Drill home"><span class="brand-mark" aria-hidden="true">◉</span><span><b>BEACONFALL</b><small>HERO BRAWL · LOCAL DRILL</small></span></a>
+      <div class="top-state"><i></i><span>OFFLINE PRACTICE</span><b id="header-state">HERO SELECT</b></div>
+    </header>
+
+    <main class="layout" id="lobby">
+      <aside class="panel loadout">
+        <div class="eyebrow">01 / BUILD YOUR TEAM</div>
+        <h1>Choose a<br><em>hero.</em></h1>
+        <p class="intro">Pick a role and deploy to the Beacon. Your local squad will contest the objective with you.</p>
+        <div class="hero-list" role="group" aria-label="Choose a demo hero">
+          <button class="hero-card selected" data-hero="warden" aria-pressed="true"><span class="portrait warden"><b>W</b><i></i></span><span class="hero-copy"><small>TANK · FRONT LINE</small><b>WARDEN</b><span>Hold space and weather fire.</span></span><span class="check">✓</span></button>
+          <button class="hero-card" data-hero="medic" aria-pressed="false"><span class="portrait medic"><b>M</b><i></i></span><span class="hero-copy"><small>SUPPORT · FIELD CARE</small><b>MEDIC</b><span>Keep nearby allies standing.</span></span><span class="check">✓</span></button>
+          <button class="hero-card" data-hero="ranger" aria-pressed="false"><span class="portrait ranger"><b>R</b><i></i></span><span class="hero-copy"><small>DAMAGE · FLANKER</small><b>RANGER</b><span>Dash through an exposed lane.</span></span><span class="check">✓</span></button>
+        </div>
+        <div class="ability-card"><span id="ability-icon">⬟</span><div><small>HERO ABILITY · Q</small><b id="ability-name">AEGIS FIELD</b><p id="ability-copy">Gain a burst of shield to hold the point.</p></div></div>
+        <div class="team-size"><span><small>LOCAL MATCH</small><b>TEAM SIZE</b></span><div role="group" aria-label="Choose team size"><button class="size-choice selected" data-size="5" aria-pressed="true">5v5</button><button class="size-choice" data-size="6" aria-pressed="false">6v6</button></div></div>
+        <button id="deploy-button" class="deploy-button"><span>DEPLOY TO BEACON</span><b>↗</b></button>
+        <p class="micro-note">Original local heroes · no network match</p>
+      </aside>
+
+      <section class="center-column">
+        <section class="panel match-panel" aria-label="Beaconfall objective match">
+          <div class="match-heading"><div><div class="eyebrow">02 / TEAM BRAWL</div><h2>MERIDIAN <span>·</span> BEACON POINT</h2></div><div class="match-tags"><span class="tag mode">CONTROL</span><span class="tag local"><i></i> TRAINING INSTANCE</span></div></div>
+          <div class="scorebar"><div class="team-score blue"><small>HORIZON CREW</small><b id="blue-score">00</b></div><div class="objective-state"><span id="objective-icon">◎</span><span><small id="objective-label">BEACON STATUS</small><b id="objective-text">UNCLAIMED</b></span></div><div class="clock"><small>ROUND TIME</small><b id="timer">03:00</b></div><div class="team-score red"><small>EMBER CREW</small><b id="red-score">00</b></div></div>
+          <div class="arena-frame">
+            <canvas id="arena" aria-label="Top-down objective brawl. Move with WASD, aim with the mouse, hold fire, and use Q for your hero ability."></canvas>
+            <div class="arena-shade" aria-hidden="true"></div>
+            <div class="arena-legend"><span><i class="blue-dot"></i> YOUR TEAM</span><span><i class="red-dot"></i> RIVALS</span><span><i class="gold-dot"></i> BEACON</span></div>
+            <div id="start-overlay" class="arena-overlay"><span class="overlay-sigil">◎</span><small>MERIDIAN OUTPOST · CONTROL</small><h3>Hold the<br><em>Beacon.</em></h3><p>Stay inside the marked zone to capture it. Protect your team and build score while you control the point.</p><button id="overlay-deploy">START MATCH <b>↗</b></button></div>
+            <div id="result-overlay" class="arena-overlay result-overlay" hidden><small id="result-kicker">MATCH COMPLETE</small><h3 id="result-title">POINT SECURED</h3><p id="result-copy">Your team held the Beacon.</p><div class="result-stats"><span><b id="result-elims">0</b><small>ELIMINATIONS</small></span><span><b id="result-time">00:00</b><small>TIME PLAYED</small></span><span><b id="result-score">0</b><small>TEAM SCORE</small></span></div><button id="return-button">BACK TO HERO SELECT <b>↻</b></button></div>
+            <div id="toast" class="toast" role="status" aria-live="polite"></div>
+          </div>
+          <div class="player-hud"><div class="hero-status"><span id="hud-hero-mark">W</span><span><small id="hud-hero-name">WARDEN</small><b><span id="hp-value">150</span> <small>HP</small></b></span></div><div class="meter health"><small>HEALTH</small><i><u id="hp-bar"></u></i></div><div class="meter shield"><small>SHIELD</small><i><u id="shield-bar"></u></i></div><div class="ability-hud"><span id="hud-ability-icon">⬟</span><span><small>ABILITY</small><b id="hud-ability-name">AEGIS FIELD</b></span><kbd>Q</kbd></div><div class="elims-hud"><small>ELIMS</small><b id="elim-count">0</b></div></div>
+          <div class="controls-row"><div class="move-pad" aria-label="Touch movement"><button data-move="up" aria-label="Move up">▲</button><div><button data-move="left" aria-label="Move left">◀</button><button data-move="down" aria-label="Move down">▼</button><button data-move="right" aria-label="Move right">▶</button></div></div><div class="key-guide"><span><kbd>WASD</kbd> MOVE</span><span><kbd>MOUSE</kbd> AIM / FIRE</span><span><kbd>Q</kbd> ABILITY</span><span><kbd>R</kbd> RELOAD</span></div><button id="ability-button" class="ability-button"><span id="button-ability-icon">⬟</span><b id="button-ability-name">AEGIS FIELD</b><kbd>Q</kbd></button><button id="fire-button" class="fire-button"><b>FIRE</b><small>HOLD</small></button></div>
+        </section>
+        <div class="lower-grid">
+          <section class="panel squad-panel"><div class="mini-title"><span><small>03 / SQUAD LINK</small><b>HORIZON CREW</b></span><span class="status-live"><i></i> CONNECTED</span></div><div id="squad-list" class="squad-list"><div class="squad-row"><span class="squad-mark">W</span><span><b>WARDEN</b><small>YOU · FRONT LINE</small></span><i><u></u></i></div><div class="squad-row"><span class="squad-mark green">M</span><span><b>MEDIC</b><small>SUPPORT · BOT</small></span><i><u></u></i></div><div class="squad-row"><span class="squad-mark gold">R</span><span><b>RANGER</b><small>DAMAGE · BOT</small></span><i><u></u></i></div></div></section>
+          <section class="panel feed-panel"><div class="mini-title"><span><small>04 / MATCH SIGNAL</small><b>FIELD FEED</b></span><span class="feed-mark">⌁</span></div><div id="feed" class="feed" aria-live="polite"><p><i>01</i><span>Choose a hero and begin the local drill.</span></p></div></section>
+          <p class="disclaimer">ⓘ Local offline prototype. Hero kits, objective timing, bots, damage, and scoring are original demo rules.</p>
+        </div>
+      </section>
+    </main>
+    <footer><span>BEACONFALL · LOCAL HERO BRAWL</span><span>ORIGINAL PLAYABLE PROTOTYPE</span><span>NO OFFICIAL GAME ASSETS</span></footer>
+  </div>
+</body>
+</html>
