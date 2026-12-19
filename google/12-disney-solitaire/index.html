@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182440">
+  <meta name="description" content="A storybook Tripeaks solitaire prototype inspired by Disney Solitaire.">
+  <title>Disney Solitaire — Storybook Journey</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Disney Solitaire home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-copy"><strong>Disney Solitaire</strong><small>STORYBOOK JOURNEY</small></span>
+      </a>
+      <div class="top-actions">
+        <div class="wallet-pill" aria-label="Gold coins"><span aria-hidden="true">✧</span><b id="coin-count">180</b><small>GOLD</small></div>
+        <button class="icon-button collection-shortcut" data-action="collection" aria-label="Open postcard collection" title="Postcard collection">▧</button>
+        <button class="icon-button" data-action="settings" aria-label="Settings" title="Settings">⚙</button>
+      </div>
+    </header>
+
+    <main class="game-layout" id="home">
+      <section class="play-column" aria-label="Solitaire game">
+        <section class="story-card" aria-labelledby="story-title">
+          <div class="story-art" role="img" aria-label="Original illustration of a moonlit storybook castle under a starry sky">
+            <svg viewBox="0 0 460 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#36417d"/><stop offset=".52" stop-color="#9579aa"/><stop offset="1" stop-color="#f0a77e"/></linearGradient>
+                <linearGradient id="hill" x1="0" x2="1"><stop stop-color="#33456f"/><stop offset="1" stop-color="#53698b"/></linearGradient>
+              </defs>
+              <rect width="460" height="200" fill="url(#sky)"/>
+              <circle cx="360" cy="48" r="25" fill="#fff0bd" opacity=".93"/>
+              <circle cx="370" cy="40" r="24" fill="#6f6593" opacity=".74"/>
+              <g fill="#fff5d6" opacity=".9"><path d="M53 38l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M122 65l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z"/><path d="M290 25l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="198" cy="44" r="2"/><circle cx="255" cy="78" r="1.8"/><circle cx="420" cy="93" r="1.7"/></g>
+              <path d="M0 151Q72 116 144 151T288 146T460 142V200H0Z" fill="url(#hill)"/>
+              <g fill="#344160" stroke="#e8bf87" stroke-width="2">
+                <path d="M157 143V95l24-18 24 18v48z"/><path d="M194 145V65l30-22 30 22v80z"/><path d="M241 143V91l23-18 23 18v52z"/>
+                <path d="M151 99l30-24 30 24zM187 68l37-29 37 29zM235 95l29-24 29 24z" fill="#efbd78"/>
+                <path d="M218 44V27l6-7 6 7v18z" fill="#eabf7b"/><path d="M223 20l1-13 9 11z" fill="#f6dc9e" stroke="none"/>
+              </g>
+              <g fill="#f7d79d"><rect x="175" y="111" width="8" height="14" rx="4"/><rect x="218" y="90" width="8" height="15" rx="4"/><rect x="254" y="108" width="8" height="13" rx="4"/><path d="M213 145v-17q9-16 18 0v17z"/></g>
+              <path d="M0 175q48-24 102 5t113-5 114 7 131-4v22H0z" fill="#283750" opacity=".9"/>
+            </svg>
+            <span class="art-label">A POSTCARD IN PROGRESS</span>
+          </div>
+          <div class="story-copy">
+            <div class="story-meta"><span class="eyebrow">YOUR STORYBOOK</span><span class="chapter-pill" id="chapter-label">CHAPTER 01</span></div>
+            <h1 id="story-title">The Moonlit Kingdom</h1>
+            <p>Every cleared peak brings one little piece of the postcard back to life.</p>
+            <div class="story-progress-label"><span>Postcard pieces</span><b id="postcard-progress-text">1 / 5</b></div>
+            <div class="progress-track" aria-label="Postcard completion"><span id="postcard-progress" style="width:20%"></span></div>
+            <button class="text-link" data-action="collection">View postcard album <span aria-hidden="true">↗</span></button>
+          </div>
+        </section>
+
+        <section class="table-card" aria-label="Tripeaks card table">
+          <header class="table-heading">
+            <div><span class="eyebrow">TRIPEAKS SOLITAIRE</span><h2 id="level-title">Level 1 <span class="level-star">✦</span></h2></div>
+            <div class="streak-meter"><span class="streak-icon" aria-hidden="true">✧</span><span><small>BEST STREAK</small><b id="streak-count">0</b></span></div>
+          </header>
+          <div class="goal-strip">
+            <span class="goal-icon" aria-hidden="true">♧</span>
+            <span><b>Clear the three peaks</b><small>Play a card one rank above or below the waste card.</small></span>
+            <span class="deck-count"><small>DRAW PILE</small><b id="stock-count">23</b></span>
+          </div>
+          <div class="table-felt">
+            <div class="peak-groups" id="peak-groups" aria-label="Three card peaks"></div>
+            <div class="base-row" id="base-row" aria-label="Cards covering the peaks"></div>
+            <div class="table-controls">
+              <button class="stock-button" id="stock-button" aria-label="Draw a card from the stock">
+                <span class="stock-stack"><i></i><i></i><b>✦</b></span><span class="pile-label">DRAW <b id="stock-label-count">23</b></span>
+              </button>
+              <div class="waste-stack"><span class="pile-label">WASTE</span><div id="waste-card" class="waste-card"></div></div>
+              <div class="power-ups">
+                <button class="power-up" id="wild-button" aria-label="Use a wild star"><span class="power-art">✧</span><span>Wild star <b id="wild-count">1</b></span></button>
+                <button class="power-up add-cards" id="extra-cards-button" aria-label="Add five extra cards for 75 gold"><span class="power-art">+5</span><span>Extra cards <b>75 ✧</b></span></button>
+              </div>
+            </div>
+            <p class="table-message" id="table-message" aria-live="polite">Choose a highlighted card, or draw from the pile.</p>
+          </div>
+          <footer class="table-footer"><span><i class="dot"></i> Free-to-play demo · progress saves on this device</span><button class="restart-button" id="restart-button">↻ Restart deal</button></footer>
+        </section>
+      </section>
+
+      <aside class="side-rail" aria-label="Challenges and collections">
+        <section class="side-card daily-card">
+          <div class="side-heading"><span class="side-icon daily-icon">☀</span><span><small class="eyebrow">A LITTLE EACH DAY</small><h2>Daily challenge</h2></span><span class="today-tag">TODAY</span></div>
+          <p>Clear 8 cards to find a star hiding in today’s sky.</p>
+          <div class="daily-progress-line"><div class="progress-track"><span id="daily-progress" style="width:0%"></span></div><b id="daily-count">0 / 8</b></div>
+          <button class="side-cta daily-cta" id="daily-button" data-action="daily">See today’s challenge <span>›</span></button>
+        </section>
+        <section class="side-card event-card">
+          <div class="side-heading"><span class="side-icon event-icon">✧</span><span><small class="eyebrow">LIMITED-TIME EVENT</small><h2>Starfall festival</h2></span></div>
+          <p>Collect stars from each cleared deal and fill the sky lantern.</p>
+          <div class="event-progress-line"><div class="progress-track"><span id="event-progress" style="width:0%"></span></div><b id="event-count">0 / 3</b></div>
+          <button class="subtle-link" data-action="event">Event details <span>↗</span></button>
+        </section>
+        <section class="side-card album-card">
+          <div class="side-heading"><span class="side-icon album-icon">▧</span><span><small class="eyebrow">COLLECT &amp; KEEP</small><h2>Postcard album</h2></span></div>
+          <div class="album-preview"><div class="mini-postcard"><span>✦</span><small>MOONLIT<br>KINGDOM</small></div><div class="album-copy"><b id="album-scene-count">0 scenes complete</b><small>Stories become keepsakes here.</small></div></div>
+          <button class="side-cta album-cta" data-action="collection">Open album <span>›</span></button>
+        </section>
+        <section class="side-card tip-card"><span class="tip-star">✦</span><p><b>Little tip</b><br>Try to uncover cards that hide two others. One good clear can open up a whole peak.</p></section>
+      </aside>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close dialog">×</button>
+      <div class="modal-illustration" id="modal-art" aria-hidden="true">✦</div>
+      <span class="eyebrow" id="modal-kicker">STORYBOOK JOURNEY</span>
+      <h2 id="modal-title">A new story awaits</h2>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </section>
+  </div>
+</body>
+</html>
