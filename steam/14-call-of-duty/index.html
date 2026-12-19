@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#101510">
+  <meta name="description" content="A local top-down Battle Royale and Resurgence training simulation.">
+  <title>Signal Break · Call of Duty training sim</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app-shell">
+    <section id="briefing-screen" class="screen briefing-screen is-active" aria-labelledby="briefing-title">
+      <header class="briefing-header">
+        <a class="brand" href="#briefing" aria-label="Signal Break field training">
+          <span class="brand-mark" aria-hidden="true"><i></i><b></b><em></em></span>
+          <span><strong>FIELD<span>OPS</span></strong><small>CALL OF DUTY TRAINING SIM</small></span>
+        </a>
+        <div class="header-status"><span class="status-dot"></span>LOCAL TRAINING NETWORK <b>●</b></div>
+        <div class="operator-profile"><span class="profile-avatar">R</span><span><small>OPERATOR · BEST ELIMS</small><b>ROOK-07</b></span><span class="profile-rank" id="operator-best">00</span></div>
+      </header>
+
+      <div class="briefing-layout">
+        <section class="briefing-copy">
+          <div class="season-line"><span>WARZONE FIELD EXERCISE</span><i></i><span>SOLO QUEUE</span></div>
+          <h1 id="briefing-title">SIGNAL<br><span>BREAK</span></h1>
+          <p class="briefing-lede">Drop into the training perimeter. Watch the circle, gather supplies, and outlast every hostile operator.</p>
+
+          <div class="mode-label"><span>01</span> SELECT YOUR OPERATION</div>
+          <div class="mode-grid" role="group" aria-label="Select operation">
+            <button class="mode-card selected" data-mode="br" type="button" aria-pressed="true">
+              <span class="mode-icon br-icon" aria-hidden="true"><i></i><b></b><em></em></span>
+              <span class="mode-title"><strong>BATTLE ROYALE</strong><small>ONE LIFE · LAST OPERATOR STANDING</small></span>
+              <span class="mode-check">✓</span>
+            </button>
+            <button class="mode-card" data-mode="resurgence" type="button" aria-pressed="false">
+              <span class="mode-icon resurgence-icon" aria-hidden="true"><i></i><b></b><em></em></span>
+              <span class="mode-title"><strong>RESURGENCE</strong><small>REDEPLOY · RETURN TO THE FIGHT</small></span>
+              <span class="mode-check">✓</span>
+            </button>
+          </div>
+
+          <div class="deploy-row">
+            <button id="deploy-button" class="deploy-button" type="button"><span>DEPLOY TO TRAINING</span><b aria-hidden="true">↗</b></button>
+            <p><span class="deploy-pulse"></span> Private local match · 6 simulated opponents</p>
+          </div>
+
+          <div class="briefing-footnote"><span>BRIEFING // 14-07</span><span>NO ACCOUNT REQUIRED</span><span>BUILD 01.01</span></div>
+        </section>
+
+        <aside class="briefing-intel" aria-label="Operation map and briefing">
+          <div class="intel-topline"><span><i class="live-indicator"></i> TRAINING ZONE</span><span>GRID 07 / 14</span></div>
+          <div class="preview-map" aria-hidden="true">
+            <div class="preview-grid"></div>
+            <div class="preview-road road-one"></div><div class="preview-road road-two"></div>
+            <div class="preview-river"></div>
+            <div class="preview-zone"><i></i></div>
+            <div class="preview-building pbuild-a"></div><div class="preview-building pbuild-b"></div><div class="preview-building pbuild-c"></div><div class="preview-building pbuild-d"></div>
+            <div class="preview-player"><i></i><b>YOU</b></div>
+            <span class="map-pin pin-a">A</span><span class="map-pin pin-b">B</span><span class="map-pin pin-c">C</span>
+            <div class="map-coordinates"><span>N 44° 08′</span><span>E 12° 31′</span></div>
+          </div>
+          <div class="intel-data">
+            <div><small>MISSION</small><b>LAST SIGNAL</b></div>
+            <div><small>PERIMETER</small><b>ASHEN RIDGE</b></div>
+            <div><small>THREAT LEVEL</small><b class="threat">ELEVATED <i>▲▲▲</i></b></div>
+          </div>
+          <div class="briefing-note"><span class="note-symbol">!</span><p><b>FIELD NOTE</b> Safe area contracts during the match. Supply packs can replenish ammunition, armor, or medical gear.</p></div>
+        </aside>
+      </div>
+      <footer class="briefing-footer"><span>TACTICAL TRAINING // FIELD EXERCISE</span><span>ALL SIMULATIONS ARE LOCAL AND UNSCORED</span><span>© FIELD OPS LAB</span></footer>
+    </section>
+
+    <section id="match-screen" class="screen match-screen" aria-label="Signal Break match">
+      <div class="match-frame" id="match-frame">
+        <canvas id="arena" aria-label="Top-down combat training arena. Move with WASD and aim with the pointer."></canvas>
+
+        <div class="match-topbar">
+          <div class="match-brand"><span class="brand-mark small-mark" aria-hidden="true"><i></i><b></b><em></em></span><span><b>FIELDOPS</b><small id="match-mode-label">BATTLE ROYALE</small></span></div>
+          <div class="zone-readout"><span class="zone-ring-icon">◉</span><span><small id="zone-caption">SAFE AREA</small><b id="zone-timer">02:30</b></span><i id="zone-progress" class="zone-progress"><b></b></i></div>
+          <div class="match-count"><span class="count-icon">♟</span><span><small>HOSTILES</small><b id="hostile-count">06</b></span><span class="match-divider"></span><span class="count-icon kill-count-icon">✕</span><span><small>ELIMS</small><b id="kill-count">00</b></span></div>
+          <button id="leave-button" class="leave-button" type="button" aria-label="Return to briefing">EXIT</button>
+        </div>
+
+        <div class="top-objective" id="objective-banner"><span class="objective-icon">◈</span><span><b id="objective-title">CLEAR THE PERIMETER</b><small id="objective-subtitle">Eliminate hostiles · stay inside the signal ring</small></span></div>
+
+        <aside class="mini-map-wrap" aria-label="Tactical minimap">
+          <div class="mini-map-label"><span>ASHEN RIDGE</span><span>N ↑</span></div>
+          <canvas id="mini-map" width="180" height="180" aria-label="Minimap with player, hostiles, and safe zone"></canvas>
+          <div class="mini-map-footer"><span><i class="key-dot player-dot"></i> OPERATOR</span><span><i class="key-dot enemy-dot"></i> HOSTILE</span></div>
+        </aside>
+
+        <div class="kill-feed" id="kill-feed" aria-live="polite"></div>
+        <div class="interact-prompt" id="interact-prompt"><span class="keycap">E</span><span id="interact-label">COLLECT SUPPLY</span></div>
+        <div class="combat-toast" id="combat-toast" role="status" aria-live="polite"></div>
+
+        <div class="bottom-hud">
+          <div class="vitals-panel">
+            <div class="vital-line"><span class="vital-symbol health-symbol">✚</span><span class="vital-name">VITALS</span><span class="vital-value" id="health-value">100</span></div>
+            <div class="vital-bar health-bar"><i id="health-fill"></i></div>
+            <div class="vital-line armor-line"><span class="vital-symbol armor-symbol">⬡</span><span class="vital-name">ARMOR</span><span class="vital-value" id="armor-value">100</span></div>
+            <div class="vital-bar armor-bar"><i id="armor-fill"></i></div>
+            <div class="plates-count"><span id="plate-pips">● ●</span><small>PLATES</small></div>
+          </div>
+          <div class="combat-hint" id="combat-hint"><span>WASD</span> MOVE <i>·</i> <span>MOUSE</span> AIM / FIRE <i>·</i> <span>E</span> LOOT</div>
+          <div class="weapon-panel">
+            <div class="weapon-info"><small>PRIMARY // FIELD RIFLE</small><b id="weapon-name">RANGER 5.56</b><div class="weapon-tags"><span>AUTO</span><span>5.56 MM</span></div></div>
+            <div class="ammo-readout"><b id="ammo-mag">30</b><span>/</span><small id="ammo-reserve">120</small><small class="ammo-label">AMMO</small></div>
+            <div class="reload-meter" id="reload-meter"><i></i></div>
+          </div>
+        </div>
+
+        <div class="touch-controls" aria-label="Touch controls">
+          <div class="stick-shell" id="stick-shell" aria-label="Movement joystick"><div class="stick-ring"></div><div class="stick-knob" id="stick-knob"></div></div>
+          <div class="touch-buttons">
+            <button id="touch-plate" class="touch-action" type="button"><b>⬡</b><small>PLATE</small></button>
+            <button id="touch-reload" class="touch-action" type="button"><b>↻</b><small>RELOAD</small></button>
+            <button id="touch-fire" class="touch-fire" type="button"><span>FIRE</span></button>
+          </div>
+        </div>
+
+        <div class="result-backdrop" id="result-backdrop" hidden>
+          <section class="result-card" role="dialog" aria-modal="true" aria-labelledby="result-title">
+            <div class="result-kicker"><i></i> TRAINING REPORT // ASHEN RIDGE</div>
+            <h2 id="result-title">MISSION COMPLETE</h2>
+            <p id="result-copy">You cleared the perimeter.</p>
+            <div class="result-stats"><div><small>ELIMINATIONS</small><b id="result-elims">0</b></div><div><small>SURVIVAL</small><b id="result-survival">00:00</b></div><div><small>SUPPLIES</small><b id="result-loot">0</b></div></div>
+            <div class="result-actions"><button id="retry-button" class="deploy-button" type="button"><span>RUN IT BACK</span><b>↻</b></button><button id="briefing-button" class="secondary-button" type="button">RETURN TO BRIEFING</button></div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

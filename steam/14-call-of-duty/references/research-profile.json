@@ -1,0 +1,34 @@
+{
+  "key": "steam-1938090",
+  "title": "Call of Duty®",
+  "researched_at": "2026-12-19",
+  "analyst": "Codex",
+  "positioning": "The supplied Steam snapshot presents Call of Duty as a bundle of current franchise experiences: Modern Warfare 4, Black Ops 7, and Warzone. Its description identifies Warzone as a free-to-play combat arena with Battle Royale and Resurgence. The bundle ranked 14 in the captured Steam concurrent-player snapshot on December 18, 2026, with 58,987 concurrent players and a 66,572 peak. Those values describe one captured moment, not sales or retention.",
+  "gameplay": "The store evidence supports a broad combat loop built around entering a Battle Royale or Resurgence match and fighting other players in a combat arena. It does not document match sizes, maps, weapon behavior, equipment, circle schedules, redeploy conditions, or controls. A local top-down survival exercise can demonstrate movement, aiming, firing, supply collection, a shrinking safe zone, and a last-operator outcome, but these mechanics are prototype assumptions rather than verified Warzone rules.",
+  "systems": "The listing also advertises separate Modern Warfare and Black Ops experiences and shared Call of Duty Points functionality across named products. The evidence does not establish cross-title inventory details, progression rules, or the current catalog of content. Recent English-language reviews in the supplied sample mention shooting and gunplay, server registration or desynchronization, skill-based matchmaking frustration, and currency or content decisions. The sample is recent and self-selected; these are reports and opinions, not verified defect rates or representative sentiment.",
+  "monetization": "The Steam entry is a franchise listing and is not marked free. Its description says Warzone is free-to-play and describes Call of Duty Points as an in-game currency usable in some listed games with CP functionality. It does not provide a complete Warzone store catalog, current prices, progression costs, or a reliable account of what purchases carry between products. Avoid inferring monetization details for the whole franchise from this listing.",
+  "success_factors": [
+    {"title":"Distinct combat modes create clear match goals","analysis":"Battle Royale and Resurgence are explicitly named as Warzone modes. Their labels promise different survival rhythms, but the supplied listing gives no rules beyond those names. A prototype can let players choose between one-life survival and a local redeploy variant as a readable interpretation, then describe the invented rules clearly."},
+    {"title":"Combat feedback and stable hit registration matter to trust","analysis":"Several supplied reviews praise the core gunplay while others complain about desynchronization and shots that do not register. These competing comments suggest that readable hit feedback and reliable local simulation are useful prototype goals; the small review sample cannot measure live server quality."},
+    {"title":"A shrinking safe area gives survival a changing objective","analysis":"Battle Royale and Resurgence are survival arena formats, but this store snapshot does not specify a circle mechanic. The prototype's closing perimeter makes movement pressure legible and is an explicitly invented scenario assumption."}
+  ],
+  "risks": [
+    "The bundle listing combines several separately downloadable games, so its concurrent-player and review data should not be treated as measurements for one specific Warzone mode.",
+    "The 50 supplied recent reviews are self-selected. Complaints about desynchronization, matchmaking, or currency do not establish prevalence, root cause, or current system behavior.",
+    "The evidence is insufficient to reproduce a live map, weapon balance, player count, economy, account progression, matchmaking, or multiplayer backend."
+  ],
+  "takeaways": [
+    "Use an original training arena and label local enemies, weapon values, safe-zone timing, supply drops, and redeploy rules as demo assumptions.",
+    "Prioritize direct hit feedback, clear ammunition and health state, and a visible match objective because the supplied feedback makes shooting reliability salient.",
+    "Keep franchise-wide currency and separately sold content out of the prototype economy; the snapshot does not provide enough detail for a faithful store or account system."
+  ],
+  "feedback": {
+    "positive": [{"theme":"Some recent reviewers say the gunplay is good or make lighthearted comments about chaotic match situations. These individual remarks do not establish overall satisfaction.","review_ids":["240578645","243635250"]}],
+    "negative": [
+      {"theme":"Reviewers report shots not registering, desynchronization, server problems, and matchmaking that feels overly competitive. These are player reports, not independently verified failure rates.","review_ids":["240578645","243303818","242809857"]},
+      {"theme":"One reviewer reports missing Call of Duty Points after a technical error. The supplied sample cannot verify the account-specific event or resolution.","review_ids":["243303818"]}
+    ],
+    "caveat":"The profile uses the supplied Steam listing and up to 50 recent English-language user reviews captured on December 18, 2026. Recent, self-selected reviews are not representative of all players and do not independently verify technical or commercial claims."
+  },
+  "sources": [{"label":"Supplied Steam store and player snapshot","file":"references/store-evidence.json"}]
+}
