@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101614">
+  <title>Site Zero · Tactical Breach</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">SZ</span><div><p class="eyebrow">TACTICAL OPERATIONS SIMULATOR</p><h1>SITE <span>ZERO</span></h1></div></div>
+      <div class="match-state"><i></i><span id="match-state">TRAINING SECTOR · LOCAL MATCH</span></div>
+      <button class="reset-button" id="reset-match">NEW MATCH</button>
+    </header>
+
+    <section class="match-strip" aria-label="Match score">
+      <div class="match-stat"><small>ROUND</small><b id="round-number">01 / 03</b></div>
+      <div class="match-stat"><small>YOUR SIDE</small><b id="player-side">ATTACK</b></div>
+      <div class="match-stat"><small>PHASE</small><b id="phase-name">PREP PHASE</b></div>
+      <div class="scoreboard"><span class="attack-score"><small>ATTACKERS</small><b id="attack-score">0</b></span><i>:</i><span class="defend-score"><small>DEFENDERS</small><b id="defend-score">0</b></span></div>
+    </section>
+
+    <section class="briefing panel">
+      <div class="briefing-copy"><p class="eyebrow" id="briefing-label">MISSION BRIEF · ATTACKERS</p><h2 id="briefing-title">Read the site. Make the opening.</h2><p id="briefing-copy">Use a drone for one sweep, select a soft wall to breach, then begin the round. Clear the defenders or plant and protect the device.</p></div>
+      <div class="briefing-actions" id="briefing-actions">
+        <button class="action-button secondary" id="scan-button">⌖ <span>DRONE SWEEP</span><small>Reveal defender positions</small></button>
+        <button class="action-button secondary" id="prep-button">▧ <span>BREACH PANEL</span><small>Choose a soft wall first</small></button>
+        <button class="action-button primary" id="start-round">BEGIN ROUND <b>→</b></button>
+      </div>
+      <div class="briefing-actions hidden" id="defense-actions">
+        <button class="action-button secondary" id="reinforce-button">▤ <span>REINFORCE WALL</span><small>Choose a soft wall first</small></button>
+        <button class="action-button secondary" id="trap-button">⌁ <span>PLACE ENTRY TRAP</span><small>Choose an open tile first</small></button>
+        <button class="action-button primary" id="defense-start">BEGIN ROUND <b>→</b></button>
+      </div>
+    </section>
+
+    <div class="game-layout">
+      <aside class="left-rail">
+        <section class="panel operator-panel">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR FIRETEAM</p><h2 id="team-title">Attack operators</h2></div><span class="count-badge" id="operator-count">5 ACTIVE</span></div>
+          <div class="operator-list" id="operator-list"></div>
+          <p class="rail-note">Choose one operator, then Move, Fire, or use the objective. Each living operator gets one action per cycle.</p>
+        </section>
+        <section class="panel action-panel">
+          <div class="panel-heading"><div><p class="eyebrow">SELECTED OPERATOR</p><h2 id="selected-name">Choose a teammate</h2></div><span class="role-chip" id="selected-role">READY</span></div>
+          <p class="selected-copy" id="selected-copy">Select an operator to see their kit and condition.</p>
+          <div class="health-row"><span>VITALS</span><div class="health-track"><i id="selected-health"></i></div><b id="selected-health-value">—</b></div>
+          <div class="action-grid" id="combat-actions">
+            <button class="combat-button" data-action="move" id="move-button">⇢ <span>MOVE</span><small>One tile</small></button>
+            <button class="combat-button" data-action="shoot" id="shoot-button">◎ <span>FIRE</span><small>Visible target</small></button>
+            <button class="combat-button" data-action="gadget" id="gadget-button">✦ <span>GADGET</span><small id="gadget-hint">Operator ability</small></button>
+            <button class="combat-button objective-button" data-action="objective" id="objective-button">▣ <span id="objective-label">OBJECTIVE</span><small>Plant or defuse</small></button>
+          </div>
+          <button class="end-turn" id="end-turn">END TEAM CYCLE <span>↻</span></button>
+          <p class="action-hint" id="action-hint" aria-live="polite">The round begins after preparation.</p>
+        </section>
+      </aside>
+
+      <section class="map-panel panel" aria-label="Tactical site map">
+        <div class="map-header"><div><p class="eyebrow">FACILITY 04 · LOWER FLOOR</p><h2>Training House</h2></div><div class="map-legend"><span><i class="legend-ally"></i> TEAM</span><span><i class="legend-hostile"></i> HOSTILE</span><span><i class="legend-objective"></i> SITE</span></div></div>
+        <div class="map-status"><span id="map-status">Select a wall or location during prep.</span><span id="device-status">DEVICE · SECURE</span></div>
+        <div class="map-wrap"><div class="tactical-map" id="tactical-map" role="grid" aria-label="Click map tiles to choose a target or move an operator"></div><div class="map-overlay" id="map-overlay" hidden><div><b id="overlay-title">ROUND COMPLETE</b><span id="overlay-copy"></span><button id="next-round">NEXT ROUND <i>→</i></button></div></div></div>
+        <div class="map-footer"><span><i class="live-dot"></i> SIMULATED 5v5 · TURN-BASED DRILL</span><span id="cycle-label">PREPARATION ORDERS · 2</span></div>
+      </section>
+
+      <aside class="right-rail">
+        <section class="panel objective-panel"><div class="panel-heading"><div><p class="eyebrow">BOMB SITE</p><h2>Secure the device</h2></div><span class="site-mark">A</span></div><p id="objective-copy">Attackers must reach the marked site and plant. Defenders can stop the plant or defuse it after an attack.</p><div class="objective-progress"><div><span id="bomb-label">DEVICE STATUS</span><b id="bomb-timer">SAFE</b></div><div class="progress-line"><i id="bomb-progress"></i></div></div><div class="site-card"><span class="site-icon">▣</span><span><b>OBJECTIVE A</b><small>LOWER ARCHIVE · GRID 6 / 3</small></span><span class="site-live" id="site-live">SECURE</span></div></section>
+        <section class="panel intel-panel"><div class="panel-heading"><div><p class="eyebrow">FIELD INTEL</p><h2>Round log</h2></div><span class="local-tag">LOCAL</span></div><div class="intel-log" id="intel-log" aria-live="polite"></div></section>
+        <section class="panel rules-panel"><p class="eyebrow">TACTICAL NOTES</p><p>Walls block movement and sight. Soft panels can be breached; reinforced panels take more. A drone sweep reveals the defending setup before the push.</p><p>Round sides alternate. First team to two round wins takes the drill.</p></section>
+      </aside>
+    </div>
+    <footer class="footer"><span>SITE ZERO · LOCAL TACTICAL PROTOTYPE</span><span>CLICK A TILE TO SELECT A TARGET <i>·</i> KEYS 1–4 SELECT ACTIONS</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
