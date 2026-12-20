@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="A local daily word puzzle and mini crossword collection.">
+  <title>Daily Letter Club · Word puzzles</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" type="button" data-screen="games" aria-label="Daily Letter Club games home">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-copy"><small>A DAILY PUZZLE CLUB</small><b>LETTER CLUB</b></span>
+      </button>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-button active" type="button" data-screen="games" aria-current="page">Games</button>
+        <button class="nav-button" type="button" data-screen="stats">Stats</button>
+      </nav>
+      <button class="profile-button" type="button" aria-label="Local player profile"><span>J</span></button>
+    </header>
+
+    <main>
+      <section id="games-screen" class="screen" aria-labelledby="home-title">
+        <div class="welcome-row">
+          <div><p class="eyebrow" id="today-label">YOUR DAILY PUZZLES</p><h1 id="home-title">Make a little room for words.</h1><p class="welcome-copy">Two small puzzles. A fresh pause in your day.</p></div>
+          <div class="streak-pill"><span aria-hidden="true">✦</span><div><b id="home-streak">0</b><small>DAY STREAK</small></div></div>
+        </div>
+
+        <section class="daily-section" aria-labelledby="daily-heading">
+          <div class="section-heading"><div><p class="eyebrow">THE DAILY SET</p><h2 id="daily-heading">Pick up where you like.</h2></div><span class="set-count"><b id="puzzles-done">0</b> / 2 complete</span></div>
+          <div class="puzzle-cards">
+            <button class="puzzle-card wordle-card" type="button" data-open="wordle">
+              <span class="card-top"><span class="game-kicker">FIVE LETTERS · SIX GUESSES</span><span class="card-arrow" aria-hidden="true">↗</span></span>
+              <span class="wordle-preview" aria-hidden="true"><i class="tile tile-correct">C</i><i class="tile tile-present">L</i><i class="tile">O</i><i class="tile">V</i><i class="tile">E</i></span>
+              <span class="card-copy"><b>Wordle</b><small>Find the hidden word.</small></span>
+              <span class="card-bottom"><span id="wordle-card-status">READY WHEN YOU ARE</span><span class="card-play">Play <b aria-hidden="true">→</b></span></span>
+            </button>
+            <button class="puzzle-card crossword-card" type="button" data-open="crossword">
+              <span class="card-top"><span class="game-kicker">A POCKET-SIZE CROSSWORD</span><span class="card-arrow" aria-hidden="true">↗</span></span>
+              <span class="crossword-preview" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>·</i><i>·</i><i>·</i><i>·</i><i>·</i><i>·</i><i>·</i><i>·</i><i>·</i><i>·</i><i>·</i><i>·</i></span>
+              <span class="card-copy"><b>Mini Crossword</b><small>Clues that cross paths.</small></span>
+              <span class="card-bottom"><span id="crossword-card-status">4 ACROSS · 4 DOWN</span><span class="card-play">Play <b aria-hidden="true">→</b></span></span>
+            </button>
+          </div>
+        </section>
+
+        <section class="lower-row" aria-label="Your puzzle progress">
+          <article class="progress-card"><div class="progress-icon" aria-hidden="true">▦</div><div><p class="eyebrow">A FEW MINUTES, WELL SPENT</p><h2>Small wins add up.</h2><p>Finish a puzzle to fill today’s page. Your local results stay on this device.</p></div><span class="page-mark" aria-hidden="true">01<br><small>DAILY</small></span></article>
+          <article class="note-card"><span class="note-star" aria-hidden="true">✳</span><p class="eyebrow">A NOTE FROM THE CLUB</p><p>Play at your own pace. There’s no timer and no account to set up.</p><button type="button" data-help>How this demo works <span aria-hidden="true">→</span></button></article>
+        </section>
+      </section>
+
+      <section id="wordle-screen" class="screen game-screen" hidden aria-labelledby="wordle-title">
+        <div class="game-toolbar"><button class="back-button" type="button" data-screen="games"><span aria-hidden="true">←</span> All games</button><span class="toolbar-label">DAILY WORD · LOCAL SAMPLE</span><button class="help-button" type="button" data-help aria-label="How to play Wordle">?</button></div>
+        <article class="game-panel wordle-panel">
+          <header class="game-heading"><p class="eyebrow">PUZZLE 01 · WORD GAME</p><h1 id="wordle-title">Wordle</h1><p>Guess the five-letter word in six tries.</p></header>
+          <div id="wordle-board" class="wordle-board" role="grid" aria-label="Six rows of five letter squares"></div>
+          <p id="wordle-message" class="game-message" role="status" aria-live="polite">Type a word, then press Enter.</p>
+          <div id="wordle-keyboard" class="wordle-keyboard" aria-label="On-screen letter keyboard"></div>
+          <div class="game-actions"><span>Green = right place · Gold = in the word</span><button type="button" class="text-button" data-reset="wordle">Replay sample</button></div>
+        </article>
+      </section>
+
+      <section id="crossword-screen" class="screen game-screen" hidden aria-labelledby="crossword-title">
+        <div class="game-toolbar"><button class="back-button" type="button" data-screen="games"><span aria-hidden="true">←</span> All games</button><span class="toolbar-label">MINI · LOCAL SAMPLE</span><button class="help-button" type="button" data-help aria-label="How to play the crossword">?</button></div>
+        <article class="game-panel crossword-panel">
+          <header class="game-heading crossword-heading"><div><p class="eyebrow">PUZZLE 02 · MINI CROSSWORD</p><h1 id="crossword-title">A square little puzzle.</h1><p>Tap a square or clue. The crossings will help.</p></div><div class="crossword-meter"><b id="crossword-filled">0</b><span> / 16<br>letters</span></div></header>
+          <div class="crossword-layout">
+            <div class="crossword-board-wrap"><div id="crossword-board" class="crossword-board" role="grid" aria-label="Four by four mini crossword grid"></div><p id="crossword-message" class="game-message" role="status" aria-live="polite">Choose a clue to begin.</p></div>
+            <aside class="clue-panel" aria-label="Crossword clues"><div class="clue-tabs"><button type="button" data-direction="across" class="active" aria-pressed="true">Across <span>4</span></button><button type="button" data-direction="down" aria-pressed="false">Down <span>4</span></button></div><ol id="clue-list" class="clue-list"></ol></aside>
+          </div>
+          <div class="crossword-actions"><span>Arrow keys move · Tab changes direction</span><div><button type="button" class="text-button" data-reset="crossword">Clear grid</button><button type="button" class="check-button" id="check-crossword">Check puzzle</button></div></div>
+        </article>
+      </section>
+
+      <section id="stats-screen" class="screen" hidden aria-labelledby="stats-title">
+        <div class="stats-heading"><p class="eyebrow">YOUR PERSONAL PUZZLE PAGE</p><h1 id="stats-title">Little by little.</h1><p>These numbers are saved only in this browser.</p></div>
+        <div class="stats-grid"><article class="stat-card stat-feature"><span>✦</span><small>CURRENT STREAK</small><b id="stat-streak">0</b><em>days</em></article><article class="stat-card"><small>WORD PUZZLES PLAYED</small><b id="stat-wordle-played">0</b><em>local samples</em></article><article class="stat-card"><small>WORDLE WINS</small><b id="stat-wordle-wins">0</b><em id="stat-win-rate">0% solve rate</em></article><article class="stat-card"><small>MINIS COMPLETED</small><b id="stat-crossword-wins">0</b><em>local samples</em></article></div>
+        <article class="history-card"><p class="eyebrow">MOST RECENT WORDLE</p><h2 id="last-result-title">Your first puzzle is waiting.</h2><div id="last-result-pattern" class="history-pattern" aria-label="Most recent Wordle result"></div><p id="last-result-copy">Finish a local sample to start your history.</p><button type="button" class="text-button" data-screen="games">Back to today’s set</button></article>
+      </section>
+    </main>
+    <footer class="site-footer"><span>DAILY LETTER CLUB</span><span>ORIGINAL OFFLINE PUZZLE DEMO</span></footer>
+  </div>
+
+  <div id="help-dialog" class="dialog-backdrop" hidden>
+    <section class="help-dialog" role="dialog" aria-modal="true" aria-labelledby="help-title"><button class="dialog-close" type="button" data-close-help aria-label="Close help">×</button><p class="eyebrow">A QUICK GUIDE</p><h2 id="help-title">Make yourself at home.</h2><div id="help-copy"><p>Wordle takes five-letter guesses. Green letters are in the right spot, gold letters are somewhere in the answer, and gray letters are not in this sample word.</p><p>In the Mini Crossword, choose Across or Down and fill the shared squares. You can use the on-screen grid, a keyboard, or the Check puzzle button.</p><p>This small demo uses original sample content. It has no account, subscription, live puzzle feed, leaderboard, or network connection.</p></div><button type="button" class="check-button" data-close-help>Got it</button></section>
+  </div>
+</body>
+</html>
