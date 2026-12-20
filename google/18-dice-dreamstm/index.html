@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173c70">
+  <meta name="description" content="A tiny, original dice-and-kingdom board adventure inspired by Dice Dreams.">
+  <title>Dice Dreams · Cloudkeep Isles</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Cloudkeep Isles home"><span class="brand-mark" aria-hidden="true">✦</span><span><b>DICE DREAMS</b><small>CLOUDKEEP ISLES · LOCAL DEMO</small></span></a>
+      <div class="player-chip"><span class="avatar" aria-hidden="true">♙</span><span><small>ISLAND KEEPER</small><b>SKY</b></span></div>
+      <div class="resources" aria-label="Your resources">
+        <div class="resource dice-resource"><span aria-hidden="true">⚄</span><small>DICE</small><b id="dice-count">18</b><button id="gift-button" class="mini-plus" type="button" aria-label="Collect today's free gift">＋</button></div>
+        <div class="resource coin-resource"><span aria-hidden="true">◉</span><small>COINS</small><b id="coin-count">340</b></div>
+        <div class="resource shield-resource"><span aria-hidden="true">⬟</span><small>SHIELDS</small><b id="shield-count">2</b></div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="island-heading" aria-labelledby="island-title">
+        <div><p class="eyebrow">YOUR KINGDOM · ISLAND <span id="island-number">01</span></p><h1 id="island-title">Cloudkeep Cove</h1><p class="subhead">Roll a little, build a little, and see where the next turn takes you.</p></div>
+        <div class="island-progress"><span><b id="build-progress">0 / 9</b> LANDMARK STAGES</span><div class="progress-track"><i id="build-progress-bar"></i></div><small>Finish three landmarks to sail onward</small></div>
+      </section>
+
+      <div class="game-layout">
+        <section class="play-column" aria-label="Dice board and roll controls">
+          <section class="board-card">
+            <div class="board-topline"><div><span class="eyebrow">THE DREAM BOARD</span><h2>Follow the cloud path</h2></div><div class="weather-chip"><span aria-hidden="true">☀</span> BREEZY <small>DEMO WEATHER</small></div></div>
+            <div class="board-frame">
+              <div id="board" class="board-grid" role="group" aria-label="Sixteen-space kingdom board"></div>
+              <div class="board-center" aria-label="Your kingdom landmarks">
+                <div class="center-sky" aria-hidden="true"><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span><span class="sun">✦</span></div>
+                <div class="castle" aria-hidden="true"><i class="tower tower-left"></i><i class="tower tower-mid"></i><i class="tower tower-right"></i><b>♛</b></div>
+                <span class="kingdom-caption">CLOUDKEEP COVE</span>
+                <div class="center-buildings" id="center-buildings" aria-label="Landmark stages"></div>
+                <span class="center-hint" id="center-hint">A tiny kingdom is taking shape</span>
+              </div>
+            </div>
+            <div class="board-legend"><span><i class="legend-dot coin-dot"></i> Coins</span><span><i class="legend-dot action-dot"></i> Action</span><span><i class="legend-dot build-dot"></i> Build</span><span><i class="legend-dot collect-dot"></i> Collection</span></div>
+          </section>
+
+          <section class="roll-card" aria-label="Roll the dice">
+            <div class="roll-row"><div><p class="eyebrow">YOUR NEXT TURN</p><h2 id="turn-title">Ready when you are</h2><p id="turn-message" class="turn-message" aria-live="polite">Choose a roll size, then follow the paw prints.</p></div><div class="last-roll" aria-label="Last dice result"><span class="die" id="die-one">⚄</span><span class="die" id="die-two">⚄</span></div></div>
+            <div class="roll-controls"><div class="multiplier-group" id="multiplier-group" role="group" aria-label="Dice roll size"></div><button id="roll-button" class="roll-button" type="button"><span class="roll-icon" aria-hidden="true">⚄⚄</span><span><b>ROLL DICE</b><small id="roll-cost">USE 1 DICE</small></span><span class="button-arrow" aria-hidden="true">➜</span></button></div>
+            <div class="roll-foot"><span>Every roll has a small surprise</span><span id="round-count">TURN 0</span></div>
+          </section>
+        </section>
+
+        <aside class="side-column">
+          <section class="panel build-panel" aria-labelledby="build-title">
+            <div class="panel-heading"><div><p class="eyebrow">GROW YOUR ISLAND</p><h2 id="build-title">Landmarks</h2></div><span class="panel-stamp">♜</span></div>
+            <p class="build-hint"><b id="craft-star-count">0</b> craft stars · land on Build to earn one</p>
+            <div id="landmark-list" class="landmark-list"></div>
+          </section>
+
+          <section class="panel event-panel" aria-labelledby="event-title">
+            <div class="event-art" aria-hidden="true"><span>✦</span><b>SKY<br>FAIR</b></div>
+            <div class="event-copy"><p class="eyebrow">LOCAL MILESTONE</p><h2 id="event-title">Cloud fair</h2><p>Earn stars as you roll. No timer, no rush.</p><div class="progress-track"><i id="event-bar"></i></div><small><b id="event-count">0 / 8</b> stars · next gift: dice & coins</small></div>
+          </section>
+
+          <section class="panel pet-panel" aria-labelledby="pet-title">
+            <div class="panel-heading"><div><p class="eyebrow">YOUR LITTLE HELPER</p><h2 id="pet-title">Mochi the cloud pup</h2></div><span class="pet-face" aria-hidden="true">🐶</span></div>
+            <div class="pet-content"><div class="pet-meter"><span>Bond · <b id="pet-bond">0</b></span><i><u id="pet-bond-bar"></u></i><small id="treat-count">2 cloud cookies</small></div><button id="feed-button" type="button" class="soft-button">Give a cookie <span>🍪</span></button></div>
+          </section>
+
+          <section class="panel album-panel" aria-labelledby="album-title">
+            <div class="panel-heading"><div><p class="eyebrow">COLLECT LITTLE MOMENTS</p><h2 id="album-title">Sticker album</h2></div><span class="album-count" id="album-count">0 / 6</span></div>
+            <div id="sticker-grid" class="sticker-grid"></div>
+            <p class="micro-copy" id="album-note">A sticker space may surprise you.</p>
+          </section>
+
+          <section class="panel rivals-panel" aria-labelledby="rivals-title">
+            <div class="panel-heading"><div><p class="eyebrow">OFFLINE PLAYMATES</p><h2 id="rivals-title">Nearby kingdoms</h2></div><span class="panel-stamp">♧</span></div>
+            <div id="rival-list" class="rival-list"></div>
+            <p class="micro-copy">These are local practice rivals. No accounts or other players are connected.</p>
+          </section>
+
+          <section class="panel journal-panel" aria-labelledby="journal-title">
+            <div class="panel-heading"><div><p class="eyebrow">KINGDOM JOURNAL</p><h2 id="journal-title">Recent turns</h2></div><span class="panel-stamp">☷</span></div>
+            <ol id="journal-list" class="journal-list"><li><span class="journal-icon">✦</span><span>Your cloud adventure begins.</span></li></ol>
+          </section>
+        </aside>
+      </div>
+      <footer class="footer-note"><span>✦</span> Original offline dice board prototype · Demo rules are local and illustrative.</footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close dialog">×</button>
+      <span class="modal-spark" aria-hidden="true">✦</span><p class="eyebrow" id="modal-kicker">KINGDOM MOMENT</p><h2 id="modal-title">A little surprise</h2><div id="modal-content" class="modal-content"></div><div id="modal-actions" class="modal-actions"></div>
+    </section>
+  </div>
+</body>
+</html>
