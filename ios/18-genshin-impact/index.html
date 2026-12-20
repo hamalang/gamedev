@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#182323">
+  <meta name="description" content="An original offline elemental adventure prototype inspired by Genshin Impact.">
+  <title>Genshin Impact · Dawnpetal Vale</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#game" aria-label="Dawnpetal Vale home"><span class="brand-sigil">✦</span><span><b>DAWNPETAL</b><small>FIELD JOURNAL · LOCAL ADVENTURE</small></span></a>
+      <div class="world-status"><span class="status-dot"></span><span>OFFLINE WORLD</span><i></i><b id="region-label">WINDWARD MEADOW</b></div>
+      <div class="resource-pill"><span>✧</span><b id="gem-count">120</b><small>PRISM</small></div>
+    </header>
+
+    <main id="game" class="game-layout">
+      <section class="play-column" aria-label="Dawnpetal Vale adventure">
+        <div class="scene-heading"><div><p class="eyebrow">THE WINDWARD EXPEDITION</p><h1>Whispers in the <em>Glen</em></h1></div><div class="day-pill"><span>☼</span><span><b>DAY 04</b><small>SOFT BREEZE</small></span></div></div>
+        <div class="world-frame">
+          <canvas id="world" aria-label="Top-down fantasy adventure. Move with WASD or the direction pad. Attack nearby foes, switch party members, and use elemental skills."></canvas>
+          <div class="world-vignette" aria-hidden="true"></div>
+          <div class="world-coordinates"><span>✦</span> DAWNPETAL VALE <i></i><span id="world-clock">09:16</span></div>
+          <div class="mini-compass" aria-hidden="true"><span>N</span><i>⌖</i><b>E</b></div>
+          <div class="quest-marker" id="quest-marker"><span>✧</span><b id="quest-distance">AETHER SEAL</b></div>
+          <div class="scene-callout" id="scene-callout" role="status" aria-live="polite"></div>
+          <div class="start-overlay" id="start-overlay">
+            <div class="overlay-ornament">✦</div><p class="eyebrow">A SMALL ORIGINAL ADVENTURE</p><h2>Follow the <em>wind.</em></h2>
+            <p>Cross a quiet valley, open its forgotten cache, and restore the seal before the mist thickens.</p>
+            <button class="primary-button" id="begin-button" type="button">BEGIN EXPLORATION <span>↗</span></button>
+          </div>
+          <div class="result-overlay" id="result-overlay" hidden>
+            <div class="overlay-ornament">❋</div><p class="eyebrow">EXPEDITION COMPLETE</p><h2>The vale is <em>awake.</em></h2>
+            <p id="result-copy">The old wind seal hums again. You found a new path through the meadow.</p>
+            <div class="reward-row"><span>✧ <b id="reward-prism">80</b><small>PRISM</small></span><span>✦ <b id="reward-emblem">1</b><small>FIELD EMBLEM</small></span></div>
+            <button class="primary-button" id="replay-button" type="button">WANDER AGAIN <span>↻</span></button>
+          </div>
+          <div class="damage-tint" id="damage-tint" aria-hidden="true"></div>
+        </div>
+
+        <section class="combat-dock" aria-label="Party and combat controls">
+          <div class="party-hud">
+            <div class="active-portrait" id="active-portrait"><span id="active-mark">✧</span><i id="active-element">ANEMO</i></div>
+            <div class="active-stats"><div class="active-name-row"><b id="active-name">LYRA</b><span id="active-role">WANDERER</span></div><div class="bar-label"><span>VITALITY</span><b id="hp-label">100 / 100</b></div><div class="meter hp-meter"><i id="hp-fill"></i></div><div class="bar-label energy-label"><span>ELEMENTAL RESOLVE</span><b id="energy-label">20 / 100</b></div><div class="meter energy-meter"><i id="energy-fill"></i></div></div>
+          </div>
+          <div class="party-switch" role="group" aria-label="Switch party character">
+            <button class="party-card active" type="button" data-slot="0" aria-pressed="true"><span class="party-face wind-face">✧</span><span><small>1 · ANEMO</small><b>LYRA</b></span><i>Q</i></button>
+            <button class="party-card" type="button" data-slot="1" aria-pressed="false"><span class="party-face fire-face">✹</span><span><small>2 · PYRO</small><b>EMBER</b></span><i>Q</i></button>
+            <button class="party-card" type="button" data-slot="2" aria-pressed="false"><span class="party-face water-face">❋</span><span><small>3 · HYDRO</small><b>NERI</b></span><i>Q</i></button>
+            <button class="party-card" type="button" data-slot="3" aria-pressed="false"><span class="party-face electric-face">ϟ</span><span><small>4 · ELECTRO</small><b>VOLT</b></span><i>Q</i></button>
+          </div>
+          <div class="action-row" aria-label="Combat actions">
+            <div class="move-pad" aria-label="Movement controls"><span></span><button data-move="up" type="button" aria-label="Move north">▲</button><span></span><button data-move="left" type="button" aria-label="Move west">◀</button><button data-move="down" type="button" aria-label="Move south">▼</button><button data-move="right" type="button" aria-label="Move east">▶</button></div>
+            <div class="action-buttons"><button id="interact-button" class="utility-action" type="button" disabled><span>◇</span><small>INTERACT</small><kbd>E</kbd></button><button id="skill-button" class="skill-action" type="button"><span id="skill-icon">✧</span><small>SKILL</small><kbd>F</kbd><i id="skill-cooldown"></i></button><button id="burst-button" class="burst-action" type="button"><span>✦</span><small>BURST</small><kbd>Q</kbd><i id="burst-ready">20%</i></button><button id="attack-button" class="attack-action" type="button"><span>⚔</span><small>ATTACK</small><kbd>J</kbd></button></div>
+          </div>
+        </section>
+      </section>
+
+      <aside class="side-column">
+        <section class="journal-card panel"><div class="panel-kicker"><span>✦</span> ADVENTURE LOG <b>01</b></div><h2>Whispers in the Glen</h2><p class="quest-flavor">A lone keeper waits beneath the old aqueduct. The wind has gone quiet there.</p><div class="quest-line"><span class="quest-dot"></span><div><b id="objective-title">Find the forgotten cache</b><small id="objective-detail">A faint glimmer sits near the footpath.</small></div></div><div class="quest-progress"><span id="quest-progress-text">0 / 3 tasks</span><i><u id="quest-progress-fill"></u></i></div><div class="objective-list"><p id="task-defeat"><span>○</span> Clear the three mist sprites</p><p id="task-cache"><span>○</span> Open the forgotten cache</p><p id="task-seal"><span>○</span> Restore the wind seal</p></div></section>
+        <section class="field-card panel"><div class="field-card-head"><div><p class="panel-kicker">FIELD NOTES</p><h3>Elemental echoes</h3></div><span class="note-seal">✧</span></div><p>Combine a companion’s element with a sprite’s lingering aura to spark a reaction.</p><div class="reaction-tags"><span>✹ + ❋ <b>VAPORIZE</b></span><span>ϟ + ❋ <b>CHARGED</b></span><span>✧ + ANY <b>SWIRL</b></span></div><small class="note-foot">Try a skill after switching companions.</small></section>
+        <section class="enemy-card panel"><div class="enemy-head"><div><p class="panel-kicker">NEARBY THREATS</p><h3 id="enemy-count">3 MIST SPRITES</h3></div><span class="threat-glyph">◉</span></div><div id="enemy-list" class="enemy-list"></div></section>
+        <section class="controls-note"><span>⌘</span><p><b>Field controls</b><small>WASD / arrows move · J attack · F skill · Q burst · E interact · 1–4 switch party</small></p></section>
+        <p class="scope-note">OFFLINE DEMO · FICTIONAL CHARACTERS, LANDSCAPE, QUEST, AND COMBAT RULES</p>
+      </aside>
+    </main>
+    <footer class="footer"><span>DAWNPETAL VALE</span><span>ORIGINAL ELEMENTAL ADVENTURE PROTOTYPE</span><span>NO OFFICIAL GAME ASSETS</span></footer>
+  </div>
+</body>
+</html>
