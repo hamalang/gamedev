@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10152a">
+  <title>Elsewhere — social worlds prototype</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Elsewhere home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-name">elsewhere<span>social worlds</span></span>
+      </a>
+      <div class="connection"><span class="connection-dot"></span><span>LOCAL EXPLORER</span><span class="connection-line"></span><span id="world-status">1 WORLD OPEN</span></div>
+      <button class="profile-pill" data-action="open-avatar" aria-label="Open avatar settings"><span id="profile-avatar" class="profile-avatar">N</span><span><b id="profile-name">Nova Fox</b><small>your avatar</small></span><span class="chevron" aria-hidden="true">⌄</span></button>
+    </header>
+
+    <main class="workspace">
+      <aside class="rail" aria-label="Main navigation">
+        <div class="rail-label">YOUR SPACE</div>
+        <nav class="nav-list">
+          <button class="nav-item active" data-view="worlds"><span>✦</span>Discover <i>04</i></button>
+          <button class="nav-item" data-view="people"><span>◉</span>People <i>03</i></button>
+          <button class="nav-item" data-view="avatars"><span>◈</span>Avatars</button>
+          <button class="nav-item" data-view="groups"><span>⌘</span>Groups</button>
+          <button class="nav-item" data-view="create"><span>＋</span>Create</button>
+        </nav>
+        <div class="rail-spacer"></div>
+        <div class="rail-note"><span class="note-icon">✷</span><b>Find your people.</b><p>Take the long way around. There is usually something lovely there.</p></div>
+        <div class="rail-footer"><span class="online-indicator"></span>Offline demo <span class="tiny-dot">•</span> v0.1</div>
+      </aside>
+
+      <section class="main-column" aria-label="Social world">
+        <div class="page-intro">
+          <div><p class="kicker"><span>WEDNESDAY, SOMEWHERE</span><span class="kicker-star">✦</span></p><h1>A little further <em>out.</em></h1><p class="intro-copy">A small world can still hold a big adventure.</p></div>
+          <button class="icon-button" data-action="random-world" aria-label="Visit a random world" title="Surprise me">⤨</button>
+        </div>
+
+        <section class="world-stage theme-observatory" id="world-stage" aria-label="Current world scene" tabindex="0">
+          <div class="stage-vignette"></div>
+          <div class="constellation constellation-one">✧　·　　 ✦　　　 ·　✧</div><div class="constellation constellation-two">·　✦　　　 ·　✧</div>
+          <div class="stage-orbit orbit-one"></div><div class="stage-orbit orbit-two"></div><div class="stage-planet"><span>✦</span></div>
+          <div class="stage-mountains"></div><div class="stage-ground"></div>
+          <div class="stage-portal"><span>◉</span><small>somewhere else</small></div>
+          <div class="stage-plants plant-left"><i></i><i></i><i></i></div><div class="stage-plants plant-right"><i></i><i></i><i></i></div>
+          <div class="stage-topline"><span class="world-tag"><i></i> PUBLIC WORLD</span><span class="world-coordinates">⟡ 37.8° N / 12.4° E</span></div>
+          <div class="stage-caption"><span class="caption-kicker" id="stage-category">PLANETARIUM · HANGOUT</span><h2 id="stage-title">Starlight Observatory</h2><p id="stage-copy">A quiet place to look up together.</p></div>
+          <div class="world-population"><div class="stacked-avatars"><span>M</span><span>8</span><span>P</span></div><b id="world-friends">3 explorers here</b><span class="population-dot"></span></div>
+          <div class="stage-person person-one"><button class="person-avatar" data-person="Mira" aria-label="Talk to Mira, the music maker">M</button><span>Mira <small>music maker</small></span></div>
+          <div class="stage-person person-two"><button class="person-avatar" data-person="Unit-8" aria-label="Talk to Unit-8, card shark">8</button><span>Unit-8 <small>card shark</small></span></div>
+          <div class="stage-person person-three"><button class="person-avatar" data-person="Pip" aria-label="Talk to Pip, curious wolf">P</button><span>Pip <small>curious wolf</small></span></div>
+          <button id="player" class="player-avatar" aria-label="Your avatar, Nova Fox" title="Move with WASD or arrow keys"><span id="player-emoji">N</span><i class="player-shadow"></i></button>
+          <div class="stage-hint"><span>↕</span> WASD / ARROWS TO WANDER</div>
+          <div class="stage-actions"><button class="stage-action wave-action" data-action="wave"><span>↗</span> Wave</button><button class="stage-action" data-action="emote"><span>✦</span> Emote</button><button class="stage-action" data-action="cards"><span>A♠</span> Play cards</button></div>
+        </section>
+
+        <div class="world-meta"><div class="world-meta-copy"><span class="meta-icon">☼</span><span><b id="meta-title">A place to pause</b><small id="meta-subtitle">A little astronomy, a little company.</small></span></div><button data-action="world-details" class="text-button">World details <span>↗</span></button></div>
+        <section class="lower-row">
+          <div class="travel-card"><div class="travel-copy"><span class="travel-mark">✧</span><span><b>Keep wandering</b><small>Four small worlds, plenty to find.</small></span></div><button class="travel-next" data-action="next-world" aria-label="Go to next world">→</button></div>
+          <div class="community-card"><div class="community-icon">⌘</div><div><b>Find your circle</b><small>Meet again with a group.</small></div><button data-view-jump="groups" aria-label="Browse groups">↗</button></div>
+        </section>
+      </section>
+
+      <aside class="side-panel" id="side-panel" aria-label="Discover worlds">
+        <div class="panel-head"><div><p class="kicker" id="panel-kicker">YOUR NEXT STOP</p><h2 id="panel-title">Worlds to wander</h2></div><button class="panel-more" data-action="refresh" aria-label="Refresh recommendations" title="Shuffle worlds">⤨</button></div>
+        <div class="search-box"><span aria-hidden="true">⌕</span><input id="world-search" type="search" placeholder="Find a kind of place…" aria-label="Search worlds"><kbd>/</kbd></div>
+        <div class="filter-row" role="group" aria-label="Filter worlds"><button class="filter-chip selected" data-filter="all">For you</button><button class="filter-chip" data-filter="hangout">Hangouts</button><button class="filter-chip" data-filter="game">Games</button></div>
+        <div class="world-list" id="world-list"></div>
+        <button class="create-world-link" data-view-jump="create"><span>＋</span><span><b>Make a place of your own</b><small>Try the tiny local world builder</small></span><i>↗</i></button>
+        <p class="panel-footnote">Worlds and explorers here are part of this local demo.</p>
+      </aside>
+    </main>
+    <footer class="control-footer"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move</span><span><kbd>SPACE</kbd> wave</span><span><kbd>E</kbd> greet nearby explorer</span><span class="footer-limit">A desktop-sized sketch of social VR</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal" hidden><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" data-action="close-modal" aria-label="Close dialog">×</button><div id="modal-content"></div></section></div>
+</body>
+</html>
