@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f7eb">
+  <meta name="description" content="A small offline match-3 and garden restoration prototype inspired by Gardenscapes.">
+  <title>Garden Days — Match &amp; Restore</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#garden" aria-label="Garden Days home"><span class="brand-mark" aria-hidden="true">✿</span><span><b>Garden Days</b><small>match &amp; restore</small></span></a>
+      <div class="resources" aria-label="Local demo resources">
+        <div class="resource heart-resource" title="Hearts"><span aria-hidden="true">♥</span><b id="heart-count">5</b></div>
+        <div class="resource coin-resource" title="Coins"><span aria-hidden="true">●</span><b id="coin-count">250</b></div>
+        <button class="profile-button" type="button" aria-label="Austin, garden helper">A</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="welcome-row" aria-labelledby="welcome-title">
+        <div><p class="eyebrow">THE OLD GARDEN · DAY 1</p><h1 id="welcome-title">A little care goes a long way.</h1><p class="welcome-copy">Clear a few puzzles and help Austin bring the garden back to life.</p></div>
+        <div class="level-pill"><span class="level-icon" aria-hidden="true">✦</span><span><small>YOUR JOURNEY</small><b>Level <span id="level-number">1</span></b></span></div>
+      </section>
+
+      <div class="play-layout">
+        <section id="garden" class="garden-panel panel" aria-labelledby="garden-heading">
+          <div class="panel-heading garden-heading"><div><p class="eyebrow">AUSTIN'S NOTE</p><h2 id="garden-heading">The fountain courtyard</h2></div><span class="chapter-tag">CHAPTER 1</span></div>
+          <div id="garden-art" class="garden-art" data-restored="false">
+            <svg class="garden-illustration" viewBox="0 0 760 450" role="img" aria-labelledby="garden-title garden-desc" preserveAspectRatio="xMidYMid slice">
+              <title id="garden-title">A garden courtyard waiting to be restored</title>
+              <desc id="garden-desc">A small manor stands beyond clipped hedges and a stone path. The fountain in the foreground is cracked until restored.</desc>
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8bc6d3"/><stop offset="1" stop-color="#d6edcf"/></linearGradient>
+                <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#74a65c"/><stop offset="1" stop-color="#3d7950"/></linearGradient>
+                <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d4a3"/><stop offset="1" stop-color="#bc8862"/></linearGradient>
+                <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1b4733" flood-opacity=".22"/></filter>
+              </defs>
+              <rect width="760" height="450" fill="url(#sky)"/>
+              <circle cx="638" cy="73" r="37" fill="#ffdb86" opacity=".9"/>
+              <path d="M0 194 Q118 119 243 184 T500 166 T760 175 V450 H0Z" fill="#83ad69"/>
+              <path d="M0 231 Q138 155 278 225 T530 205 T760 217 V450 H0Z" fill="#5a935e"/>
+              <g class="manor" filter="url(#soft-shadow)">
+                <path d="M222 165 380 79 541 165Z" fill="#71625d"/><path d="M250 157 380 96 514 157Z" fill="#9a7770"/>
+                <rect x="246" y="157" width="268" height="164" rx="5" fill="#f1d1a5"/><rect x="270" y="177" width="218" height="144" fill="#eac493"/>
+                <path d="M354 233a26 26 0 0 1 52 0v88h-52Z" fill="#77645c"/><path d="M362 238a18 18 0 0 1 36 0v83h-36Z" fill="#add2d4"/>
+                <g class="window"><rect x="278" y="198" width="44" height="56" rx="20" fill="#75989a"/><path d="M300 198v56m-22-29h44" stroke="#f4dfbd" stroke-width="5"/><rect x="437" y="198" width="44" height="56" rx="20" fill="#75989a"/><path d="M459 198v56m-22-29h44" stroke="#f4dfbd" stroke-width="5"/></g>
+                <path d="M221 163h321v12H221z" fill="#c58e61"/>
+              </g>
+              <path d="M0 280 Q138 243 258 274 T513 271 T760 263 V450 H0Z" fill="url(#grass)"/>
+              <path d="M317 321 444 321 527 450H235Z" fill="#c9ac7c" opacity=".78"/>
+              <path d="M334 330h91l10 18h-111zm-23 37h137l12 20H297zm-27 44h193l12 22H271z" fill="url(#stone)" opacity=".96"/>
+              <g class="hedge left-hedge"><ellipse cx="93" cy="308" rx="91" ry="60" fill="#376f4d"/><ellipse cx="132" cy="291" rx="65" ry="55" fill="#4b8754"/><ellipse cx="52" cy="292" rx="53" ry="48" fill="#588f58"/></g>
+              <g class="hedge right-hedge"><ellipse cx="667" cy="302" rx="95" ry="64" fill="#376f4d"/><ellipse cx="626" cy="289" rx="63" ry="56" fill="#4b8754"/><ellipse cx="712" cy="294" rx="53" ry="51" fill="#588f58"/></g>
+              <g class="tree"><path d="M79 291V185h29v111Z" fill="#79543b"/><circle cx="91" cy="160" r="65" fill="#38734f"/><circle cx="52" cy="177" r="42" fill="#4b8754"/><circle cx="132" cy="179" r="39" fill="#55915a"/></g>
+              <g class="tree second-tree"><path d="M649 292V188h26v106Z" fill="#79543b"/><circle cx="660" cy="166" r="61" fill="#38734f"/><circle cx="625" cy="180" r="38" fill="#4b8754"/><circle cx="697" cy="182" r="36" fill="#55915a"/></g>
+              <g class="flower-bed">
+                <circle cx="160" cy="345" r="10" fill="#f6cf65"/><circle cx="182" cy="355" r="9" fill="#ef8c84"/><circle cx="204" cy="339" r="11" fill="#f3d078"/><circle cx="586" cy="352" r="10" fill="#f2b1c2"/><circle cx="564" cy="339" r="9" fill="#f6d878"/><circle cx="540" cy="355" r="11" fill="#b2d277"/>
+                <circle cx="160" cy="345" r="3" fill="#fff8d0"/><circle cx="182" cy="355" r="3" fill="#fff8d0"/><circle cx="204" cy="339" r="3" fill="#fff8d0"/><circle cx="586" cy="352" r="3" fill="#fff8d0"/><circle cx="564" cy="339" r="3" fill="#fff8d0"/><circle cx="540" cy="355" r="3" fill="#fff8d0"/>
+              </g>
+              <g class="fountain broken-fountain"><ellipse cx="381" cy="385" rx="93" ry="31" fill="#617c73"/><ellipse cx="381" cy="379" rx="75" ry="22" fill="#8fb5b0"/><path d="M349 375q32-22 64 0l-7 28h-50Z" fill="#b4b8a0"/><path d="M357 372h48v-20h-48z" fill="#929987"/><path d="M370 350v-34h22v34Z" fill="#a9ae9f"/><path d="m350 380 16 4m17-6 12 4m-29 18 7-6m23 1 8 4" stroke="#746e62" stroke-width="3"/></g>
+              <g class="fountain restored-fountain"><ellipse cx="381" cy="385" rx="93" ry="31" fill="#557d78"/><ellipse cx="381" cy="377" rx="76" ry="24" fill="#83c6d1"/><path d="M344 373q37-23 74 0l-8 29h-58Z" fill="#e4dbc3"/><path d="M350 370h62v-23h-62z" fill="#fbebca"/><path d="M368 348v-40h26v40Z" fill="#f0dfbd"/><path d="M381 310q-18-20-28 1m28-1q20-24 31 0" fill="none" stroke="#8ed5df" stroke-width="6" stroke-linecap="round"/><path d="M356 376q25 13 50 0m-47 11q23 12 44 1" fill="none" stroke="#fff4d5" stroke-width="3" opacity=".8"/></g>
+              <g class="sparkles" fill="#fff2a5"><path d="m381 283 5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><circle cx="426" cy="306" r="4"/><circle cx="333" cy="298" r="4"/></g>
+            </svg>
+            <div class="scene-caption"><span class="austin-avatar" aria-hidden="true">A</span><span><b>Austin</b><small id="austin-line">“We can make this place lovely again.”</small></span><span class="speech-tail" aria-hidden="true"></span></div>
+            <span id="garden-status" class="garden-status">WAITING FOR A LITTLE TLC</span>
+          </div>
+          <div class="garden-footer"><div class="task-icon" aria-hidden="true"><svg class="task-icon-art" viewBox="0 0 48 48"><path d="M6 34c1-6 8-9 18-9s17 3 18 9H6Z" fill="#6fa9a7"/><path d="M10 35h28v5H10z" fill="#779b88"/><path d="M17 23c1-5 5-8 7-14 3 6 7 9 7 14H17Z" fill="#8bc9cc"/><path d="M24 8v-4m-6 13-4-3m16 3 4-3" fill="none" stroke="#5eaaa9" stroke-width="2.5" stroke-linecap="round"/></svg></div><div class="task-copy"><p class="eyebrow">GARDEN TASK <span id="task-state">· IN PROGRESS</span></p><h3 id="task-title">Restore the old fountain</h3><p id="task-description">Earn a star by clearing the apple goal.</p></div><button id="restore-button" class="restore-button" type="button" disabled><span aria-hidden="true">✦</span><span id="restore-label">1 star</span></button></div>
+          <div class="garden-progress"><div class="progress-label"><span>Courtyard restoration</span><b id="progress-label">0 / 1 tasks</b></div><div class="progress-track"><span id="garden-progress-fill"></span></div></div>
+        </section>
+
+        <section class="puzzle-panel panel" aria-labelledby="puzzle-heading">
+          <div class="panel-heading puzzle-heading"><div><p class="eyebrow">PUZZLE GARDEN</p><h2 id="puzzle-heading">Level <span id="puzzle-level">1</span></h2></div><button id="new-level-button" class="icon-button" type="button" title="Start a new level" aria-label="Start a new level">↻</button></div>
+          <div class="level-brief"><div class="goal-card"><span class="goal-fruit" aria-hidden="true"><i></i></span><span><small>COLLECT APPLES</small><b><span id="apple-count">0</span><i> / </i><span id="apple-goal">18</span></b></span></div><div class="moves-card"><small>MOVES LEFT</small><b id="moves-count">20</b></div></div>
+          <div id="board" class="board" role="group" aria-label="Match-3 puzzle board"></div>
+          <div class="board-help"><span class="help-burst" aria-hidden="true">✧</span><span id="game-message" role="status" aria-live="polite">Tap two neighboring tiles to swap them.</span></div>
+          <div class="booster-row"><div class="booster-copy"><span class="booster-icon" aria-hidden="true"><svg class="booster-icon-art" viewBox="0 0 48 48"><path d="m29 6 13 13-5 5L24 11l5-5Z" fill="#789b68"/><path d="m22 13 13 13-14 14a7 7 0 0 1-10-10l11-17Z" fill="#b9875e"/><path d="m14 35 8-8" stroke="#f7ead0" stroke-width="3" stroke-linecap="round"/></svg></span><span><b>Garden trowel</b><small>Clear one tile</small></span></div><button id="booster-button" class="booster-button" type="button"><span id="booster-count">1</span> use</button></div>
+          <p class="local-note"><span aria-hidden="true">●</span> Offline demo level · no purchase required</p>
+        </section>
+      </div>
+    </main>
+    <footer class="page-footer"><span>✿</span> A small, locally saved garden puzzle. <span class="footer-divider">·</span> <a href="analysis.md">Design notes</a></footer>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <section class="result-modal" role="dialog" aria-modal="true" aria-labelledby="result-title">
+      <span id="result-mark" class="result-mark" aria-hidden="true">✦</span><p id="result-kicker" class="eyebrow">A LOVELY LITTLE WIN</p><h2 id="result-title">The garden is one step brighter.</h2><p id="result-copy">You earned a star for your courtyard.</p><div class="result-actions"><button id="result-primary" class="primary-button" type="button">Use star on the fountain</button><button id="result-secondary" class="quiet-button" type="button">Back to garden</button></div>
+    </section>
+  </div>
+</body>
+</html>
