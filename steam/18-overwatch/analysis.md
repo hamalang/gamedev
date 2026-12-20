@@ -6,7 +6,7 @@ The supplied Steam snapshot, collected December 18, 2026, describes Overwatch as
 
 Those reviews mention account-linking and SMS friction, a disconnect suspension rule, hitbox consistency and perceived balance, the emotions of competitive play, and long-term social connection. The comments are a small, self-selected sample. They cannot establish the frequency of account problems, disconnects, balance complaints, or positive social outcomes in the wider player base.
 
-A separate research-profile file was not supplied. The store evidence does not specify the current hero roster or abilities, game modes, map layouts, weapon behavior, objective rules, team composition, matchmaking, penalties, progression, or round duration. I treat those as unknown rather than filling them in as facts.
+The accompanying research profile synthesizes the store evidence and review sample into product hypotheses. The store evidence still does not specify the current hero roster or abilities, game modes, map layouts, weapon behavior, objective rules, team composition, matchmaking, penalties, progression, or round duration. I treat those as unknown rather than filling them in as facts.
 
 ## Prototype loop
 

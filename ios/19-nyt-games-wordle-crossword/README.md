@@ -8,7 +8,7 @@
 
 ## Reference material
 
-- `references/store-evidence.json` contains the captured App Store listing, screenshots, metadata, and up to fifty recent US reviews. A separate research profile was not supplied.
+- `references/store-evidence.json` contains the captured App Store listing, screenshots, metadata, and up to fifty recent US reviews. `references/research-profile.json` records the evidence-based product profile and review caveats.
 - [analysis.md](analysis.md) maps the available evidence to this local prototype and records what remains unknown.
 
 ## Run locally

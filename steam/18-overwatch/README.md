@@ -8,7 +8,7 @@
 
 ## Reference material
 
-- `references/store-evidence.json` contains the captured listing, metadata, player snapshot, screenshots, and six public reviews. A separate research profile was not included.
+- `references/store-evidence.json` contains the captured listing, metadata, player snapshot, screenshots, and six public reviews. `references/research-profile.json` records the evidence-based product profile and review caveats.
 - [analysis.md](analysis.md) summarizes the evidence and maps it to this local prototype.
 
 ## Run locally
