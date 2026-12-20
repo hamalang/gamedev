@@ -2,7 +2,7 @@
 
 Source snapshot: 2026-12-18. One task per platform is developed in each batch; the batch pauses for user review before the next batch.
 Each task folder contains the matching store evidence and research profile. Tasks are ordered by the captured platform rank.
-Current batch: 19 completed and awaiting user review (batch 18 approved on 2026-12-20; batch 19 started and completed on 2026-12-20).
+Current batch: 20 in progress (batch 19 approved on 2026-12-20; batch 20 started on 2026-12-20).
 
 | Platform | Rank | Game | Task directory | Status |
 |---|---:|---|---|---|
@@ -24,8 +24,8 @@ Current batch: 19 completed and awaiting user review (batch 18 approved on 2026-
 | Steam | 16 | War Thunder | steam/16-war-thunder | completed — batch 16 reviewed |
 | Steam | 17 | Apex Legends™ | steam/17-apex-legendstm | completed — batch 17 reviewed |
 | Steam | 18 | Overwatch® | steam/18-overwatch | completed — batch 18 reviewed |
-| Steam | 19 | Geometry Dash | steam/19-geometry-dash | completed — batch 19 awaiting user review |
-| Steam | 20 | VRChat | steam/20-vrchat | queued |
+| Steam | 19 | Geometry Dash | steam/19-geometry-dash | completed — batch 19 reviewed |
+| Steam | 20 | VRChat | steam/20-vrchat | in progress — batch 20 |
 | iOS | 1 | MONOPOLY GO! | ios/01-monopoly-go | completed — batch 1 reviewed |
 | iOS | 2 | Royal Match | ios/02-royal-match | completed — batch 2 reviewed |
 | iOS | 3 | Gossip Harbor®: Merge & Story | ios/03-gossip-harbor-merge-story | completed — batch 3 reviewed |
@@ -44,8 +44,8 @@ Current batch: 19 completed and awaiting user review (batch 18 approved on 2026-
 | iOS | 16 | Last War:Survival | ios/16-last-war-survival | completed — batch 16 reviewed |
 | iOS | 17 | Pokémon GO | ios/17-pokemon-go | completed — batch 17 reviewed |
 | iOS | 18 | Genshin Impact | ios/18-genshin-impact | completed — batch 18 reviewed |
-| iOS | 19 | NYT Games: Wordle & Crossword | ios/19-nyt-games-wordle-crossword | completed — batch 19 awaiting user review |
-| iOS | 20 | Tasty Travels: Merge Game | ios/20-tasty-travels-merge-game | queued |
+| iOS | 19 | NYT Games: Wordle & Crossword | ios/19-nyt-games-wordle-crossword | completed — batch 19 reviewed |
+| iOS | 20 | Tasty Travels: Merge Game | ios/20-tasty-travels-merge-game | in progress — batch 20 |
 | Google Play | 1 | MONOPOLY GO! | google/01-monopoly-go | completed — batch 1 reviewed |
 | Google Play | 2 | Roblox | google/02-roblox | completed — batch 2 reviewed |
 | Google Play | 3 | Candy Crush Saga | google/03-candy-crush-saga | completed — batch 3 reviewed |
@@ -64,8 +64,8 @@ Current batch: 19 completed and awaiting user review (batch 18 approved on 2026-
 | Google Play | 16 | Last War:Survival Game | google/16-last-war-survival-game | completed — batch 16 reviewed |
 | Google Play | 17 | Last Z: Survival Shooter | google/17-last-z-survival-shooter | completed — batch 17 reviewed |
 | Google Play | 18 | Dice Dreams™️ | google/18-dice-dreamstm | completed — batch 18 reviewed |
-| Google Play | 19 | RAID: Shadow Legends | google/19-raid-shadow-legends | completed — batch 19 awaiting user review |
-| Google Play | 20 | Gardenscapes | google/20-gardenscapes | queued |
+| Google Play | 19 | RAID: Shadow Legends | google/19-raid-shadow-legends | completed — batch 19 reviewed |
+| Google Play | 20 | Gardenscapes | google/20-gardenscapes | in progress — batch 20 |
 
 ## Batch review protocol
 
