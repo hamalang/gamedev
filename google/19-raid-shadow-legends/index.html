@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111019">
+  <meta name="description" content="A local dark-fantasy champion collection and turn-based battle prototype.">
+  <title>RAID · Ashen Oath</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Ashen Oath Bastion home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span><b>ASHEN OATH</b><small>TACTICAL CHRONICLE · LOCAL DEMO</small></span>
+      </a>
+      <div class="account-chip"><span class="account-avatar" aria-hidden="true">♜</span><span><small>BASTION KEEPER</small><b>WAYFARER</b></span></div>
+      <div class="resources" aria-label="Resources">
+        <div class="resource"><span class="resource-icon gold" aria-hidden="true">◈</span><small>SILVER</small><b id="silver-count">680</b></div>
+        <div class="resource"><span class="resource-icon shard" aria-hidden="true">◆</span><small>SUMMONS</small><b id="shard-count">2</b></div>
+        <div class="resource"><span class="resource-icon energy" aria-hidden="true">ϟ</span><small>ENERGY</small><b id="energy-count">12</b></div>
+      </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Bastion sections">
+      <button class="nav-button active" type="button" data-screen="home">Bastion</button>
+      <button id="nav-roster" class="nav-button" type="button" data-screen="roster">Champions</button>
+      <button id="battle-nav" class="nav-button" type="button" data-screen="battle" disabled>Battlefield</button>
+      <span class="nav-note"><i></i> OFFLINE CAMPAIGN</span>
+    </nav>
+
+    <main id="home" class="screen active-screen">
+      <section class="welcome-row">
+        <div>
+          <p class="eyebrow">THE NORTHERN MARCHES · CHAPTER I</p>
+          <h1>Gather your oathbound.</h1>
+          <p class="lead">Build a small squad, read the turn order, and meet the threat beyond the Bastion walls.</p>
+        </div>
+        <div class="chapter-stamp"><span>01</span><small>ASHEN<br>PASS</small></div>
+      </section>
+
+      <div class="home-layout">
+        <section class="panel mission-panel" aria-labelledby="mission-heading">
+          <div class="section-heading">
+            <div><p class="eyebrow">CHOOSE A DEPLOYMENT</p><h2 id="mission-heading">The field map</h2></div>
+            <span class="heading-rule"></span>
+          </div>
+          <div class="mission-grid" id="mission-grid">
+            <button type="button" class="mission-card selected" data-mission="campaign" aria-pressed="true">
+              <span class="mission-art campaign-art" aria-hidden="true"><i></i><b>✦</b></span>
+              <span class="mission-copy"><small>STORY · 3 FOES</small><b>Ruinwatch Trail</b><em>Push back the dusk scouts.</em></span>
+              <span class="mission-reward">+ SILVER<br>+ HERO XP</span>
+            </button>
+            <button type="button" class="mission-card" data-mission="dragon" aria-pressed="false">
+              <span class="mission-art dragon-art" aria-hidden="true"><i></i><b>♨</b></span>
+              <span class="mission-copy"><small>DUNGEON · BOSS</small><b>Ember Vault</b><em>Break the old furnace seal.</em></span>
+              <span class="mission-reward">+ RELIC<br>+ SILVER</span>
+            </button>
+            <button type="button" class="mission-card" data-mission="arena" aria-pressed="false">
+              <span class="mission-art arena-art" aria-hidden="true"><i></i><b>⚔</b></span>
+              <span class="mission-copy"><small>ARENA · PRACTICE</small><b>Hall of Echoes</b><em>Face a local rival squad.</em></span>
+              <span class="mission-reward">+ ARENA<br>MARKS</span>
+            </button>
+          </div>
+
+          <div class="squad-heading"><div><p class="eyebrow">YOUR DEPLOYMENT</p><h2>Choose three champions</h2></div><span id="squad-count" class="squad-count">3 / 3</span></div>
+          <div id="squad-picker" class="squad-picker" aria-label="Select up to three champions"></div>
+          <div class="deploy-row"><p id="deploy-note">A balanced squad can answer different threats.</p><button id="deploy-button" class="primary-button" type="button">ENTER THE FIELD <span aria-hidden="true">➜</span></button></div>
+        </section>
+
+        <aside class="home-aside">
+          <section class="panel bastion-panel">
+            <div class="section-heading compact"><div><p class="eyebrow">YOUR HOLDFAST</p><h2>Bastion stores</h2></div><span class="small-seal">⌂</span></div>
+            <div class="store-row"><span class="store-icon">◈</span><div><b>Silver reserve</b><small>Train champions and restore a little resolve.</small></div><strong id="silver-store">680</strong></div>
+            <div class="store-row"><span class="store-icon violet">◆</span><div><b>Summoning shards</b><small>Call an oathbound ally from the local archive.</small></div><strong id="shard-store">2</strong></div>
+            <button class="secondary-button full-button" type="button" data-open-roster>OPEN CHAMPION HALL <span aria-hidden="true">↗</span></button>
+          </section>
+          <section class="lore-card">
+            <span class="lore-ornament" aria-hidden="true">✧</span>
+            <p class="eyebrow">FIELD NOTE</p>
+            <h2>Speed decides the opening.</h2>
+            <p>At each round, champions act from fastest to slowest. Skills can turn a close fight, but some need a few turns to recover.</p>
+            <div class="lore-signature">ASHEN PASS · SCOUT LOG 001</div>
+          </section>
+          <section class="panel record-panel">
+            <p class="eyebrow">YOUR LOCAL RECORD</p>
+            <div class="record-grid"><div><b id="wins-count">0</b><small>WINS</small></div><div><b id="relic-count">0</b><small>RELICS</small></div><div><b id="roster-count">4</b><small>CHAMPIONS</small></div></div>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <main id="roster" class="screen" hidden>
+      <section class="welcome-row roster-welcome">
+        <div><p class="eyebrow">BASTION · CHAMPION HALL</p><h1>Every oath has a cost.</h1><p class="lead">Review your champions, train a level, or spend a shard to search the old archive.</p></div>
+        <button id="summon-button" class="summon-button" type="button"><span aria-hidden="true">◆</span><b>CALL A CHAMPION</b><small>1 SUMMONING SHARD</small></button>
+      </section>
+      <div class="roster-layout">
+        <section class="panel roster-panel"><div class="section-heading"><div><p class="eyebrow">YOUR AVAILABLE CHAMPIONS</p><h2>Oathbound roster</h2></div><span class="heading-rule"></span></div><div id="roster-grid" class="roster-grid"></div></section>
+        <aside class="roster-aside">
+          <section class="panel training-panel"><p class="eyebrow">TRAINING YARD</p><h2 id="training-name">Choose a champion</h2><p id="training-copy">Select a portrait to review their kit and spend silver to train them.</p><div class="training-stat"><span>LEVEL <b id="training-level">—</b></span><span>XP <b id="training-xp">—</b></span></div><div class="xp-track"><i id="training-bar"></i></div><button id="train-button" class="primary-button full-button" type="button" disabled>TRAIN · 120 SILVER</button></section>
+          <section class="panel relic-panel"><p class="eyebrow">ARTIFACTS</p><h2>Relic rack</h2><p id="relic-copy">Dungeons may leave an artifact behind. Choose a champion to equip one.</p><div id="relic-list" class="relic-list"></div></section>
+          <button class="secondary-button full-button return-button" type="button" data-screen="home">← RETURN TO BASTION</button>
+        </aside>
+      </div>
+    </main>
+
+    <main id="battle" class="screen" hidden>
+      <section class="battle-topline"><div><p id="battle-kicker" class="eyebrow">THE NORTHERN MARCHES</p><h1 id="battle-title">Ruinwatch Trail</h1></div><div class="battle-round"><small>ROUND</small><b id="round-number">1</b><span id="turn-name">Awaiting deployment</span></div></section>
+      <section class="battle-stage" aria-label="Turn-based battle">
+        <div class="stage-moon" aria-hidden="true"></div><div class="stage-ruins" aria-hidden="true"><i></i><b></b><em></em></div><div class="stage-ground" aria-hidden="true"></div>
+        <div class="battle-side ally-side"><p class="side-label">YOUR CHAMPIONS</p><div id="battle-allies" class="battle-units"></div></div>
+        <div class="battle-center-mark" aria-hidden="true"><span>✦</span></div>
+        <div class="battle-side enemy-side"><p class="side-label">HOSTILE FORCE</p><div id="battle-enemies" class="battle-units"></div></div>
+      </section>
+      <div class="battle-lower">
+        <section class="panel combat-panel">
+          <div class="active-champion"><div id="active-avatar" class="active-avatar">?</div><div><p class="eyebrow">ACTIVE CHAMPION</p><h2 id="active-name">Waiting</h2><p id="active-skill-copy">Select a target, then choose an action.</p></div></div>
+          <div class="combat-actions"><button id="attack-button" class="action-button attack-action" type="button" disabled><span>⚔</span><b>BASIC STRIKE</b><small>Choose an enemy</small></button><button id="skill-button" class="action-button skill-action" type="button" disabled><span>✧</span><b id="skill-name">CHAMPION SKILL</b><small id="skill-state">Select a champion</small></button><button id="guard-button" class="action-button guard-action" type="button" disabled><span>⬟</span><b>TAKE GUARD</b><small>Brace for the next hit</small></button></div>
+        </section>
+        <aside class="panel battle-log-panel"><div class="log-heading"><p class="eyebrow">BATTLE CHRONICLE</p><span>LIVE</span></div><ol id="battle-log" class="battle-log"></ol></aside>
+      </div>
+      <div class="battle-footer"><button id="leave-battle" class="text-button" type="button">RETREAT TO BASTION</button><span>Turn order follows champion speed · Demo battle rules</span></div>
+    </main>
+
+    <footer class="site-footer"><span>✧</span> Original offline RPG prototype · All champions, encounters, and battle rules are local demo content.</footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="result-backdrop" class="modal-backdrop" hidden>
+    <section class="result-modal" role="dialog" aria-modal="true" aria-labelledby="result-title">
+      <span id="result-icon" class="result-icon" aria-hidden="true">✦</span><p id="result-kicker" class="eyebrow">FIELD REPORT</p><h2 id="result-title">The march continues.</h2><p id="result-copy"></p><div id="result-reward" class="result-reward"></div><div id="result-actions" class="result-actions"></div>
+    </section>
+  </div>
+</body>
+</html>
