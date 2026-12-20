@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7efe3">
+  <meta name="description" content="A cozy food-merging and travel-order prototype.">
+  <title>Tasty Travels — Market Day</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Tasty Travels home">
+        <span class="brand-stamp" aria-hidden="true">✦</span>
+        <span><strong>TASTY TRAVELS</strong><small>THE LITTLE FOOD JOURNAL</small></span>
+      </a>
+      <div class="wallet" aria-label="Travel resources">
+        <div class="wallet-pill coin-pill" title="Journey coins"><span aria-hidden="true">◈</span><b id="coin-count">80</b><small>COINS</small></div>
+        <div class="wallet-pill energy-pill" title="Kitchen energy"><span aria-hidden="true">⚡</span><b id="energy-count">100</b><small>ENERGY</small></div>
+      </div>
+      <button class="icon-button reset-button" id="reset-button" type="button" aria-label="Reset demo progress" title="Reset demo progress">↻</button>
+    </header>
+
+    <main id="home">
+      <section class="welcome-row" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">POSTCARD NO. 01 <span>·</span> A TASTE OF SOMEWHERE</p>
+          <h1 id="page-title">A little market magic</h1>
+          <p class="welcome-copy">Good morning, traveler. Let’s make something lovely for the people passing through.</p>
+        </div>
+        <button class="recipe-button" type="button" id="recipe-button"><span aria-hidden="true">▤</span> Recipe book</button>
+      </section>
+
+      <section class="destination-banner" aria-label="Current travel destination">
+        <div class="banner-art" aria-hidden="true">
+          <span class="sun"></span><span class="roof roof-back"></span><span class="roof roof-front"></span>
+          <span class="water"></span><span class="tram">▰</span><span class="banner-leaf leaf-a">✿</span><span class="banner-leaf leaf-b">✿</span>
+        </div>
+        <div class="destination-copy">
+          <div class="destination-kicker"><span>✦</span> YOUR CURRENT STOP</div>
+          <h2 id="destination-name">Lisbon, Portugal</h2>
+          <p id="travel-note">A sun-warmed table, a blue tiled street, and one more story to collect.</p>
+          <div class="journey-track" aria-label="Journey progress">
+            <span class="track-label" id="journey-label">Journey stamps</span>
+            <div class="track-dots" id="journey-dots" aria-hidden="true"></div>
+            <span class="track-count" id="journey-count">0 / 3</span>
+          </div>
+        </div>
+        <div class="postcard-seal" aria-hidden="true"><span>✈</span><small>TRAVEL<br>LIGHTLY</small></div>
+      </section>
+
+      <div class="game-layout">
+        <section class="pantry-card card" aria-labelledby="pantry-title">
+          <div class="card-heading pantry-heading">
+            <div><p class="eyebrow">THE SHARED KITCHEN</p><h2 id="pantry-title">Your pantry</h2></div>
+            <div class="pantry-tag"><span aria-hidden="true">⌂</span> 6 × 6 board</div>
+          </div>
+          <div class="pantry-meta">
+            <div class="energy-meter" aria-label="Energy regenerates over time">
+              <span class="energy-symbol" aria-hidden="true">⚡</span>
+              <div class="energy-copy"><b><span id="energy-detail">100</span> / 100</b><small id="energy-caption">A little energy for every new ingredient</small></div>
+              <div class="energy-track"><span id="energy-fill"></span></div>
+            </div>
+            <span class="board-count" id="board-count">0 / 36 pantry spots</span>
+          </div>
+          <div class="board-frame">
+            <div id="merge-board" class="merge-board" role="grid" aria-label="Pantry merge board" aria-describedby="board-help"></div>
+          </div>
+          <p class="board-help" id="board-help">Choose two matching foods to merge. Drag works too; move a food into any empty spot to tidy your pantry.</p>
+          <div class="generator-row">
+            <div class="generator-art" aria-hidden="true"><svg class="tomato-mark" viewBox="0 0 48 48"><path d="M24 40C13 34 9 25 12 18c3-7 11-7 14-2 5-5 13-4 15 3 2 8-6 16-17 21Z" fill="#e85d50"/><path d="M25 15c1-6 6-9 12-8-1 6-5 9-12 8Z" fill="#679c59"/><path d="M25 14v-4" stroke="#76523b" stroke-width="3" stroke-linecap="round"/></svg><i>✦</i></div>
+            <div class="generator-copy"><b>Grandma’s tomato crate</b><small>Gather a fresh tomato for your next recipe.</small></div>
+            <button id="gather-button" class="gather-button" type="button"><span aria-hidden="true">＋</span> Gather <small>1 ⚡</small></button>
+          </div>
+        </section>
+
+        <aside class="side-column" aria-label="Visitors and travel journal">
+          <section class="orders-card card" aria-labelledby="orders-title">
+            <div class="card-heading orders-heading">
+              <div><p class="eyebrow">A FEW FRIENDLY FACES</p><h2 id="orders-title">Market visitors</h2></div>
+              <span class="visitor-count" id="visitor-count">3 waiting</span>
+            </div>
+            <p class="orders-intro">Make a dish they’re craving and send them on their way with a smile.</p>
+            <div class="order-list" id="order-list" aria-live="polite"></div>
+          </section>
+
+          <section class="journal-card card" aria-labelledby="journal-title">
+            <div class="journal-art" aria-hidden="true"><span class="journal-sky"></span><span class="journal-hill"></span><span class="journal-food">◒</span><span class="journal-flower">✿</span></div>
+            <div class="journal-copy">
+              <p class="eyebrow">A NOTE FROM AMARA</p>
+              <h2 id="journal-title">The recipe in the blue notebook</h2>
+              <p id="journal-text">“Every city has a flavor. I think this one tastes a little like coming home.”</p>
+              <div class="journal-footer"><span>STORY JOURNAL</span><span id="story-page">PAGE 1</span></div>
+            </div>
+          </section>
+
+          <section class="trip-card card" aria-labelledby="next-stop-title">
+            <div class="trip-icon" aria-hidden="true">✈</div>
+            <div class="trip-copy"><p class="eyebrow">NEXT ON THE MAP</p><h2 id="next-stop-title">Florence, Italy</h2><p id="next-stop-copy">Serve 3 visitors to earn a journey stamp.</p></div>
+            <span class="trip-arrow" aria-hidden="true">↗</span>
+          </section>
+        </aside>
+      </div>
+      <footer class="page-footer"><span>MADE WITH A PINCH OF CURIOSITY</span><span>AN OFFLINE GAME PROTOTYPE</span></footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="recipe-dialog" class="recipe-dialog" aria-labelledby="recipe-title">
+    <div class="dialog-top"><div><p class="eyebrow">COLLECTED WITH CARE</p><h2 id="recipe-title">The little recipe book</h2></div><button id="close-recipes" class="icon-button close-dialog" type="button" aria-label="Close recipe book">×</button></div>
+    <p class="dialog-intro">Two matching foods become the next step in the kitchen’s recipe chain.</p>
+    <ol id="recipe-chain" class="recipe-chain"></ol>
+    <p class="dialog-note">This is an original sample recipe chain made for the local prototype.</p>
+  </dialog>
+</body>
+</html>
