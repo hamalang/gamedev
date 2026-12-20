@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080c1c">
+  <meta name="description" content="Pulse Circuit is an original rhythm-platformer browser prototype.">
+  <title>Pulse Circuit · Rhythm Runner</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Pulse Circuit home">
+        <span class="brand-mark" aria-hidden="true">◇</span>
+        <span><b>PULSE<span>//</span>CIRCUIT</b><small>RHYTHM PLATFORMER · LOCAL BUILD</small></span>
+      </a>
+      <div class="top-stats" aria-label="Run records">
+        <span><small>ATTEMPTS</small><b id="attempt-total">0</b></span>
+        <span><small>BEST</small><b id="best-total">0%</b></span>
+        <span><small>CLEARS</small><b id="clear-total">0</b></span>
+      </div>
+      <button id="sound-toggle" class="sound-toggle" type="button" aria-pressed="false" aria-label="Turn generated rhythm on">♫ <span>Sound off</span></button>
+    </header>
+
+    <section class="cabinet" id="home" aria-label="Pulse Circuit game">
+      <canvas id="game-canvas" width="960" height="540" role="img" aria-label="Neon platform level with a glowing player cube and geometric hazards"></canvas>
+
+      <div class="game-hud" id="game-hud" hidden>
+        <div class="hud-left"><span class="level-chip">CIRCUIT 01</span><span class="mode-chip" id="mode-chip">CUBE</span><span id="practice-chip" class="practice-chip" hidden>PRACTICE</span></div>
+        <div class="progress-wrap" aria-label="Level progress"><div class="progress-track"><i id="progress-fill"></i></div><b id="progress-label">0%</b></div>
+        <button id="pause-button" class="pause-button" type="button" aria-label="Pause run">Ⅱ</button>
+      </div>
+
+      <section class="overlay menu-overlay" id="menu-overlay" aria-labelledby="menu-title">
+        <div class="menu-card">
+          <div class="eyebrow"><span class="live-dot"></span> ONE ORIGINAL DEMO LEVEL</div>
+          <h1 id="menu-title">Pulse<br><em>Circuit</em></h1>
+          <p class="menu-copy">Read the beat. Catch the gap. Keep moving.</p>
+          <div class="level-preview">
+            <div class="preview-art" aria-hidden="true"><span class="preview-diamond">◇</span><span class="preview-peak">△</span><span class="preview-orb">●</span></div>
+            <div><small>LEVEL 01 · 1:00</small><b>Neon Overpass</b><span>Normal · 3 movement forms</span></div>
+            <span class="difficulty" aria-label="Difficulty: practice run">◆<i>◆</i><i>◆</i></span>
+          </div>
+          <div class="menu-actions">
+            <button id="play-button" class="primary-button" type="button"><span>▶</span> START RUN</button>
+            <button id="practice-button" class="secondary-button" type="button">◇ PRACTICE MODE</button>
+          </div>
+          <div class="customizer" aria-label="Customize your runner">
+            <div><small>RUNNER COLOR</small><div class="swatches" role="group" aria-label="Runner color">
+              <button class="swatch active" type="button" data-color="#68e9ff" aria-label="Cyan runner"><i></i></button>
+              <button class="swatch" type="button" data-color="#ff6bca" aria-label="Pink runner"><i></i></button>
+              <button class="swatch" type="button" data-color="#a8ff70" aria-label="Green runner"><i></i></button>
+              <button class="swatch" type="button" data-color="#ffc861" aria-label="Amber runner"><i></i></button>
+            </div></div>
+            <div><small>FORM</small><div class="forms" role="group" aria-label="Runner shape">
+              <button class="form-button active" type="button" data-form="cube" aria-label="Cube form">▰</button>
+              <button class="form-button" type="button" data-form="diamond" aria-label="Diamond form">◇</button>
+              <button class="form-button" type="button" data-form="ring" aria-label="Ring form">◎</button>
+            </div></div>
+          </div>
+          <div class="menu-foot"><span>SPACE / CLICK / TAP TO JUMP</span><span>ESC TO PAUSE</span></div>
+        </div>
+      </section>
+
+      <section class="overlay result-overlay" id="result-overlay" aria-labelledby="result-title" hidden>
+        <div class="result-card">
+          <span class="result-symbol" id="result-symbol" aria-hidden="true">✦</span>
+          <p class="eyebrow" id="result-kicker">RUN COMPLETE</p>
+          <h2 id="result-title">Circuit cleared!</h2>
+          <p id="result-copy">A clean run through Neon Overpass.</p>
+          <div class="result-stats"><span><small>PROGRESS</small><b id="result-progress">100%</b></span><span><small>ATTEMPT</small><b id="result-attempt">1</b></span><span><small>BEST</small><b id="result-best">100%</b></span></div>
+          <div class="result-actions"><button id="retry-button" class="primary-button" type="button"><span>↻</span> TRY AGAIN</button><button id="menu-button" class="secondary-button" type="button">LEVEL SELECT</button></div>
+        </div>
+      </section>
+
+      <section class="overlay pause-overlay" id="pause-overlay" aria-labelledby="pause-title" hidden>
+        <div class="pause-card"><span class="pause-glyph" aria-hidden="true">Ⅱ</span><p class="eyebrow">RUN PAUSED</p><h2 id="pause-title">Take a breath.</h2><div class="result-actions"><button id="resume-button" class="primary-button" type="button">RESUME</button><button id="restart-button" class="secondary-button" type="button">RESTART RUN</button></div></div>
+      </section>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </section>
+
+    <footer class="control-bar"><span><kbd>SPACE</kbd> JUMP / FLY</span><span><kbd>CLICK</kbd> OR <kbd>TAP</kbd> ACTION</span><span><kbd>ESC</kbd> PAUSE</span><span class="footer-note">Original local prototype · No network connection</span></footer>
+  </main>
+</body>
+</html>
